@@ -7,6 +7,11 @@
     <title>Neplýtvej inteligencí: Efektivnější práce s AI | AI ve výuce</title>
     <meta name="description" content="Jak efektivně využívat AI modely, šetřit tokeny a rozdělovat práci mezi AI agenty. Šest principů a praktické prompty pro učitele." />
     <link rel="stylesheet" href="css/workflow.css?v=20260923-neplytvej-inteligenci" />
+    <link rel="stylesheet" href="css/light-background-pilot.css?v=20261113-8a" />
+    <link rel="stylesheet" href="css/ai-agent-light-page.css?v=20261120-hero-top-spacing" />
+    <link rel="stylesheet" href="css/article-content-navigation.css?v=20261113-8a" />
+
+
     <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/neplytvej-inteligenci-ai-modely" />
     <meta property="og:title" content="Neplýtvej inteligencí: Efektivnější práce s AI | AI ve výuce" />
     <meta property="og:description" content="Jak efektivně využívat AI modely, šetřit tokeny a rozdělovat práci mezi AI agenty. Šest principů a praktické prompty pro učitele." />
@@ -24,14 +29,87 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
 
-<body class="workflow-page">
-    <header class="workflow-shell">
-        <div class="workflow-topbar">
-            <a href="index.html" class="nav-logo"><span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span></a>
-            <a class="workflow-back" href="ai.html#navody">← Praktické návody</a>
+<body class="workflow-page site-navigation-enabled light-background-pilot ai-agent-light-page tool-guide-page" data-site-navigation-area="prepare">
+<header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
         </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
+<nav class="site-breadcrumbs" aria-label="Drobečková navigace"><ol><li><a href="index.html">Domů</a></li><li><a href="ai.html#navody">Praktické návody</a></li><li aria-current="page">Neplýtvej inteligencí</li></ol></nav>
+<section class="workflow-shell">
         <div class="workflow-hero">
             <div>
                 <div class="workflow-eyebrow">AI v praxi · Praktický návod · 23. září 2026</div>
@@ -45,9 +123,11 @@
                 <div class="workflow-stage"><span class="workflow-stage-number">3</span><div><strong>Rozdělte práci a kontrolujte</strong><small>AI pomáhá, člověk rozhoduje</small></div></div>
             </div>
         </div>
-    </header>
+    </section>
 
-    <main class="workflow-main">
+    <main class="workflow-main article-content-layout">
+        <details class="article-content-navigation" open><summary><span>V tomto článku</span></summary><nav aria-label="Obsah článku"><ol><li><a href="#jak-nevycerpat">Jak nevyčerpat AI zbytečně</a></li><li><a href="#principy">Šest principů efektivnější práce s AI</a></li><li><a href="#princip-1">1. Nejprve zjistěte, kde skutečně plýtváte</a></li><li><a href="#prompty">Praktické prompty</a><ol><li><a href="#wave13-neplytvej-inteligenci-ai-modely-h3-01">Vyzkoušejte si: Audit práce s AI</a></li></ol></li><li><a href="#prompt-1-title">Audit využívání AI</a></li><li><a href="#princip-2">2. Maximální uvažování není automaticky nejlepší volba</a></li><li><a href="#princip-3">3. Silný model může být architektem, nikoli vykonavatelem každé drobnosti</a><ol><li><a href="#wave13-neplytvej-inteligenci-ai-modely-h3-02">Vyzkoušejte si: AI jako koordinátor práce učitele</a></li></ol></li><li><a href="#prompt-2-title">Rozdělení práce podle náročnosti</a></li><li><a href="#princip-4">4. Méně kontextu může znamenat efektivnější práci</a></li><li><a href="#princip-5">5. Nový úkol nemusí znamenat pokračování nekonečné konverzace</a><ol><li><a href="#wave13-neplytvej-inteligenci-ai-modely-h3-03">Vyzkoušejte si: Předání projektu do nové konverzace</a></li></ol></li><li><a href="#prompt-3-title">Předávací dokument</a></li><li><a href="#princip-6">6. Úspora nesmí být na úkor kvality</a></li><li><a href="#prompt-4-heading">Bonusový prompt A: Vytvoření plánovacího agenta</a></li><li><a href="#prompt-4-title">Plánovací agent</a></li><li><a href="#prompt-5-heading">Bonusový prompt B: Vytvoření pomocného agenta</a></li><li><a href="#prompt-5-title">Pomocný agent</a></li><li><a href="#prompt-6-heading">Bonusový prompt C: Hlavní agent jako koordinátor</a></li><li><a href="#prompt-6-title">Koordinátor agentů</a></li><li><a href="#ucitel">Co si z toho může odnést běžný učitel?</a></li><li><a href="#zaver">Závěrečné zamyšlení</a></li><li><a href="#zdroje">Zdroje a další informace</a></li></ol></nav></details>
+        
         <article class="workflow-article">
             <div class="workflow-article-intro">
                 <p class="workflow-article-kicker"><span class="workflow-step">AI</span> AI V PRAXI · PRAKTICKÝ NÁVOD</p>
@@ -55,17 +135,6 @@
                 <p class="workflow-article-summary">Šest principů efektivnější práce s umělou inteligencí a praktické prompty, které můžete rovnou vyzkoušet.</p>
                 <div class="workflow-article-meta"><span>23. září 2026</span><span>AI ve výuce</span><span>Praktický návod</span></div>
             </div>
-
-            <nav class="article-toc" aria-labelledby="toc-heading-neplytvej-inteligenci">
-                <p class="article-toc-label" id="toc-heading-neplytvej-inteligenci">V tomto článku</p>
-                <ul>
-                    <li><a href="#principy">Šest principů efektivnější práce</a></li>
-                    <li><a href="#prompty">Praktické prompty</a></li>
-                    <li><a href="#bonus">Pokročilý bonus</a></li>
-                    <li><a href="#zaver">Závěrečné zamyšlení</a></li>
-                    <li><a href="#zdroje">Zdroje</a></li>
-                </ul>
-            </nav>
 
             <div class="article-content">
                 <p class="article-lead">Umělá inteligence je stále výkonnější. Dokáže analyzovat rozsáhlé dokumenty, vytvářet výukové materiály, programovat aplikace nebo řídit práci dalších AI agentů.</p>
@@ -96,7 +165,7 @@
                 <p>U placených API se spotřeba promítá do ceny. U předplatného může ovlivňovat čerpání dostupných limitů.</p>
 
                 <h2 id="prompty">Praktické prompty</h2>
-                <h3>Vyzkoušejte si: Audit práce s AI</h3>
+                <h3 id="wave13-neplytvej-inteligenci-ai-modely-h3-01">Vyzkoušejte si: Audit práce s AI</h3>
                 <p>Následující prompt můžete použít v prostředí ChatGPT nebo Codexu. Je inspirovaný autorovým původním zadáním, ale doplněný o požadavek na ověřitelnost údajů.</p>
                 <section class="prompt-card" aria-labelledby="prompt-1-title">
                     <div class="prompt-card-header"><div><span class="tool-guide-callout-label">PROMPT 1</span><h2 id="prompt-1-title">Audit využívání AI</h2></div><button class="prompt-copy-button" type="button" data-copy-prompt="prompt-1" aria-describedby="prompt-1-feedback">Kopírovat prompt</button></div>
@@ -137,7 +206,7 @@ Navrhni tři konkrétní změny, které mohou zvýšit efektivitu mé práce, a 
                 <p>Nakonec musí někdo výsledky spojit a ověřit, že celek skutečně funguje.</p>
                 <p>Tento princip odpovídá práci víceagentních systémů, ve kterých různí AI agenti plní odlišné role.</p>
                 <p>Nemusíme však být programátory, abychom si podobný přístup vyzkoušeli.</p>
-                <h3>Vyzkoušejte si: AI jako koordinátor práce učitele</h3>
+                <h3 id="wave13-neplytvej-inteligenci-ai-modely-h3-02">Vyzkoušejte si: AI jako koordinátor práce učitele</h3>
                 <section class="prompt-card" aria-labelledby="prompt-2-title">
                     <div class="prompt-card-header"><div><span class="tool-guide-callout-label">PROMPT 2</span><h2 id="prompt-2-title">Rozdělení práce podle náročnosti</h2></div><button class="prompt-copy-button" type="button" data-copy-prompt="prompt-2" aria-describedby="prompt-2-feedback">Kopírovat prompt</button></div>
                     <p class="prompt-card-intro">Pomůže rozdělit výukový úkol mezi vhodný model, rutinní zpracování a lidskou kontrolu.</p>
@@ -178,7 +247,7 @@ Uveď, které výsledky musí zkontrolovat učitel před použitím ve výuce.</
                 <p>U samostatných témat proto často dává smysl začít novou konverzaci.</p>
                 <p>U dlouhodobých projektů je situace jiná. Tam potřebujeme zachovat rozhodnutí, důležité souvislosti a návaznost práce.</p>
                 <p>Řešením může být stručný, ale úplný předávací dokument.</p>
-                <h3>Vyzkoušejte si: Předání projektu do nové konverzace</h3>
+                <h3 id="wave13-neplytvej-inteligenci-ai-modely-h3-03">Vyzkoušejte si: Předání projektu do nové konverzace</h3>
                 <section class="prompt-card" aria-labelledby="prompt-3-title">
                     <div class="prompt-card-header"><div><span class="tool-guide-callout-label">PROMPT 3</span><h2 id="prompt-3-title">Předávací dokument</h2></div><button class="prompt-copy-button" type="button" data-copy-prompt="prompt-3" aria-describedby="prompt-3-feedback">Kopírovat prompt</button></div>
                     <p class="prompt-card-intro">Vytvoří přenositelný kontext pro bezpečné pokračování projektu v nové konverzaci nebo s jiným agentem.</p>
@@ -333,9 +402,13 @@ Pokud delegování není technicky dostupné, vysvětli omezení a navrhni alter
         </section>
     </main>
 
-    <footer class="workflow-footer">© 2026 AI ve Výuce · <a href="ai.html#navody">Zpět na praktické návody</a></footer>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
     <script src="js/tool-guide.js?v=20260923-neplytvej-prompts" defer></script>
+
     <script src="js/site-footer.js?v=20260927-human-loop"></script>
+
+    <script src="js/article-content-navigation.js?v=20261113-8a"></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 
 </html>

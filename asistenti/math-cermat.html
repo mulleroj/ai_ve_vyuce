@@ -9,205 +9,7 @@
         content="Digitální asistent pro české středoškolské učitele. Generuje matematické úlohy dle standardů CERMAT a SCIO včetně řešení a analýzy chyb." />
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <style>
-        .assistant-detail-grid {
-            display: grid;
-            grid-template-columns: 1fr 340px;
-            gap: 32px;
-            margin-top: 40px;
-        }
-
-        .detail-main {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-xl);
-            padding: 40px;
-        }
-
-        .detail-sidebar {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-
-        .sidebar-box {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-lg);
-            padding: 24px;
-        }
-
-        .detail-header {
-            display: flex;
-            align-items: center;
-            gap: 24px;
-            margin-bottom: 32px;
-            padding-bottom: 32px;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .detail-icon {
-            width: 80px;
-            height: 80px;
-            border-radius: var(--radius-lg);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2.5rem;
-            background: linear-gradient(135deg, rgba(0, 212, 168, 0.2), rgba(0, 212, 168, 0.05));
-        }
-
-        .detail-title h1 {
-            font-size: 1.8rem;
-            margin-bottom: 8px;
-        }
-
-        .detail-platform {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-        }
-
-        .detail-hero-img {
-            width: 100%;
-            max-height: 360px;
-            object-fit: cover;
-            border-radius: var(--radius-lg);
-            border: 1px solid var(--border);
-            margin-bottom: 32px;
-        }
-
-        .content-section {
-            margin-bottom: 32px;
-        }
-
-        .content-section:last-child {
-            margin-bottom: 0;
-        }
-
-        .content-section h2 {
-            font-size: 1.25rem;
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .content-section p {
-            line-height: 1.7;
-            color: var(--text-secondary);
-            margin-bottom: 16px;
-        }
-
-        .content-section ul {
-            color: var(--text-secondary);
-            line-height: 1.8;
-            margin-left: 8px;
-            list-style: none;
-            padding: 0;
-        }
-
-        .content-section ul li {
-            padding: 4px 0;
-        }
-
-        .content-section ol {
-            color: var(--text-secondary);
-            line-height: 1.8;
-            margin-left: 20px;
-        }
-
-        .content-section ol li {
-            padding: 4px 0;
-        }
-
-        .section-divider {
-            border: none;
-            border-top: 1px solid var(--border);
-            margin: 32px 0;
-        }
-
-        .prompt-container {
-            position: relative;
-            background: rgba(0, 0, 0, 0.2);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-md);
-            padding: 24px;
-            padding-top: 48px;
-            font-family: 'Consolas', 'Monaco', monospace;
-            font-size: 0.85rem;
-            line-height: 1.6;
-            color: #d1d5db;
-            white-space: pre-wrap;
-            margin-top: 16px;
-        }
-
-        .copy-btn {
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            color: white;
-            padding: 6px 12px;
-            border-radius: var(--radius-sm);
-            font-size: 0.75rem;
-            cursor: pointer;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .copy-btn:hover {
-            background: rgba(255, 255, 255, 0.2);
-        }
-
-        .tag-list {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-
-        .sidebar-title {
-            font-size: 1rem;
-            font-weight: 700;
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .example-box {
-            background: rgba(138, 43, 226, 0.08);
-            border: 1px solid rgba(138, 43, 226, 0.2);
-            border-radius: var(--radius-md);
-            padding: 16px 20px;
-            margin: 16px 0;
-            font-style: italic;
-            color: var(--text-secondary);
-        }
-
-        .warning-box {
-            background: rgba(245, 166, 35, 0.08);
-            border: 1px solid rgba(245, 166, 35, 0.2);
-            border-radius: var(--radius-md);
-            padding: 16px 20px;
-            margin-top: 16px;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            line-height: 1.6;
-        }
-
-        @media(max-width:900px) {
-            .assistant-detail-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .detail-main {
-                padding: 24px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="../css/assistant-detail.css?v=20261202-v4" />
     <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/asistenti/math-cermat" />
     <meta property="og:title" content="MathCERMAT – AI ve V&#253;uce | Detail asistenta" />
     <meta property="og:description" content="Digit&#225;ln&#237; asistent pro česk&#233; středoškolsk&#233; učitele. Generuje matematick&#233; &#250;lohy dle standardů CERMAT a SCIO včetně řešen&#237; a anal&#253;zy chyb." />
@@ -221,33 +23,95 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="../css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="../css/site-footer.css?v=20261120-8q7a">
 </head>
 
-<body>
-    <nav class="nav" id="nav">
-        <div class="nav-inner">
-            <a href="../index.html" class="nav-logo">
-                <span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span>
-            </a>
-            <div class="nav-links">
-                <a href="../prompty.html" class="nav-link">✨ Prompty</a>
-                <a href="../asistenti.html" class="nav-link active">🤖 AI Asistenti</a>
-                <a href="../aktivity.html" class="nav-link">🎯 Aktivity</a>
-                <a href="../ai.html" class="nav-link">🧠 AI pro školy</a>
-                <a href="../qr-kod.html" class="nav-link">🔳 QR kód</a>
-                <a href="../katalog-asistenti.html" class="nav-link">🚀 Katalog</a>
-            </div>
+<body class="assistant-detail-page">
+    <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="../index.html" aria-label="AI ve výuce – domů">
+      <img src="../images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="../ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
         </div>
-    </nav>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="../ai-navody.html">Návody pro učitele</a>
+          <a href="../prompty.html">Knihovna promptů</a>
+          <a href="../ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="../aktivity.html">Výukové aktivity</a>
+          <a href="../matematika.html">Matematika</a>
+          <a href="../cestina.html">Čeština</a>
+          <a href="../anglictina.html">Angličtina</a>
+          <a href="../prirodoveda.html">Přírodní vědy</a>
+          <a href="../dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="../asistenti.html">AI asistenti</a>
+          <a href="../katalog-asistenti.html">Katalog asistentů</a>
+          <a href="../qr-kod.html">Generátor QR kódů</a>
+          <a href="../gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="../vibe-coding.html">Vibe coding</a>
+          <a href="../ai-agenti.html">AI agenti</a>
+          <a href="../vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="../ai.html">Články a návody</a>
+          <a href="../ai-novinky.html">Novinky</a>
+          <a href="../filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="../ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
 
-    <div class="container" style="padding-top:120px; padding-bottom:80px;">
+    <main>
+    <div class="container assistant-detail-body" style="padding-bottom:80px;">
         <a href="../katalog-asistenti.html"
-            style="color:var(--text-muted); text-decoration:none; display:inline-flex; align-items:center; gap:8px; margin-bottom:24px; font-size:0.9rem">
+            style="color:var(--text-secondary); text-decoration:none; display:inline-flex; align-items:center; gap:8px; margin-bottom:24px; font-size:0.9rem">
             <i class="fa-solid fa-arrow-left"></i> Zpět do katalogu
         </a>
 
         <div class="assistant-detail-grid">
-            <main class="detail-main reveal">
+            <article class="detail-main reveal">
                 <div class="detail-header">
                     <div class="detail-icon">📐</div>
                     <div class="detail-title">
@@ -361,7 +225,7 @@
                     <h2><i class="fa-solid fa-code"></i> Prompt ke zkopírování</h2>
                     <p>Vložte tento text do svého oblíbeného LLM (ChatGPT, Claude nebo Gemini) jako systémovou
                         instrukci:</p>
-                    <div class="prompt-container" id="assistantPrompt"><button class="copy-btn"
+                    <div class="prompt-container prompt-container--compact" id="assistantPrompt"><button class="copy-btn"
                             onclick="copyPrompt()"><i class="fa-solid fa-copy"></i> Kopírovat</button>Role a persona
                         Jste specialista na tvorbu testových úloh pro české střední školy.
                         Pomáháte učitelům vytvářet úlohy ve stylu přijímacích zkoušek a maturit (CERMAT/SCIO) a zároveň
@@ -411,7 +275,7 @@
                         „Chcete další úlohu stejného typu, nebo variantu na procvičení jiné dovednosti?"</div>
                 </div>
 
-            </main>
+            </article>
 
             <aside class="detail-sidebar reveal">
                 <div class="sidebar-box">
@@ -419,12 +283,9 @@
                     <p style="font-size:0.85rem; color:var(--text-secondary); margin-bottom:16px;">Univerzální prompt
                         použitelný ve všech hlavních AI nástrojích.</p>
                     <div style="display:flex; flex-direction:column; gap:8px;">
-                        <a href="https://chatgpt.com" target="_blank" class="btn btn-sm"
-                            style="border:1px solid #10a37f; color:#10a37f; text-align:center">🟢 ChatGPT</a>
-                        <a href="https://claude.ai" target="_blank" class="btn btn-sm"
-                            style="border:1px solid #de7c3c; color:#de7c3c; text-align:center">🟠 Claude</a>
-                        <a href="https://gemini.google.com" target="_blank" class="btn btn-sm"
-                            style="border:1px solid #4285f4; color:#4285f4; text-align:center">🔵 Gemini</a>
+                        <a href="https://chatgpt.com" target="_blank" class="btn btn-sm assistant-access">🟢 ChatGPT</a>
+                        <a href="https://claude.ai" target="_blank" class="btn btn-sm assistant-access">🟠 Claude</a>
+                        <a href="https://gemini.google.com" target="_blank" class="btn btn-sm assistant-access">🔵 Gemini</a>
                     </div>
                 </div>
 
@@ -452,14 +313,9 @@
             </aside>
         </div>
     </div>
+    </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-bottom">
-                <span>© 2026 AI ve Výuce · Pro české pedagogy</span>
-            </div>
-        </div>
-    </footer>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="../index.html"><img class="brand-symbol" src="../images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="../ai-navody.html">Návody</a><a href="../prompty.html">Prompty</a><a href="../aktivity.html">Aktivity</a><a href="../asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
 
     <script src="../js/main.js"></script>
     <script>
@@ -482,6 +338,8 @@
         }
     </script>
     <script src="../js/site-footer.js?v=20260927-human-loop"></script>
+<script src="../js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 
 </html>
+

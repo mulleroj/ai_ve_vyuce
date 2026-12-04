@@ -1,0 +1,11 @@
+{
+  "exceptions": {
+    "/filozofovani-s-ai": {
+      "region": "hero",
+      "selector": ".philosophy-series-hero",
+      "color": "rgb(16, 53, 47)",
+      "reason": "Ilustrovaný zelený banner autorské série. Výjimku schválila uživatelka v etapě V2."
+    }
+  },
+  "debt": {}
+}

@@ -1,0 +1,184 @@
+.notebook-generator-page {
+  --bg-primary: #f4f8f5;
+  --text-primary: #102d2b;
+  --text-secondary: #394b50;
+  --border-hover: #738b82;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.notebook-generator-page .skip-link {
+  position: fixed;
+  z-index: 150;
+  top: -5rem;
+  left: 1rem;
+  padding: .7rem 1rem;
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--text-primary);
+}
+
+.notebook-generator-page .skip-link:focus {
+  top: 1rem;
+}
+
+.notebook-generator {
+  padding-block: clamp(28px, 5vw, 56px);
+}
+
+.notebook-generator h1 {
+  font-size: clamp(1.85rem, 3.6vw, 2.8rem);
+  line-height: 1.12;
+  color: #07584f;
+}
+
+.notebook-generator-intro {
+  max-width: 68ch;
+  margin: 12px 0 24px;
+  color: var(--text-secondary);
+}
+
+.notebook-generator-grid,
+.notebook-generator fieldset {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.notebook-generator-grid {
+  gap: 20px;
+  align-items: start;
+}
+
+.notebook-generator-card {
+  min-width: 0;
+  padding: clamp(16px, 2.4vw, 28px);
+  background: #fff;
+  border: 1px solid #cfdfd9;
+  border-radius: var(--radius-lg);
+}
+
+.notebook-generator-card h2 {
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+}
+
+.notebook-generator-notice {
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: #e6f2ef;
+  color: #123c39;
+  font-size: .9rem;
+}
+
+.notebook-generator fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.notebook-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.notebook-generator fieldset label {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.notebook-generator label small {
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.notebook-field-wide {
+  grid-column: 1 / -1;
+}
+
+.notebook-generator :is(input, select, textarea) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 10px;
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--text-primary);
+  font: inherit;
+  font-weight: 400;
+}
+
+.notebook-generator textarea {
+  resize: vertical;
+}
+
+.notebook-generator :is(input, select, textarea, button):focus-visible {
+  outline: 3px solid #0b766b;
+  outline-offset: 2px;
+}
+
+.notebook-result > p {
+  margin-bottom: 12px;
+  color: var(--text-secondary);
+}
+
+.notebook-result textarea[readonly] {
+  background: var(--bg-primary);
+}
+
+.notebook-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.notebook-result .notebook-actions {
+  margin-top: 12px;
+}
+
+.notebook-actions .btn {
+  min-height: 44px;
+}
+
+.notebook-actions .btn-primary {
+  background: #07584f;
+  color: #fff;
+}
+
+.notebook-actions .btn-primary:hover:not(:disabled) {
+  background: #123c39;
+}
+
+.notebook-actions .btn:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+.notebook-status {
+  margin: 0;
+  color: #07584f;
+  font-size: .9rem;
+}
+
+@media (max-width: 900px) {
+  .notebook-generator-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .notebook-generator fieldset {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -3,6 +3,8 @@
  * Keep the label here so new standard pages only need to load this script.
  */
 (() => {
+    // Static generated footer includes its mark, including when JavaScript is disabled.
+    if (document.querySelector('footer[data-site-footer]')) return;
     const FOOTER_MARK = 'AI + 👤 | HUMAN IN THE LOOP';
 
     function createFooter() {

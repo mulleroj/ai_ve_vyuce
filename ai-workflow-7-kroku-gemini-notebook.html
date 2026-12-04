@@ -21,22 +21,84 @@
 <meta property="og:type" content="article" />
 <link rel="stylesheet" href="css/home.css?v=pr19-robot-brand-20261103" />
 <link rel="stylesheet" href="css/guide-article.css" />
+<link rel="stylesheet" href="css/article-content-navigation.css?v=20261113-7y" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
-<body class="home-redesign guide-page">
+<body class="home-redesign guide-page site-navigation-enabled">
 <a class="skip-link" href="#main-content">Přeskočit na obsah</a>
-<header class="site-header" id="top">
-  <nav class="site-nav" aria-label="Hlavní navigace">
-    <a class="brand" href="index.html" aria-label="AI ve výuce – domů"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Otevřít navigaci"><span></span><span></span><span class="visually-hidden">Otevřít navigaci</span></button>
-    <div class="nav-content" id="primary-menu">
-      <a class="nav-home" href="index.html">Domů</a>
-      <details class="nav-dropdown"><summary>Články</summary><div class="dropdown-panel"><a href="ai-novinky.html">Nejnovější články</a><a href="ai.html">Všechny články</a><a href="ai.html?filter=philosophy">Filozofování s AI</a></div></details>
-      <details class="nav-dropdown"><summary>Návody a workflow</summary><div class="dropdown-panel"><a href="ai-navody.html">Praktické návody</a><a href="ai-workflow.html">Workflow</a><a href="prompty.html">Knihovna promptů</a></div></details>
-      <a href="asistenti.html">AI nástroje</a>
-      <details class="nav-dropdown"><summary>Pro školy</summary><div class="dropdown-panel"><a href="ai.html">AI ve vzdělávání</a><a href="aktivity.html">Aktivity do výuky</a><a href="anglictina.html">Předměty</a></div></details>
-      <a href="ai.html?filter=philosophy">Filozofování s AI</a>
-      <form class="site-search" role="search" action="ai.html" method="get"><label class="visually-hidden" for="site-search-input">Hledat na webu</label><input id="site-search-input" name="q" type="search" placeholder="Hledat články…" /><button aria-label="Hledat" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Hledat</span></button></form>
+<header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
     </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
   </nav>
 </header>
 <main id="main-content" class="guide-main">
@@ -55,34 +117,17 @@
                     <img src="images/gemini-notebook-7-kroku-priprava-vyuky.png" alt="Infografika Gemini Notebooku jako kompletní přípravy výuky v sedmi krocích od zdrojů až k AI tutorovi" / width="1122" height="1402" loading="eager" decoding="async">
                     <figcaption>Vizuální shrnutí workflow Gemini Notebooku: od znalostní základny přes plánování a materiály až k AI tutorovi.</figcaption>
                 </figure></div>
-<div class="guide-toc-mobile"><details><summary>V tomto návodu</summary><nav aria-label="Obsah návodu"><ul class="guide-toc-list"><li class="guide-toc-major"><a href="#toc-01">1. Nejprve vytvořte kvalitní znalostní základnu</a></li>
-<li class="guide-toc-sub"><a href="#guide-gemini-notebook-7-kroku-proc-tento-krok-delat-3">Proč tento krok dělat</a></li>
-<li class="guide-toc-major"><a href="#toc-02">2. Ze zdrojů vytvořte mapu výuky</a></li>
-<li class="guide-toc-major"><a href="#toc-03">3. Z tematického celku vytvořte konkrétní hodinu</a></li>
-<li class="guide-toc-major"><a href="#toc-04">4. Vytvořte kompletní balíček materiálů pro žáka</a></li>
-<li class="guide-toc-major"><a href="#toc-05">5. Audio Overview nepoužívejte jen jako „AI podcast“</a></li>
-<li class="guide-toc-major"><a href="#toc-06">6. Zkontrolujte, zda vaše materiály nezestárly</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-7-udelejte-z-notebooku-osobniho-ai-tutora-14">7. Udělejte z notebooku osobního AI tutora</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-jeden-notebook-nekolik-roli-16">Jeden notebook, několik rolí</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-co-do-gemini-notebooku-nahrat-17">Co do Gemini Notebooku nahrát?</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-dulezite-pravidlo-oddelte-dva-rezimy-prace-18">Důležité pravidlo: oddělte dva režimy práce</a></li>
-<li class="guide-toc-sub"><a href="#guide-gemini-notebook-7-kroku-prace-pouze-s-vlastnimi-zdroji-19">🔒 Práce pouze s vlastními zdroji</a></li>
-<li class="guide-toc-sub"><a href="#guide-gemini-notebook-7-kroku-hledani-novych-informaci-20">🌐 Hledání nových informací</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-nejlepsi-workflow-neni-jeden-genialni-prompt-21">Nejlepší workflow není jeden geniální prompt</a></li></ul></nav></details></div>
-<div class="guide-layout"><aside class="guide-toc guide-toc-desktop"><nav aria-label="Obsah návodu"><h2>V tomto návodu</h2><ul><li class="guide-toc-major"><a href="#toc-01">1. Nejprve vytvořte kvalitní znalostní základnu</a></li>
-<li class="guide-toc-sub"><a href="#guide-gemini-notebook-7-kroku-proc-tento-krok-delat-3">Proč tento krok dělat</a></li>
-<li class="guide-toc-major"><a href="#toc-02">2. Ze zdrojů vytvořte mapu výuky</a></li>
-<li class="guide-toc-major"><a href="#toc-03">3. Z tematického celku vytvořte konkrétní hodinu</a></li>
-<li class="guide-toc-major"><a href="#toc-04">4. Vytvořte kompletní balíček materiálů pro žáka</a></li>
-<li class="guide-toc-major"><a href="#toc-05">5. Audio Overview nepoužívejte jen jako „AI podcast“</a></li>
-<li class="guide-toc-major"><a href="#toc-06">6. Zkontrolujte, zda vaše materiály nezestárly</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-7-udelejte-z-notebooku-osobniho-ai-tutora-14">7. Udělejte z notebooku osobního AI tutora</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-jeden-notebook-nekolik-roli-16">Jeden notebook, několik rolí</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-co-do-gemini-notebooku-nahrat-17">Co do Gemini Notebooku nahrát?</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-dulezite-pravidlo-oddelte-dva-rezimy-prace-18">Důležité pravidlo: oddělte dva režimy práce</a></li>
-<li class="guide-toc-sub"><a href="#guide-gemini-notebook-7-kroku-prace-pouze-s-vlastnimi-zdroji-19">🔒 Práce pouze s vlastními zdroji</a></li>
-<li class="guide-toc-sub"><a href="#guide-gemini-notebook-7-kroku-hledani-novych-informaci-20">🌐 Hledání nových informací</a></li>
-<li class="guide-toc-major"><a href="#guide-gemini-notebook-7-kroku-nejlepsi-workflow-neni-jeden-genialni-prompt-21">Nejlepší workflow není jeden geniální prompt</a></li></ul></nav></aside><article class="guide-article"><div class="article-content"><p class="article-lead">Gemini Notebook nemusí být jen nástroj, do kterého nahrajeme několik dokumentů a necháme si je shrnout. Může fungovat jako celé pracovní prostředí pro přípravu výuky – od prvotního zpracování zdrojů přes tematický plán a konkrétní hodinu až po materiály pro žáky a individuálního AI tutora.</p>
+<div class="guide-layout article-content-layout"><details class="article-content-navigation" open><summary>V tomto článku</summary><nav aria-label="Obsah článku"><ol><li><a href="#toc-01">1. Nejprve vytvořte kvalitní znalostní základnu</a><ol><li><a href="#guide-gemini-notebook-7-kroku-proc-tento-krok-delat-3">Proč tento krok dělat</a></li></ol></li>
+<li><a href="#toc-02">2. Ze zdrojů vytvořte mapu výuky</a></li>
+<li><a href="#toc-03">3. Z tematického celku vytvořte konkrétní hodinu</a></li>
+<li><a href="#toc-04">4. Vytvořte kompletní balíček materiálů pro žáka</a></li>
+<li><a href="#toc-05">5. Audio Overview nepoužívejte jen jako „AI podcast“</a></li>
+<li><a href="#toc-06">6. Zkontrolujte, zda vaše materiály nezestárly</a></li>
+<li><a href="#guide-gemini-notebook-7-kroku-7-udelejte-z-notebooku-osobniho-ai-tutora-14">7. Udělejte z notebooku osobního AI tutora</a></li>
+<li><a href="#guide-gemini-notebook-7-kroku-jeden-notebook-nekolik-roli-16">Jeden notebook, několik rolí</a></li>
+<li><a href="#guide-gemini-notebook-7-kroku-co-do-gemini-notebooku-nahrat-17">Co do Gemini Notebooku nahrát?</a></li>
+<li><a href="#guide-gemini-notebook-7-kroku-dulezite-pravidlo-oddelte-dva-rezimy-prace-18">Důležité pravidlo: oddělte dva režimy práce</a><ol><li><a href="#guide-gemini-notebook-7-kroku-prace-pouze-s-vlastnimi-zdroji-19">🔒 Práce pouze s vlastními zdroji</a></li><li><a href="#guide-gemini-notebook-7-kroku-hledani-novych-informaci-20">🌐 Hledání nových informací</a></li></ol></li>
+<li><a href="#guide-gemini-notebook-7-kroku-nejlepsi-workflow-neni-jeden-genialni-prompt-21">Nejlepší workflow není jeden geniální prompt</a></li></ol></nav></details><article class="guide-article"><div class="article-content"><p class="article-lead">Gemini Notebook nemusí být jen nástroj, do kterého nahrajeme několik dokumentů a necháme si je shrnout. Může fungovat jako celé pracovní prostředí pro přípravu výuky – od prvotního zpracování zdrojů přes tematický plán a konkrétní hodinu až po materiály pro žáky a individuálního AI tutora.</p>
                 <p>Klíčový je ale správný postup.</p>
                 <p>Místo toho, abychom začali příkazem:</p>
                 <blockquote>„Vytvoř mi hodinu na téma…“</blockquote>
@@ -399,9 +444,11 @@ Cílem není získat odpověď, ale naučit se problém samostatně řešit.</di
                 </article>
             </div>
         </section></section>
-<footer class="guide-footer">© 2026 AI ve Výuce · <a href="gemini-notebook.html">Zpět na Gemini Notebook</a><span class="guide-human-mark" data-site-footer-mark>AI + 👤 | HUMAN IN THE LOOP</span></footer>
+<footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
 </main>
 <script src="js/main.js" defer></script>
 <script src="js/tool-guide.js" defer></script>
+<script src="js/article-content-navigation.js?v=20261113-7y" defer></script>
 <script src="js/site-footer.js" defer></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body></html>

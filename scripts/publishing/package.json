@@ -1,0 +1,7 @@
+{
+  "name": "ai-ve-vyuce-publishing-qa",
+  "private": true,
+  "devDependencies": {
+    "playwright": "1.65.0"
+  }
+}

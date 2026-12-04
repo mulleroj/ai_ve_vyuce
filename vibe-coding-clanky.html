@@ -8,6 +8,7 @@
     <meta name="description"
         content="Rozcestník článků, workflow a promptů pro Vibe Coding ve výuce. Vyberte si úvodní návod, praktický workflow nebo připravená zadání." />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/stage7l-light-pages.css?v=20261115-8n" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <style>
         .vc-article-grid {
@@ -142,50 +143,86 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
 
-<body>
-    <nav class="nav" id="nav">
-        <div class="nav-inner">
-            <a href="index.html" class="nav-logo">
-                <span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span>
-            </a>
-            <div class="nav-links">
-                <div class="nav-dropdown">
-                    <a href="#" class="nav-link">📚 Předměty <i class="fa-solid fa-chevron-down" style="font-size:.65rem"></i></a>
-                    <div class="nav-dropdown-menu">
-                        <a href="matematika.html" class="nav-dropdown-item"><span class="item-icon">🔢</span> Matematika</a>
-                        <a href="cestina.html" class="nav-dropdown-item"><span class="item-icon">📖</span> Český jazyk</a>
-                        <a href="anglictina.html" class="nav-dropdown-item"><span class="item-icon">🇬🇧</span> Anglický jazyk</a>
-                        <a href="prirodoveda.html" class="nav-dropdown-item"><span class="item-icon">🔬</span> Přírodní vědy</a>
-                        <a href="dejepis.html" class="nav-dropdown-item"><span class="item-icon">🏛️</span> Dějepis</a>
-                    </div>
-                </div>
-                <a href="prompty.html" class="nav-link">✨ Prompty</a>
-                <a href="asistenti.html" class="nav-link">🤖 AI Asistenti</a>
-                <a href="aktivity.html" class="nav-link">🎯 Aktivity</a>
-                <a href="ai.html" class="nav-link">🧠 AI pro školy</a>
-                <a href="vibe-coding.html" class="nav-link active">💻 Vibe Coding</a>
-                <a href="qr-kod.html" class="nav-link">🔳 QR kód</a>
-            </div>
-            <button class="nav-mobile-toggle" aria-label="Otevřít menu"><span></span><span></span><span></span></button>
+<body class="wave23-vibe-articles" data-site-navigation-area="create">
+    <a class="skip-link" href="#obsah">Přejít na obsah</a>
+    <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
         </div>
-    </nav>
-
-    <div class="mobile-menu">
-        <a href="index.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🏠 Domů</a>
-        <a href="matematika.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔢 Matematika</a>
-        <a href="cestina.html" class="nav-link" style="font-size:1rem;padding:14px 16px">📖 Český jazyk</a>
-        <a href="anglictina.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🇬🇧 Angličtina</a>
-        <a href="prirodoveda.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔬 Přírodní vědy</a>
-        <a href="dejepis.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🏛️ Dějepis</a>
-        <a href="prompty.html" class="nav-link" style="font-size:1rem;padding:14px 16px">✨ Prompty</a>
-        <a href="asistenti.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🤖 Asistenti</a>
-        <a href="aktivity.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🎯 Aktivity</a>
-        <a href="ai.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🧠 AI pro školy</a>
-        <a href="vibe-coding.html" class="nav-link active" style="font-size:1rem;padding:14px 16px">💻 Vibe Coding</a>
-        <a href="qr-kod.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔳 QR kód</a>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
     </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
 
     <section class="page-hero" style="background:linear-gradient(135deg,#0a0f1e 0%,#1a0035 100%)">
         <div class="page-hero-glow" style="background:radial-gradient(ellipse,rgba(138,43,226,0.15) 0%,transparent 70%)"></div>
@@ -203,7 +240,7 @@
         </div>
     </section>
 
-    <main>
+    <main id="obsah" tabindex="-1">
         <section class="section" aria-labelledby="vibe-clanky">
             <div class="container">
                 <div class="section-header">
@@ -320,14 +357,12 @@
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-bottom"><span>© 2026 AI ve Výuce · Vibe Coding pro učitele</span></div>
-        </div>
-    </footer>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
 
     <script src="js/main.js"></script>
     <script src="js/site-footer.js?v=20260927-human-loop"></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 
 </html>
+

@@ -57,12 +57,6 @@
   padding: 0;
 }
 
-html,
-* {
-  scrollbar-color: #087f70 #e6f1ed;
-  scrollbar-width: thin;
-}
-
 html {
   scroll-behavior: smooth;
   font-size: 16px;
@@ -116,29 +110,6 @@ textarea,
 select {
   font-family: inherit;
   outline: none;
-}
-
-/* ── Scrollbar ── */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: #e6f1ed;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #087f70;
-  border-radius: 3px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #07584f;
-}
-
-::-webkit-scrollbar-corner {
-  background: #e6f1ed;
 }
 
 /* ── Layout ── */

@@ -7,7 +7,7 @@ window.siteArticles = [
   {
     href: 'skill-anglictina-vyukove-materialy.html',
     title: 'Jeden SKILL, sedm výukových materiálů: AI pomocník pro angličtinu',
-    summary: 'Jeden otevřený SKILL pro učitele angličtiny, který pomáhá připravit sedm druhů materiálů. Obsahuje návody pro ChatGPT, Claude a Gemini a kompletní ZIP ke stažení.',
+    summary: 'Jeden otevřený SKILL pro učitele angličtiny, který pomáhá připravit sedm druhů materiálů. Obsahuje kompletní ZIP a návody pro ChatGPT, Claude a import do Dovedností Gemini.',
     category: 'Angličtina',
     date: '2026-11-01',
     dateLabel: '1. listopadu 2026',
@@ -34,7 +34,7 @@ window.siteArticles = [
   {
     href: 'asistent-ucitele-osobni-ai-asistent.html',
     title: 'Asistent učitele: Pomocník, který pedagogům dosud chyběl',
-    summary: 'Každý učitel si zaslouží vlastního asistenta. Ukazujeme, čím se osobní AI asistent liší od běžného chatbota, jak může pomáhat s přípravami, plánováním a administrativou – a proč o důležitých krocích musí dál rozhodovat učitel.',
+    summary: 'Každý učitel si zaslouží vlastního asistenta. Ukazujeme, čím se osobní AI asistent liší od běžného chatbota, jak může pomáhat s přípravami, plánováním a administrativou – a proč o důležitých krocích rozhoduje učitel. Článek zahrnuje přechod od Robotů Gem k Dovednostem.',
     category: 'AI asistenti',
     date: '2026-10-25',
     dateLabel: '25. října 2026',
@@ -87,7 +87,7 @@ window.siteArticles = [
   {
     href: 'gemini-skills-pro-ucitele.html',
     title: 'Gemini Skills pro učitele: jednou nastavíte, pak už Gemini ví, jak má pracovat',
-    summary: 'První Gemini Skill krok za krokem a Teacher Skill Library: osm hotových pracovních postupů ke zkopírování, jejich kombinace a kontrola výsledku.',
+    summary: 'První Dovednost v Gemini krok za krokem, dostupnost podle účtu a osm pracovních postupů ke zkopírování a kombinování.',
     platforms: ['gemini'],
     category: 'Google Gemini',
     contentType: 'guide',
@@ -236,7 +236,7 @@ window.siteArticles = [
     href: 'gemini-storybook-navod-pro-ucitele.html',
     title: 'Gemini Storybook: jak vytvořit ilustrovaný příběh pro výuku',
     platforms: ['gemini'],
-    summary: 'Praktický návod od výukového cíle přes zadání a kontrolu až po použití ilustrovaného příběhu ve třídě.',
+    summary: 'Praktický návod od zadání příběhu v chatu Gemini přes kontrolu výstupu až po použití ve třídě.',
     category: 'Nástroj krok za krokem',
     contentType: 'tool-guide',
     date: '2026-09-15',
@@ -262,7 +262,7 @@ window.siteArticles = [
   {
     href: 'ai-novinka-datovi-agenti-lidske-schvaleni.html',
     title: 'AI ve vzdělávání: datoví agenti, lidské schvalování a bezpečnější automatizace',
-    summary: 'Datoví agenti, lidské schvalování akcí a principy bezpečnější automatizace pro školy. Praktické souvislosti pro učitele.',
+    summary: 'Datoví agenti, lidské schvalování a bezpečnější automatizace pro školy. Navigace usnadňuje návrat k vybraným kapitolám.',
     category: 'Novinka',
     date: '2026-09-14',
     dateLabel: '14. září 2026',
@@ -341,13 +341,13 @@ window.siteArticles = [
   {
     href: 'ai-workflow-gemini-notebook-ai-agent.html',
     title: 'Jak vytvořit chytrý učitelský sešit v Gemini Notebooku pomocí AI agenta',
-    platforms: ['gemini', 'claude'],
     summary: 'Praktický workflow od účelu a hierarchie zdrojů přes rešerši a ověření až po nastavení, testování a aktualizaci tematického sešitu.',
     category: 'Workflow',
     date: '2026-09-08',
     dateLabel: '8. září 2026',
     icon: '📓',
     tags: ['Gemini Notebook', 'AI agent', 'Claude'],
+    platforms: ['gemini', 'claude'],
     topics: ['gemini-notebook'],
     directoryOrder: 3,
     directoryTitle: "Chytrý učitelský sešit pomocí AI agenta",
@@ -830,14 +830,14 @@ window.siteArticles = [
   {
     href: 'ai-workflow-prep-edit.html',
     title: 'PREP + EDIT: Praktický workflow pro práci s AI',
-    platforms: ['chatgpt'],
     summary: 'Šest kroků pro bezpečnější tvorbu školních materiálů: zdroj, zadání, návrh AI, kontrola, ověření a schválení.',
     category: 'Workflow',
     date: '2026-08-25',
     dateLabel: '25. srpna 2026',
     icon: '🧩',
     tags: ['PREP + EDIT', '6 kroků'],
-    badgeClass: 'badge-gold'
+    badgeClass: 'badge-gold',
+    platforms: ['chatgpt']
   },
   {
     href: 'ai-navod-edit-kontrola.html',
@@ -866,50 +866,50 @@ window.siteArticles = [
   {
     href: 'ai-workflow-18-promptu.html',
     title: '18 praktických AI promptů pro učitele',
-    platforms: ['chatgpt'],
     summary: 'Šablony pro plánování hodin, pracovní listy, diferenciaci, testy, konverzaci, zpětnou vazbu a EDIT.',
     category: 'Workflow',
     date: '2026-08-25',
     dateLabel: '25. srpna 2026',
     icon: '🧰',
     tags: ['Prompty', '18 šablon'],
+    platforms: ['chatgpt'],
     badgeClass: 'badge-gold'
   },
   {
     href: 'ai-workflow-8-otazek.html',
     title: '8 otázek, které by si měl učitel položit při práci s AI',
-    platforms: ['chatgpt'],
     summary: 'Rychlé otázky pro posouzení přínosu, spolupráce, učení žáků, bezpečnosti a lidské odpovědnosti.',
     category: 'Workflow',
     date: '2026-08-25',
     dateLabel: '25. srpna 2026',
     icon: '❓',
     tags: ['Reflexe', 'Bezpečnost'],
-    badgeClass: 'badge-mint'
+    badgeClass: 'badge-mint',
+    platforms: ['chatgpt']
   },
   {
     href: 'ai-workflow-udl-ai.html',
     title: 'UDL + AI: Jak přizpůsobit výuku různým žákům',
-    platforms: ['chatgpt'],
     summary: 'Jak připravit různé úrovně podpory, varianty materiálu a způsoby výstupu bez snížení vzdělávacího cíle.',
     category: 'Workflow',
     date: '2026-08-25',
     dateLabel: '25. srpna 2026',
     icon: '🧩',
     tags: ['UDL', 'Diferenciace'],
-    badgeClass: 'badge-mint'
+    badgeClass: 'badge-mint',
+    platforms: ['chatgpt']
   },
   {
     href: 'ai-workflow-usetri-praci.html',
     title: 'Jak může AI skutečně ušetřit učiteli práci',
-    platforms: ['chatgpt'],
     summary: 'Praktické rozdělení práce mezi AI a učitele: návrhy, varianty, převody, kontrola a rozhodování.',
     category: 'Workflow',
     date: '2026-08-25',
     dateLabel: '25. srpna 2026',
     icon: '⏱️',
     tags: ['Efektivita', 'Workflow'],
-    badgeClass: 'badge-gold'
+    badgeClass: 'badge-gold',
+    platforms: ['chatgpt']
   },
   {
     href: 'ai-novinka-gemini-notebook-sablona.html',

@@ -17,12 +17,6 @@
   box-sizing: border-box;
 }
 
-html,
-* {
-  scrollbar-color: #087f70 #e6f1ed;
-  scrollbar-width: thin;
-}
-
 html {
   scroll-behavior: smooth;
 }
@@ -38,28 +32,6 @@ body.workflow-page {
 
 .workflow-page a {
   color: inherit;
-}
-
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: #e6f1ed;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #087f70;
-  border-radius: 3px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #07584f;
-}
-
-::-webkit-scrollbar-corner {
-  background: #e6f1ed;
 }
 
 .workflow-shell {
@@ -554,6 +526,10 @@ body.workflow-page {
   border-radius: 0 16px 16px 0;
   background: rgba(0, 212, 168, 0.06);
   color: #b8d9d6;
+}
+/* The product directories use a light quotation panel. */
+.workflow-page.catalog-product-page .article-content blockquote strong {
+  color: inherit;
 }
 
 .workflow-page .article-prompt {
@@ -1789,6 +1765,11 @@ body.workflow-page {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html:has(body.workflow-page),
+  html:has(body.tool-guide-page) {
+    scroll-behavior: auto !important;
+  }
+
   .workflow-page,
   .workflow-page *,
   .tool-guide-page,

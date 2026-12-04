@@ -1,0 +1,596 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+body.ai-agent-light-page.light-background-pilot.workflow-page {
+  --agent-ink: #102d2b;
+  --agent-text: #25343d;
+  --agent-muted: #52675f;
+  --agent-green: #07584f;
+  --agent-green-strong: #087568;
+  --agent-paper: #fffefa;
+  --agent-soft: #f2f6f1;
+  --agent-card: #ffffff;
+  --agent-line: #dfe8e1;
+  background: var(--agent-paper);
+  color: var(--agent-text);
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-shell {
+  color: var(--agent-ink);
+  background: linear-gradient(180deg, #ffffff 0%, #fffefa 58%, #f4f6ef 82%, #fffefa 100%);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-shell::after { display: none; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-topbar,
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero {
+  width: min(1320px, calc(100% - 64px));
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-topbar {
+  padding: 19px 0;
+  border-bottom: 1px solid #e5e7e1;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .nav-logo {
+  color: var(--agent-ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 1.25rem;
+  letter-spacing: -0.025em;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .nav-logo span { color: var(--agent-green); }
+body.ai-agent-light-page.light-background-pilot.workflow-page .nav-logo-icon { width: 44px; height: 44px; flex-basis: 44px; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-back {
+  border-color: #cbd9d3;
+  background: rgba(255, 255, 255, 0.84);
+  color: var(--agent-green);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-back:hover,
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-back:focus-visible {
+  border-color: #8bb8a9;
+  background: #e6f1ed;
+  color: #063f39;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero {
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: clamp(32px, 5vw, 76px);
+  padding: clamp(36px, 4vw, 60px) 0 clamp(38px, 5vw, 62px);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-eyebrow {
+  color: var(--agent-green);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-eyebrow::before { background: #168f7c; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero h1 {
+  max-width: 760px;
+  margin: 18px 0 16px;
+  color: var(--agent-ink);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.35rem, 5.2vw, 4.35rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.07;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero h1 span { color: var(--agent-green); }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero-lead {
+  max-width: 660px;
+  color: #344b45;
+  font-size: clamp(1rem, 1.45vw, 1.16rem);
+  line-height: 1.65;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-meta { gap: 8px; margin-top: 24px; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-meta span {
+  padding: 7px 11px;
+  border: 1px solid #d2e2db;
+  background: #eaf3ef;
+  color: #254b43;
+  font-size: 0.76rem;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-route {
+  gap: 10px;
+  padding-block: 10px;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-route::before { border-color: #aac8bc; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage {
+  min-height: 82px;
+  padding: 14px 17px;
+  border-color: #dce8e2;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 4px 14px rgba(22, 55, 43, 0.06);
+  backdrop-filter: none;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage::before {
+  border-color: #f2f6f1;
+  background: #168f7c;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage-number,
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage:nth-child(even) .workflow-stage-number {
+  border-radius: 13px;
+  background: #e6f1ed;
+  color: #07584f;
+  font-weight: 800;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage strong { color: #173b35; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage small { color: #52675f; }
+
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-news-panel {
+  border-color: #d5e5dc;
+  background: linear-gradient(145deg, #ffffff 0%, #f2f6f1 100%);
+  box-shadow: 0 8px 24px rgba(22, 55, 43, 0.08);
+  color: var(--agent-text);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-news-panel-label {
+  background: #e6f1ed;
+  color: var(--agent-green);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-news-panel h2 {
+  color: var(--agent-ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-news-panel p {
+  color: var(--agent-muted);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-news-panel-meta span {
+  border-color: #d2e2db;
+  background: #f2f6f1;
+  color: #35524c;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-main {
+  width: min(1180px, calc(100% - 64px));
+  padding: clamp(24px, 3vw, 40px) 0 82px;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article {
+  border-color: #e5e7e1;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 8px 28px rgba(23, 56, 47, 0.07);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article-intro {
+  padding: clamp(25px, 4vw, 42px) clamp(25px, 6vw, 74px) 25px;
+  border-color: #e5e7e1;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article-summary {
+  color: #52675f;
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  line-height: 1.65;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content {
+  color: #25343d;
+  font-size: 1rem;
+  line-height: 1.78;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content h2,
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content h3 {
+  color: var(--agent-ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+  letter-spacing: -0.025em;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content .article-lead { color: #344b45; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content strong { color: #173b35; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content blockquote {
+  color: var(--agent-text);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article-intro .workflow-article-meta {
+  color: var(--agent-muted);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-output-flow span {
+  color: var(--agent-green);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content a {
+  color: #07584f;
+  text-decoration-color: rgba(7, 88, 79, 0.45);
+  text-underline-offset: 3px;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content a:hover,
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content a:focus-visible { color: #063f39; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content .article-prompt {
+  border-left-color: #168f7c;
+  background: #eef5ef;
+  color: #294b41;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content .article-prompt strong {
+  color: #07584f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article .article-figure figcaption {
+  color: var(--agent-muted);
+}
+
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article .article-figure img {
+  border-color: #dfe8e1;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(22, 55, 43, 0.1);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-bonus {
+  border-color: #d5e5dc;
+  background: linear-gradient(145deg, #f5f8f3, #eaf3ef);
+  color: #294b41;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-bonus summary {
+  color: #173b35;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-bonus summary::marker { color: #087568; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-bonus[open] summary { border-color: #d5e5dc; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related { padding-top: clamp(48px, 7vw, 82px); }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-card {
+  border-color: #dfe8e1;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(22, 55, 43, 0.05);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-card .workflow-card-number {
+  background: #e6f1ed;
+  color: #07584f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .copilot-article-meta,
+body.ai-agent-light-page.light-background-pilot.workflow-page .perplexity-article-meta {
+  color: #07584f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-heading h2,
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-card h3 { color: var(--agent-ink); }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-heading p,
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-card p { color: #52675f; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-card a { color: #07584f; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-card a:hover { color: #063f39; }
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-footer {
+  border-top: 1px solid #dfe8e1;
+  background: #f2f6f1;
+  color: #35524c;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-footer a,
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-footer .site-footer-mark { color: #07584f; }
+body.ai-agent-light-page.light-background-pilot.workflow-page :focus-visible {
+  outline: 3px solid #087568;
+  outline-offset: 3px;
+}
+
+@media (max-width: 980px) {
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    gap: 26px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero h1 { font-size: clamp(2.35rem, 5.7vw, 3.65rem); }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage { grid-template-columns: 44px minmax(0, 1fr); gap: 12px; }
+}
+@media (max-width: 960px) {
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .site-nav {
+    min-height: 68px;
+    width: calc(100% - 32px);
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .brand-symbol {
+    width: 49px;
+    height: 49px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .menu-toggle {
+    display: flex;
+    width: 43px;
+    height: 43px;
+    flex: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px;
+    border: 1px solid #d9e4df;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .nav-content {
+    position: absolute;
+    z-index: 41;
+    top: 68px;
+    left: 0;
+    right: 0;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    padding: 14px 22px 18px;
+    background: #fff;
+    border-bottom: 1px solid #e4e9e5;
+    box-shadow: 0 12px 18px #132b1b13;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .nav-content.is-open {
+    display: flex;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .nav-content .site-nav-pilot {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .site-nav-pilot .site-nav-area {
+    width: 100%;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .site-nav-pilot .site-nav-area > summary {
+    padding: .65rem;
+    font-size: 15px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .site-nav-pilot > a {
+    padding: .65rem;
+    font-size: 15px;
+    white-space: normal;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .site-nav-pilot .site-nav-panel {
+    position: static;
+    min-width: 0;
+    margin: 0 0 .45rem;
+    border-radius: .45rem;
+    box-shadow: none;
+  }
+}
+@media (max-width: 920px) {
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .copilot-articles-grid .workflow-related-card {
+    grid-template-columns: 40px minmax(0, 1fr);
+    row-gap: 8px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .copilot-articles-grid .workflow-card-number {
+    grid-row: 1 / span 4;
+    align-self: start;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .copilot-articles-grid .copilot-article-meta,
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .copilot-articles-grid .workflow-related-card h3,
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .copilot-articles-grid .workflow-related-card p,
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .copilot-articles-grid .copilot-article-link {
+    grid-column: 2;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .perplexity-articles-grid .workflow-related-card {
+    grid-template-columns: 40px minmax(0, 1fr);
+    row-gap: 8px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .perplexity-articles-grid .workflow-card-number {
+    grid-row: 1 / span 4;
+    align-self: start;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .perplexity-articles-grid .perplexity-article-meta,
+  body.ai-agent-light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .perplexity-articles-grid .workflow-related-card h3,
+  body.ai-agent-light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .perplexity-articles-grid .workflow-related-card p,
+  body.ai-agent-light-page.light-background-pilot.workflow-page[data-site-navigation-area="prepare"] .perplexity-articles-grid .perplexity-article-link {
+    grid-column: 2;
+  }
+}
+@media (max-width: 960px) {
+  html:not(.js) body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .site-nav {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  html:not(.js) body.ai-agent-light-page.light-background-pilot.workflow-page.site-navigation-enabled[data-site-navigation-area="prepare"] .nav-content {
+    position: static;
+    display: flex;
+    width: 100%;
+    padding: 10px 16px;
+    box-shadow: none;
+  }
+}
+@media (max-width: 760px) {
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-topbar,
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero,
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-main {
+    width: calc(100% - 36px);
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+    padding: 42px 0 32px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero h1 {
+    max-width: 620px;
+    margin: 15px 0 13px;
+    font-size: clamp(2.2rem, 8vw, 3.5rem);
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-route {
+    max-width: 680px;
+    padding-left: 27px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage { min-height: 72px; padding: 12px; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-main { padding-top: 20px; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article { border-radius: 17px; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article-intro {
+    padding: 24px 22px 21px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .article-content { padding-inline: 22px; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-related-heading p { text-align: left; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-footer { padding-inline: 18px; }
+}
+@media (max-width: 420px) {
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-topbar,
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-hero,
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-main { width: calc(100% - 28px); }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .nav-logo { gap: 7px; font-size: 1.02rem; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .nav-logo-icon { width: 38px; height: 38px; flex-basis: 38px; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-back { padding: 8px 10px; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-meta { gap: 7px; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-meta span { padding: 6px 9px; font-size: 0.7rem; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage {
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 10px;
+    padding: 11px 10px;
+  }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage-number { width: 38px; height: 38px; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage strong { font-size: 0.9rem; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-stage small { font-size: 0.76rem; }
+  body.ai-agent-light-page.light-background-pilot.workflow-page .article-content { padding-inline: 18px; }
+}
+
+/* Wave 8: the shared tool-guide components use the approved light article palette. */
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-shell {
+  color: var(--agent-ink);
+  background: linear-gradient(180deg, #ffffff 0%, #fffefa 58%, #f4f6ef 82%, #fffefa 100%);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-shell::before,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-shell::after {
+  display: none;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-copy,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-visual,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-meta-card,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-use-card,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-step,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-callout,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-warning,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-output-card,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-question-card,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-activity-card {
+  border-color: #dfe8e1;
+  background: linear-gradient(145deg, #ffffff 0%, #f2f6f1 100%);
+  box-shadow: 0 8px 24px rgba(22, 55, 43, 0.07);
+  color: #25343d;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-eyebrow,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-label,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-meta-card strong,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-mini-flow span,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-visual strong {
+  color: #07584f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-meta-card span,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-visual p,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-visual small,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-visual div {
+  color: #52675f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-icon { border-color:#d2e2db; background:#e6f1ed; color:#07584f; box-shadow:0 0 0 12px rgba(22,143,124,.06); }
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-mini-flow span { border-color:#d2e2db; background:#fff; color:#07584f; }
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-mini-flow b { color:#087568; }
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero h1 span {
+  color: #087568;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .tool-guide-cover,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .tool-guide-cover img {
+  border-color: #dfe8e1;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(22, 55, 43, 0.07);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main [class*="tool-guide-"]:not(a):not(button):not(input),
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .teaching-example,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .article-bonus.teacher-skill {
+  border-color: #dfe8e1;
+  background-color: #f7faf6;
+  color: #25343d;
+  box-shadow: 0 5px 18px rgba(22, 55, 43, 0.05);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-body {
+  border-color: #dfe8e1;
+  background: #fffefa;
+  color: #25343d;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-button {
+  border-color: #9fcab2;
+  background: #e6f1ed;
+  color: #07584f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-button:hover,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-button:focus-visible,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-button.copied {
+  border-color: #07584f;
+  background: #d3e9dc;
+  color: #063f39;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-feedback {
+  color: #07584f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .article-bonus,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .article-bonus strong,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .article-bonus a {
+  color: #25343d;
+}
+@media (max-width: 640px) {
+  body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .tool-guide-hero-visual {
+    padding: 28px 18px;
+    border-radius: 20px;
+  }
+}
+
+
+/* Keep technical inline examples readable on narrow article cards. */
+body.ai-agent-light-page.light-background-pilot.workflow-page .article-content code {
+  overflow-wrap: anywhere;
+}
+
+
+/* Wave 13: light surfaces for the existing interactive guides and project gallery. */
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .article-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid #dfe8e1;
+  border-radius: 12px;
+  background: #ffffff;
+  -webkit-overflow-scrolling: touch;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .article-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  background: #ffffff;
+  color: #25343d;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .article-table th {
+  background: #eaf3ef;
+  color: #173b35;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .article-table th,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .article-table td {
+  border-color: #dfe8e1;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .prompt-card {
+  border-color: #dfe8e1;
+  background: #ffffff;
+  color: #25343d;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-button {
+  border-color: #9fcab2;
+  background: #e6f1ed;
+  color: #07584f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-button:hover,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-button:focus-visible,
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-button.copied {
+  border-color: #07584f;
+  background: #d3e9dc;
+  color: #063f39;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page.tool-guide-page .workflow-main .prompt-copy-feedback {
+  color: #07584f;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-project-preview {
+  background: #f2f6f1;
+  border-bottom-color: #dfe8e1;
+}
+@media (max-width: 640px) {
+  body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+/* Wave 14: keep the NotebookLM cover panel in the shared light hero. */
+body.ai-agent-light-page.light-background-pilot.workflow-page .philosophy-hero-cover {
+  border-color: #dfe8e1;
+  background: #f2f6f1;
+  box-shadow: 0 10px 30px rgba(23, 56, 47, 0.08);
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .philosophy-hero-cover::before,
+body.ai-agent-light-page.light-background-pilot.workflow-page .philosophy-hero-cover::after { display: none; }
+
+
+/* Keep the long school-rules contents usable without making mobile pages excessively tall. */
+body.wave16-ai-rules .article-content-navigation nav {
+  max-height: calc(100vh - var(--nav-height, 0px) - 5.25rem);
+  overflow-y: auto;
+}
+
+@media (max-width: 960px) {
+  body.wave16-ai-rules .article-content-navigation nav {
+    max-height: min(45vh, 360px);
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+  }
+}
+
+/* Wave 23 skip links on migrated workflow directories. */
+body.ai-agent-light-page.light-background-pilot.workflow-page .skip-link {
+  position: fixed; z-index: 150; top: -5rem; left: 1rem; padding: .7rem 1rem;
+  border: 2px solid #07584f; border-radius: 8px; background: #fff; color: #173b35;
+  box-shadow: 0 4px 18px #102d2b30;
+}
+body.ai-agent-light-page.light-background-pilot.workflow-page .skip-link:focus { top: 1rem; }
+
