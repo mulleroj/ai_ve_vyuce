@@ -53,16 +53,52 @@
     }
   };
 
+  const scroller = document.scrollingElement;
+  let anchor = null;
+  let reachedAnchor = false;
+  let previousScrollY = window.scrollY;
+
+  const selectAnchor = item => {
+    anchor = item;
+    reachedAnchor = false;
+    previousScrollY = window.scrollY;
+    if (anchor) setCurrent(anchor);
+  };
+
+  const findHashTarget = () => items.find(item => item.link.hash === location.hash);
+
   navigation.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 ||
+        event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest?.('a[href^="#"]');
-    const selected = items.find(item => item.link === link);
-    if (selected) setCurrent(selected);
+    const item = items.find(candidate => candidate.link === link);
+    if (item) selectAnchor(item);
   });
 
-  const initial = items.find(item => item.heading.id === decodeURIComponent(location.hash.slice(1))) || items[0];
-  setCurrent(initial);
+  selectAnchor(findHashTarget());
+  if (!anchor) setCurrent(items[0]);
 
   const updateCurrent = () => {
+    if (anchor) {
+      const scrollY = window.scrollY;
+      const margin = parseFloat(getComputedStyle(anchor.heading).scrollMarginTop) || 0;
+      const padding = parseFloat(getComputedStyle(scroller).scrollPaddingTop) || 0;
+      const target = scrollY + anchor.heading.getBoundingClientRect().top - margin - padding;
+      const destination = Math.max(0, Math.min(target, scroller.scrollHeight - scroller.clientHeight));
+      const distance = Math.abs(scrollY - destination);
+      const approaching = Math.abs(previousScrollY - destination) >= distance;
+      previousScrollY = scrollY;
+
+      // Preserve the explicit choice during the native jump and at its final position,
+      // including when the document end prevents the heading from reaching its offset.
+      if (distance <= 1) {
+        reachedAnchor = true;
+        return;
+      }
+      if (!reachedAnchor && approaching) return;
+      anchor = null;
+    }
+
     const marker = Math.min(window.innerHeight * 0.34, 240);
     const passed = items.filter(item => item.heading.getBoundingClientRect().top <= marker);
     setCurrent(passed[passed.length - 1] || items[0]);
@@ -78,6 +114,10 @@
     });
   };
 
+  window.addEventListener('hashchange', () => {
+    selectAnchor(findHashTarget());
+    scheduleCurrent();
+  });
   window.addEventListener('scroll', scheduleCurrent, { passive: true });
   window.addEventListener('resize', scheduleCurrent, { passive: true });
 
