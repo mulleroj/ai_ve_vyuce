@@ -80,12 +80,16 @@ function resolveLocalPath(root, pathname, baseDir = root) {
   return resolved;
 }
 
-function listHtmlFiles(directory) {
+// Tyto kořenové adresáře obsahují vstupy generátorů, nikoli stránky projektu.
+const ARTICLE_SOURCE_DIRECTORIES = new Set(['content', 'templates']);
+
+function listHtmlFiles(directory, sourceTree = false) {
   const files = [];
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
     if (entry.name === '.git' || entry.name === 'node_modules') continue;
     const fullPath = path.join(directory, entry.name);
     if (entry.isDirectory()) {
+      if (sourceTree && ARTICLE_SOURCE_DIRECTORIES.has(entry.name)) continue;
       files.push(...listHtmlFiles(fullPath));
     } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.html')) {
       files.push(fullPath);
@@ -229,7 +233,8 @@ function main() {
 
   let htmlFiles = [];
   try {
-    htmlFiles = listHtmlFiles(root);
+    const sourceTree = fs.existsSync(path.join(root, 'scripts', 'publishing', 'public-files.json'));
+    htmlFiles = listHtmlFiles(root, sourceTree);
   } catch (scanError) {
     error(`Cannot scan HTML files: ${scanError.message}`);
   }

@@ -1,6 +1,6 @@
 # Šablona praktických návodů a workflow
 
-Dvě pilotní stránky používají samostatný design v `css/guide-article.css`. Jejich zdrojové obsahové fragmenty, hlavičky, metadata, přehledy postupu, související odkazy a patičky jsou popsány v `content/guides/articles.json` a složkách pro jednotlivé stránky. Šablona stránky se sestavuje deterministicky skriptem `scripts/build-guide-articles.js`.
+Dvě pilotní stránky používají světlou rodinu `css/guide-article.css` a společné komponenty webu. `content/guides/articles.json` eviduje metadata, obsahové fragmenty, přehled postupu, související odkazy a historické kontrolované fragmenty patiček. Vykreslenou globální hlavičku a patičku doplňuje `scripts/render-site-layout.js`. Šablona se sestavuje deterministicky skriptem `scripts/build-guide-articles.js`. Společné požadavky určuje [redakční standard](editorial-skills-audit/R4/EDITORIAL-STANDARD.md).
 
 ## Kontrola a sestavení
 

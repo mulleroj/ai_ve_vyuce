@@ -9,3 +9,7 @@
 - Před dokončením zkontroluj, že katalog nemá duplicitní `href`, všechny odkazy existují a index skutečně zobrazí očekávaných šest nejnovějších článků.
 
 Chybějící záznam v `js/site-articles.js` znamená neúplně zveřejněný článek.
+
+## Redakční postup pro články
+
+Před výběrem předlohy nebo změnou detailu výslovně načti [společný redakční standard](./docs/editorial-skills-audit/R4/EDITORIAL-STANDARD.md). Společná projektová pravidla mají přednost před pokyny lokálních skillů.

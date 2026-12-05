@@ -33,13 +33,13 @@ Generated karty v předmětových stránkách a v `aktivity.html` neupravujte ru
 
 ## Články
 
-`js/site-articles.js` obsahuje metadata katalogu: mimo jiné `href`, `title`, `summary`, `category`, `date`, `dateLabel`, `icon`, `tags` a `badgeClass`. Detailní HTML článku je stále udržované ručně. Při přidání nebo úpravě článku musí katalog a detailní stránka zůstat obsahově synchronizované, zejména v `title`, `summary` a `date`.
+Pro výběr předlohy, zdroj detailu, katalogizaci a kontrolu používejte [společný redakční standard](docs/editorial-skills-audit/R4/EDITORIAL-STANDARD.md). Generované magazíny a návody upravujte přes jejich manifest a vstupy. Ostatní detaily se udržují ručně ve stávající světlé rodině.
 
-`node scripts/validate-content.js` kontroluje strukturu katalogu, lokální cíle, duplicity, odkazy a možné opomenutí článku. Nenahrazuje redakční porovnání metadat s detailní stránkou. Pro články proto nevytvářejte nový generátor.
+`node scripts/validate-content.js` kontroluje katalog, skutečné HTML stránky ve zdrojovém stromu a jejich místní odkazy. Nad sestavenou distribucí spusťte `node scripts/validate-content.js --root "<publish>"`. Shodu titulu, perexu a data s detailem ověřte také redakčně.
 
 ## Společná patička
 
-Každá veřejná HTML stránka musí před `</body>` načítat `js/site-footer.js` (u stránek v podsložce odpovídající relativní cestu, například `../js/site-footer.js`). Skript centrálně vykresluje označení `AI + 👤 | HUMAN IN THE LOOP` do existující patičky a u workflow stránky bez patičky ji vytvoří. Novou stránku založte podle tohoto standardu a ověřte ji příkazem `node scripts/check-site-footer.js`.
+Veřejná obsahová stránka používá statickou patičku z `templates/shared/site-footer.html` včetně označení `AI + 👤 | HUMAN IN THE LOOP`. U generovaných článků součást vkládá `scripts/render-site-layout.js`. Kontrola `node scripts/check-site-footer.js` ověřuje výslednou podobu. `js/site-footer.js` má roli zpětné kompatibility pro starší výstupy.
 
 ## Kontrola před commitem
 

@@ -1,0 +1,5 @@
+interface:
+  display_name: "AI ve výuce – redakční skill 2.0.1"
+  short_description: "Tvorba a integrace článků webu AI ve výuce"
+  brand_color: "#07584f"
+  default_prompt: "Použij $ai-ve-vyuce-article-pages pro redakční a technickou přípravu článku webu AI ve výuce."
