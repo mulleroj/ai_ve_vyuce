@@ -76,17 +76,22 @@ function buildHeadings(bodySource) {
     const originalId = idAttribute ? decodeEntities(idAttribute[2]) : '';
     const baseId = originalId || slugify(innerHtml);
     let id = baseId;
-    let suffix = 2;
-    while (usedIds.has(id)) id = `${baseId}-${suffix++}`;
+    if (originalId) {
+      if (usedIds.has(originalId)) throw new Error(`Duplicate heading ID in article body: ${originalId}`);
+    } else {
+      let suffix = 2;
+      while (usedIds.has(id)) id = `${baseId}-${suffix++}`;
+    }
     usedIds.add(id);
 
     const headingText = plainText(innerHtml);
     const label = headingText.replace(/^\s*\d+\s*[.)\u2013\u2014:-]?\s*/u, '').trim() || headingText;
     headings.push({ level, id, label });
 
-    const nextAttributes = idAttribute
+    let nextAttributes = idAttribute
       ? attributes.replace(idAttribute[0], `id="${escapeHtml(id)}"`)
       : `${attributes} id="${escapeHtml(id)}"`;
+    if (!/\btabindex\s*=/i.test(nextAttributes)) nextAttributes += ' tabindex="-1"';
     return `<h${level}${nextAttributes}>${innerHtml}</h${level}>`;
   });
 
@@ -220,6 +225,9 @@ function validateRendered(html, article) {
   }
 }
 
+const { render: renderHeader } = require('./build-site-header');
+const { renderSiteLayout } = require('./render-site-layout');
+
 function renderArticle(article, catalogEntry) {
   if (!catalogEntry) throw new Error(`${article.file}: no matching central-catalog record`);
   if (catalogEntry.contentType !== 'magazine') throw new Error(`${article.file}: set contentType to 'magazine' only after applying this template`);
@@ -229,7 +237,7 @@ function renderArticle(article, catalogEntry) {
   const toc = renderToc(headings);
   const rendered = template('page')
     .replace('{{SEO_META}}', renderSeo(article, catalogEntry))
-    .replace('{{NAVIGATION}}', template('navigation'))
+    .replace('{{NAVIGATION}}', renderHeader(article.file))
     .replace('{{HERO}}', renderHero(article, catalogEntry))
     .replace('{{GRID_CLASS}}', toc ? '' : ' magazine-reading-grid-no-toc')
     .replace('{{TOC}}', toc)
@@ -246,7 +254,7 @@ function renderArticle(article, catalogEntry) {
   if (headingText !== catalogEntry.title.replace(/\s+/g, ' ').trim()) {
     throw new Error(`${article.file}: hero H1 must match the catalog title`);
   }
-  return { html: rendered, headingCount: headings.length };
+  return { html: renderSiteLayout(article.file, rendered), headingCount: headings.length };
 }
 
 function main() {
@@ -260,12 +268,11 @@ function main() {
     const catalogEntry = catalogByHref.get(article.file);
     const { html, headingCount } = renderArticle(article, catalogEntry);
     const destination = path.join(ROOT, article.file);
-    if (checkOnly) {
-      const currentHtml = fs.existsSync(destination) ? fs.readFileSync(destination, 'utf8').replace(/\r\n/g, '\n') : null;
-      if (currentHtml !== html.replace(/\r\n/g, '\n')) {
-        throw new Error(`${article.file}: generated HTML is out of date; run node scripts/build-magazine-articles.js`);
-      }
+    const currentHtml = fs.existsSync(destination) ? fs.readFileSync(destination, 'utf8').replace(/\r\n/g, '\n') : null;
+    if (currentHtml === html.replace(/\r\n/g, '\n')) {
       console.log(`OK ${article.file}: ${headingCount} headings, static body and generated table of contents`);
+    } else if (checkOnly) {
+      throw new Error(`${article.file}: generated HTML is out of date; run node scripts/build-magazine-articles.js`);
     } else {
       fs.writeFileSync(destination, html, 'utf8');
       console.log(`Wrote ${article.file}: ${headingCount} headings, static body and generated table of contents`);

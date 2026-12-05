@@ -4,253 +4,13 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hotoví AI asistenti pro učitele | Katalog GPTs, Gems a projektů</title>
+    <title>Hotoví AI asistenti pro učitele | Katalog GPTs, Gemini a projektů</title>
     <meta name="description"
-        content="Hotoví AI asistenti pro učitele: Custom GPTs, Gemini Gems, Claude projekty a další specializované nástroje s popisem, promptem a odkazy." />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <style>
-        .catalog-grid {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .catalog-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-lg);
-            overflow: hidden;
-            transition: var(--transition);
-            display: grid;
-            grid-template-columns: 60px 200px 1fr 150px;
-            align-items: center;
-            gap: 24px;
-            padding: 16px 24px;
-        }
-
-        .catalog-card:hover {
-            border-color: var(--border-hover);
-            transform: translateX(4px);
-            background: rgba(255, 255, 255, 0.02);
-        }
-
-        .catalog-card-img {
-            width: 50px;
-            height: 50px;
-            border-radius: var(--radius-md);
-            object-fit: cover;
-            border: 1px solid var(--border);
-        }
-
-        .catalog-card-info {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .catalog-card-title {
-            font-size: 1.1rem;
-            font-weight: 700;
-            line-height: 1.2;
-        }
-
-        .catalog-card-platform {
-            font-size: 0.75rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .catalog-card-desc {
-            font-size: 0.9rem;
-            color: var(--text-secondary);
-            line-height: 1.5;
-        }
-
-        .catalog-card-action {
-            display: flex;
-            justify-content: flex-end;
-        }
-
-        @media(max-width:900px) {
-            .catalog-card {
-                grid-template-columns: 60px 1fr;
-                gap: 16px;
-            }
-
-            .catalog-card-desc {
-                grid-column: 1 / -1;
-            }
-
-            .catalog-card-action {
-                grid-column: 1 / -1;
-                justify-content: flex-start;
-            }
-        }
-
-        .platform-gpt {
-            color: #00a67e;
-        }
-
-        .platform-gem {
-            color: #4285f4;
-        }
-
-        .platform-claude {
-            color: #de7c3c;
-        }
-
-        .platform-multi {
-            color: #c084fc;
-        }
-
-        .platform-copilot {
-            color: #0078d4;
-        }
-
-        .filter-bar {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 32px;
-        }
-
-        .filter-btn {
-            padding: 8px 18px;
-            border-radius: 100px;
-            border: 1px solid var(--border);
-            background: transparent;
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-            cursor: pointer;
-            transition: var(--transition);
-            font-family: inherit;
-        }
-
-        .filter-btn:hover {
-            border-color: var(--border-hover);
-            color: var(--text-primary);
-        }
-
-        .filter-btn.active {
-            background: rgba(138, 43, 226, 0.15);
-            border-color: rgba(138, 43, 226, 0.4);
-            color: #c084fc;
-        }
-
-        .empty-state {
-            text-align: center;
-            padding: 60px 20px;
-            color: var(--text-muted);
-        }
-
-        .empty-state-icon {
-            font-size: 3rem;
-            margin-bottom: 16px;
-            opacity: 0.5;
-        }
-
-        .empty-state p {
-            font-size: 0.95rem;
-            line-height: 1.6;
-        }
-
-        @media(max-width:600px) {
-            .catalog-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* Hero animations */
-        .hero-interactive {
-            position: relative;
-            overflow: hidden;
-        }
-
-        @keyframes fadeSlideUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes fadeSlideRight {
-            from {
-                opacity: 0;
-                transform: translateX(40px) scale(0.95);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateX(0) scale(1);
-            }
-        }
-
-        .hero-img-wrap {
-            animation: fadeSlideRight 0.8s ease 0.4s both;
-            border-radius: var(--radius-lg);
-            transition: transform 0.3s ease;
-        }
-
-        .hero-img-wrap:hover {
-            transform: scale(1.05) translateY(-5px);
-        }
-
-        .hero-img-wrap img {
-            border-radius: var(--radius-lg);
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .hero-text-animated,
-            .hero-img-wrap,
-            .hero-img-wrap img,
-            .page-hero-stat {
-                animation: none !important;
-                transition: none !important;
-            }
-        }
-
-        .hero-text-animated {
-            animation: fadeSlideUp 0.7s ease both;
-        }
-
-        .hero-text-animated:nth-child(2) {
-            animation-delay: 0.15s;
-        }
-
-        .hero-text-animated:nth-child(3) {
-            animation-delay: 0.3s;
-        }
-
-        .hero-text-animated:nth-child(4) {
-            animation-delay: 0.45s;
-        }
-
-        .page-hero-stat {
-            transition: transform 0.3s ease, background 0.3s ease;
-            cursor: default;
-        }
-
-        .page-hero-stat:hover {
-            transform: translateY(-3px) scale(1.05);
-            background: rgba(255, 255, 255, 0.08) !important;
-        }
-
-        .hero-counter {
-            display: inline-block;
-            min-width: 1.2em;
-            text-align: center;
-        }
-    </style>
+        content="Hotoví AI asistenti pro učitele: Custom GPTs, Google Gemini, Claude projekty a další specializované nástroje s popisem, promptem a odkazy." />
+    <link rel="stylesheet" href="css/assistant-directory.css?v=20261115-wave22" />
     <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/katalog-asistenti" />
-    <meta property="og:title" content="Hotov&#237; AI asistenti pro učitele | Katalog GPTs, Gems a projektů" />
-    <meta property="og:description" content="Hotov&#237; specializovan&#237; AI asistenti pro učitele: Custom GPTs, Gemini Gems a Claude projekty s prompty a odkazy." />
+    <meta property="og:title" content="Hotov&#237; AI asistenti pro učitele | Katalog GPTs, Gemini a projektů" />
+    <meta property="og:description" content="Hotov&#237; specializovan&#237; AI asistenti pro učitele: Custom GPTs, asistenty v Gemini a Claude projekty s prompty a odkazy." />
     <meta property="og:url" content="https://ai-ve-vyuce.netlify.app/katalog-asistenti" />
 
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=robot-20261103" />
@@ -261,56 +21,87 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
 
-<body>
-    <nav class="nav" id="nav">
-        <div class="nav-inner">
-            <a href="index.html" class="nav-logo">
-                <span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span>
-            </a>
-            <div class="nav-links">
-                <div class="nav-dropdown">
-                    <a href="#" class="nav-link">📚 Předměty <i class="fa-solid fa-chevron-down"
-                            style="font-size:.65rem"></i></a>
-                    <div class="nav-dropdown-menu">
-                        <a href="matematika.html" class="nav-dropdown-item"><span class="item-icon">🔢</span>
-                            Matematika</a>
-                        <a href="cestina.html" class="nav-dropdown-item"><span class="item-icon">📖</span> Český
-                            jazyk</a>
-                        <a href="anglictina.html" class="nav-dropdown-item"><span class="item-icon">🇬🇧</span>
-                            Anglický jazyk</a>
-                        <a href="prirodoveda.html" class="nav-dropdown-item"><span class="item-icon">🔬</span>
-                            Přírodní vědy</a>
-                        <a href="dejepis.html" class="nav-dropdown-item"><span class="item-icon">🏛️</span>
-                            Dějepis</a>
-                    </div>
-                </div>
-                <a href="prompty.html" class="nav-link">✨ Prompty</a>
-                <a href="asistenti.html" class="nav-link active">🤖 AI Asistenti</a>
-                <a href="aktivity.html" class="nav-link">🎯 Aktivity</a>
-                <a href="ai.html" class="nav-link">🧠 AI pro školy</a>
-                <a href="vibe-coding.html" class="nav-link">💻 Vibe Coding</a>
-                <a href="qr-kod.html" class="nav-link">🔳 QR kód</a>
-            </div>
-            <button class="nav-mobile-toggle" type="button" aria-label="Otevřít navigaci" aria-expanded="false"><span></span><span></span><span></span></button>
+<body class="site-navigation-enabled assistant-directory-page">
+    <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
         </div>
-    </nav>
-    <div class="mobile-menu">
-        <a href="index.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🏠 Domů</a>
-        <a href="matematika.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔢 Matematika</a>
-        <a href="cestina.html" class="nav-link" style="font-size:1rem;padding:14px 16px">📖 Český jazyk</a>
-        <a href="anglictina.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🇬🇧 Angličtina</a>
-        <a href="prirodoveda.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔬 Přírodní vědy</a>
-        <a href="dejepis.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🏛️ Dějepis</a>
-        <a href="prompty.html" class="nav-link" style="font-size:1rem;padding:14px 16px">✨ Prompty</a>
-        <a href="asistenti.html" class="nav-link active" style="font-size:1rem;padding:14px 16px">🤖 Asistenti</a>
-        <a href="aktivity.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🎯 Aktivity</a>
-        <a href="ai.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🧠 AI pro školy</a>
-        <a href="vibe-coding.html" class="nav-link" style="font-size:1rem;padding:14px 16px">💻 Vibe Coding</a>
-        <a href="qr-kod.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔳 QR kód</a>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html" aria-current="page">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
     </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
 
+    <main id="obsah" class="assistant-directory-main" tabindex="-1">
     <!-- Hero -->
     <section class="page-hero hero-interactive" id="heroSection"
         style="background:linear-gradient(135deg,#0a0f1e 0%,#0d1a30 100%)">
@@ -324,10 +115,10 @@
                     <h1 class="page-hero-title hero-text-animated">Hotoví <span
                             style="background:linear-gradient(135deg,#8a2be2,#00d4a8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">AI
                             asistenti</span> pro učitele</h1>
-                    <p class="page-hero-subtitle hero-text-animated" id="heroSubtitle">Nejde o srovnání ChatGPT, Gemini a dalších platforem. Tady najdete hotové specializované asistenty, například Custom GPTs, Gemini Gems a Claude projekty.</p>
+                    <p class="page-hero-subtitle hero-text-animated" id="heroSubtitle">Nejde o srovnání ChatGPT, Gemini a dalších platforem. Tady najdete hotové specializované asistenty, například Custom GPTs, asistenty v Gemini a Claude projekty.</p>
                     <div class="page-hero-stats hero-text-animated">
                         <div class="page-hero-stat"><span>🟢</span>Custom <strong>GPTs</strong></div>
-                        <div class="page-hero-stat"><span>🔵</span>Gemini <strong>Gems</strong></div>
+                        <div class="page-hero-stat"><span>🔵</span>Google <strong>Gemini</strong></div>
                         <div class="page-hero-stat"><span>🟠</span>Claude <strong>Projekty</strong></div>
                     </div>
                 </div>
@@ -362,7 +153,7 @@
             <div class="filter-bar reveal">
                 <button type="button" class="filter-btn active" data-platform="all" aria-pressed="true">🚀 Všichni</button>
                 <button type="button" class="filter-btn" data-platform="gpt" aria-pressed="false">🟢 ChatGPT GPTs</button>
-                <button type="button" class="filter-btn" data-platform="gem" aria-pressed="false">🔵 Gemini Gems</button>
+                <button type="button" class="filter-btn" data-platform="gem" aria-pressed="false">🔵 Google Gemini</button>
                 <button type="button" class="filter-btn" data-platform="claude" aria-pressed="false">🟠 Claude Projekty</button>
             </div>
 
@@ -374,7 +165,7 @@
                     <img src="images/asistent-hero.png" alt="Metodický asistent" class="catalog-card-img">
                     <div class="catalog-card-info">
                         <div class="catalog-card-title">Metodický asistent</div>
-                        <div class="catalog-card-platform platform-gem">🔵 Gemini Gem</div>
+                        <div class="catalog-card-platform platform-gem">🔵 Dovednosti a Roboti Gem</div>
                     </div>
                     <div class="catalog-card-desc">Váš pravá ruka při plánování výuky. Pomůže s cíli, strukturou hodiny
                         i aktivizačními metodami.</div>
@@ -419,7 +210,7 @@
 
                 Pro platformy použijte:
                 - data-platform="gpt"    + class="platform-gpt"    + 🟢 ChatGPT GPT
-                - data-platform="gem"    + class="platform-gem"    + 🔵 Gemini Gem
+                - data-platform="gem"    + class="platform-gem"    + 🔵 Google Gemini
                 - data-platform="claude" + class="platform-claude" + 🟠 Claude Projekt
                 ═══════════════════════════════════════════════
                 -->
@@ -427,7 +218,7 @@
             </div>
 
             <!-- Empty state - zobrazí se dokud nejsou karty -->
-            <div class="empty-state reveal" id="emptyState">
+            <div class="empty-state reveal" id="emptyState" hidden>
                 <div class="empty-state-icon">🚀</div>
                 <p><strong>Katalog se připravuje</strong></p>
                 <p style="margin-top:8px">Brzy zde najdete předpřipravené AI asistenty s prompty a odkazy na sdílení.
@@ -447,45 +238,8 @@
         </div>
     </section>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand"><a href="index.html" class="nav-logo"
-                        style="margin-bottom:12px;display:inline-flex">
-                        <span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span>
-                    </a>
-                    <p>Průvodce AI pro české učitele.</p>
-                </div>
-                <div class="footer-links">
-                    <h4>🎯 Předměty</h4>
-                    <ul>
-                        <li><a href="matematika.html">🔢 Matematika</a></li>
-                        <li><a href="cestina.html">📖 Český jazyk</a></li>
-                        <li><a href="anglictina.html">🇬🇧 Angličtina</a></li>
-                        <li><a href="prirodoveda.html">🔬 Přírodní vědy</a></li>
-                        <li><a href="dejepis.html">🏛️ Dějepis</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>📚 Zdroje</h4>
-                    <ul>
-                        <li><a href="prompty.html">✨ Prompty</a></li>
-                        <li><a href="aktivity.html">🎯 Aktivity</a></li>
-                        <li><a href="asistenti.html">🤖 Asistenti</a></li>
-                        <li><a href="vibe-coding.html">💻 Vibe Coding</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>🔗 Navigace</h4>
-                    <ul>
-                        <li><a href="index.html">🏠 Domů</a></li>
-                        <li><a href="asistenti.html">🤖 AI Asistenti</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom"><span>© 2026 AI ve Výuce · Pro české pedagogy</span></div>
-        </div>
-    </footer>
+    </main>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
 
     <script src="js/main.js"></script>
     <script>
@@ -508,14 +262,14 @@
                 const visibleCards = document.querySelectorAll('.catalog-card:not([style*="display: none"])');
                 const emptyState = document.getElementById('emptyState');
                 if (emptyState) {
-                    emptyState.style.display = visibleCards.length === 0 ? '' : 'none';
+                    emptyState.hidden = visibleCards.length !== 0;
                 }
             });
         });
         // Initial: hide empty state if cards exist
         const cards = document.querySelectorAll('.catalog-card');
         const emptyState = document.getElementById('emptyState');
-        if (cards.length > 0 && emptyState) emptyState.style.display = 'none';
+        if (cards.length > 0 && emptyState) emptyState.hidden = true;
 
         // === HERO INTERACTIVE EFFECTS ===
 
@@ -536,6 +290,8 @@
 
     </script>
     <script src="js/site-footer.js?v=20260927-human-loop"></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 
 </html>
+

@@ -61,50 +61,87 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+    <link rel="stylesheet" href="css/light-background-pilot.css?v=20261115-8n" />
+    <link rel="stylesheet" href="css/stage7l-light-pages.css?v=20261115-8n" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
 
-<body class="vibe-prompt-page">
-    <nav class="nav" id="nav">
-        <div class="nav-inner">
-            <a href="index.html" class="nav-logo">
-                <span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span>
-            </a>
-            <div class="nav-links">
-                <div class="nav-dropdown">
-                    <a href="#" class="nav-link">📚 Předměty <i class="fa-solid fa-chevron-down" style="font-size:.65rem"></i></a>
-                    <div class="nav-dropdown-menu">
-                        <a href="matematika.html" class="nav-dropdown-item"><span class="item-icon">🔢</span> Matematika</a>
-                        <a href="cestina.html" class="nav-dropdown-item"><span class="item-icon">📖</span> Český jazyk</a>
-                        <a href="anglictina.html" class="nav-dropdown-item"><span class="item-icon">🇬🇧</span> Anglický jazyk</a>
-                        <a href="prirodoveda.html" class="nav-dropdown-item"><span class="item-icon">🔬</span> Přírodní vědy</a>
-                        <a href="dejepis.html" class="nav-dropdown-item"><span class="item-icon">🏛️</span> Dějepis</a>
-                    </div>
-                </div>
-                <a href="prompty.html" class="nav-link">✨ Prompty</a>
-                <a href="asistenti.html" class="nav-link">🤖 AI Asistenti</a>
-                <a href="aktivity.html" class="nav-link">🎯 Aktivity</a>
-                <a href="ai.html" class="nav-link">🧠 AI pro školy</a>
-                <a href="vibe-coding.html" class="nav-link active">💻 Vibe Coding</a>
-                <a href="qr-kod.html" class="nav-link">🔳 QR kód</a>
-            </div>
-            <button class="nav-mobile-toggle"><span></span><span></span><span></span></button>
+<body class="vibe-prompt-page site-navigation-enabled light-background-pilot stage7l-notebook-prompts" data-site-navigation-area="create">
+<header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
         </div>
-    </nav>
-
-    <div class="mobile-menu">
-        <a href="index.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🏠 Domů</a>
-        <a href="matematika.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔢 Matematika</a>
-        <a href="cestina.html" class="nav-link" style="font-size:1rem;padding:14px 16px">📖 Český jazyk</a>
-        <a href="anglictina.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🇬🇧 Angličtina</a>
-        <a href="prirodoveda.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔬 Přírodní vědy</a>
-        <a href="dejepis.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🏛️ Dějepis</a>
-        <a href="prompty.html" class="nav-link" style="font-size:1rem;padding:14px 16px">✨ Prompty</a>
-        <a href="asistenti.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🤖 Asistenti</a>
-        <a href="aktivity.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🎯 Aktivity</a>
-        <a href="ai.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🧠 AI pro školy</a>
-        <a href="vibe-coding.html" class="nav-link" style="font-size:1rem;padding:14px 16px">💻 Vibe Coding</a>
-        <a href="qr-kod.html" class="nav-link" style="font-size:1rem;padding:14px 16px">🔳 QR kód</a>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
     </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
 
     <section class="page-hero" style="background:linear-gradient(135deg,#0a0f1e 0%,#1a0035 100%)">
         <div class="page-hero-glow" style="background:radial-gradient(ellipse,rgba(138,43,226,0.16) 0%,transparent 70%)"></div>
@@ -123,7 +160,7 @@
         </div>
     </section>
 
-    <main class="section">
+    <main id="obsah" class="section" tabindex="-1">
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">🧩 Prompty pro tvorbu výukových aplikací</h2>
@@ -144,7 +181,7 @@
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-mint">Kvíz</span><span class="badge badge-blue">Všechny předměty</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vystupuj jako zkušený vývojář vzdělávacích aplikací a instructional designer.
+                        <div class="prompt-body" tabindex="0">Vystupuj jako zkušený vývojář vzdělávacích aplikací a instructional designer.
 
 Vytvoř jednoduchou responzivní webovou aplikaci – interaktivní kvíz.
 
@@ -232,7 +269,7 @@ Nejdříve vytvoř jednoduchou a spolehlivě funkční verzi. Design řeš až p
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-purple">Flashcards</span><span class="badge badge-green">Opakování</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř jednoduchou webovou aplikaci s výukovými kartičkami typu flashcards.
+                        <div class="prompt-body" tabindex="0">Vytvoř jednoduchou webovou aplikaci s výukovými kartičkami typu flashcards.
 
 Téma:
 [TÉMA]
@@ -314,7 +351,7 @@ Neukládej žádné osobní údaje.">📋 Kopírovat</button>
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-orange">Hra</span><span class="badge badge-mint">Přiřazování</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř jednoduchou vzdělávací webovou hru typu pexeso.
+                        <div class="prompt-body" tabindex="0">Vytvoř jednoduchou vzdělávací webovou hru typu pexeso.
 
 Téma:
 [TÉMA]
@@ -386,7 +423,7 @@ Aplikace nesmí vyžadovat účet ani ukládat osobní údaje.">📋 Kopírovat<
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-blue">Drag &amp; drop</span><span class="badge badge-green">Dotykové ovládání</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř interaktivní webové cvičení typu drag &amp; drop.
+                        <div class="prompt-body" tabindex="0">Vytvoř interaktivní webové cvičení typu drag &amp; drop.
 
 Téma:
 [TÉMA]
@@ -456,7 +493,7 @@ Dbej na jednoduché ovládání, dobrou čitelnost a použitelnost na mobilním 
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-gold">Generátor</span><span class="badge badge-purple">Interaktivní tabule</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř jednoduchou webovou aplikaci, která bude náhodně vybírat otázky pro výuku.
+                        <div class="prompt-body" tabindex="0">Vytvoř jednoduchou webovou aplikaci, která bude náhodně vybírat otázky pro výuku.
 
 Předmět:
 [PŘEDMĚT]
@@ -538,7 +575,7 @@ Aplikace má být vhodná pro projekci na interaktivní tabuli i použití na te
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-mint">Časová osa</span><span class="badge badge-purple">Dějepis</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř přehlednou interaktivní webovou časovou osu.
+                        <div class="prompt-body" tabindex="0">Vytvoř přehlednou interaktivní webovou časovou osu.
 
 Téma:
 [TÉMA]
@@ -622,7 +659,7 @@ Použij pouze informace, které jsem poskytl/a.">📋 Kopírovat</button>
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-orange">Pracovní list</span><span class="badge badge-blue">Vyhodnocení</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř webovou verzi interaktivního pracovního listu.
+                        <div class="prompt-body" tabindex="0">Vytvoř webovou verzi interaktivního pracovního listu.
 
 Předmět:
 [PŘEDMĚT]
@@ -708,7 +745,7 @@ Nepřidávej další úlohy ani neměň správné odpovědi.">📋 Kopírovat</b
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-purple">Úniková hra</span><span class="badge badge-gold">Příběh</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř jednoduchou webovou výukovou únikovou hru.
+                        <div class="prompt-body" tabindex="0">Vytvoř jednoduchou webovou výukovou únikovou hru.
 
 Téma:
 [TÉMA]
@@ -794,7 +831,7 @@ Nejdříve vytvoř funkční jednoduchou verzi bez složitých animací.">📋 K
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-blue">Simulace</span><span class="badge badge-mint">Experimentování</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř jednoduchou interaktivní vzdělávací simulaci.
+                        <div class="prompt-body" tabindex="0">Vytvoř jednoduchou interaktivní vzdělávací simulaci.
 
 Téma:
 [TÉMA / PROCES / SITUACE]
@@ -878,7 +915,7 @@ Neukládej údaje uživatele.">📋 Kopírovat</button>
                                 <div style="display:flex;gap:6px;margin-top:6px"><span class="badge badge-gold">Výuková hra</span><span class="badge badge-green">Body</span></div>
                             </div>
                         </div>
-                        <div class="prompt-body">Vytvoř jednoduchou webovou vzdělávací hru pro:
+                        <div class="prompt-body" tabindex="0">Vytvoř jednoduchou webovou vzdělávací hru pro:
 
 [PŘEDMĚT A TÉMA]
 
@@ -983,7 +1020,7 @@ Na konci mi stručně napiš:
                                 <div class="prompt-lead">Dodatek pro postupné změny, responzivitu, přístupnost a ochranu osobních údajů.</div>
                             </div>
                         </div>
-                        <div class="prompt-body">Než začneš aplikaci zásadně rozšiřovat, vytvoř nejprve nejjednodušší funkční verzi.
+                        <div class="prompt-body" tabindex="0">Než začneš aplikaci zásadně rozšiřovat, vytvoř nejprve nejjednodušší funkční verzi.
 
 Nevymýšlej požadavky, které jsem nezadal/a.
 
@@ -1041,17 +1078,11 @@ Před finálním dokončením aplikaci otestuj a vypiš nalezené problémy.">�
         </div>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-bottom">
-                <span>© 2026 AI ve Výuce</span>
-                <span>Prompty pro tvorbu výukových aplikací pomocí Vibe Codingu</span>
-            </div>
-        </div>
-    </footer>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
 
     <script src="js/main.js"></script>
     <script src="js/site-footer.js?v=20260927-human-loop"></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 
 </html>

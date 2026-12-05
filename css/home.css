@@ -42,8 +42,8 @@ body.home-redesign{--home-ink:#102d2b;--home-muted:#394b50;--home-teal:#07584f;-
 .home-redesign .tool-mark.notebook{color:#176b62;background:#e1f1ee}
 .home-redesign .tool-mark.claude{color:#b8643b;background:#f8ebe4}
 .home-redesign .tool-mark.perplexity{color:#287d95;background:#e4f1f4}
-.home-redesign .tools-advanced{display:grid;gap:6px;margin-top:2px;padding-top:8px;border-top:1px solid #cfdfd9}
-.home-redesign .tools-advanced h3{margin:0;color:#35524c;font-size:9px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase}
+.home-redesign :is(.tools-advanced,.tools-generators){display:grid;gap:6px;margin-top:2px;padding-top:8px;border-top:1px solid #cfdfd9}
+.home-redesign :is(.tools-advanced,.tools-generators) h3{margin:0;color:#35524c;font-size:9px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase}
 .home-redesign .tools-advanced-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 .home-redesign .tool-link-advanced{min-height:58px;align-items:center;gap:6px;padding:7px}
 .home-redesign .tool-link-advanced .tool-mark{flex-basis:23px;width:23px;height:23px;border-radius:7px;font-size:15px}
@@ -53,8 +53,35 @@ body.home-redesign{--home-ink:#102d2b;--home-muted:#394b50;--home-teal:#07584f;-
 .home-redesign .tool-mark.grok-bot{color:#37434a;background:#e8edee}
 .home-redesign .tools-more{min-height:36px;margin-top:1px;font-size:12px}
 .home-redesign .tools-panel a:focus-visible{outline:3px solid #0b766b;outline-offset:2px;position:relative;z-index:1}
-@media(max-width:800px){.home-redesign .tools-panel{gap:8px;padding:14px}.home-redesign .tools-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.home-redesign .tool-link{min-height:57px;padding:7px 9px}.home-redesign .tools-advanced{gap:7px}.home-redesign .tool-link-advanced{min-height:62px}.home-redesign .tools-more{min-height:44px}}
+@media(max-width:800px){.home-redesign .tools-panel{gap:8px;padding:14px}.home-redesign .tools-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.home-redesign .tool-link{min-height:57px;padding:7px 9px}.home-redesign :is(.tools-advanced,.tools-generators){gap:7px}.home-redesign .tool-link-advanced{min-height:62px}.home-redesign .tools-more{min-height:44px}}
 @media(max-width:540px){.home-redesign .tools-panel{padding:12px}.home-redesign .tools-panel h2{font-size:19px}.home-redesign .tools-list{gap:6px}.home-redesign .tool-link{min-height:66px;gap:6px;padding:6px}.home-redesign .tool-link strong{font-size:11px}.home-redesign .tool-link small{font-size:9px}.home-redesign .tool-mark{flex-basis:25px;width:25px;height:25px;font-size:15px}.home-redesign .tool-link-advanced{min-height:66px}.home-redesign .tools-more{min-height:46px}}
+
+.home-redesign .tools-generator-group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+}
+
+.home-redesign .tools-generator-group h4 {
+  margin: 2px 0 0;
+  color: #35524c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.home-redesign .tools-generator-external .tool-link {
+  min-height: 44px;
+}
+
+@media (min-width: 541px) and (max-width: 800px) {
+  .home-redesign .tools-generator-external {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home-redesign .tools-generator-external h4 {
+    grid-column: 1 / -1;
+  }
+}
 
 /* Philosophy banner: give the new high-resolution artwork room and keep its subject clear. */
 .home-redesign .philosophy{min-height:258px;background:#10352f;isolation:isolate}
@@ -66,10 +93,3 @@ body.home-redesign{--home-ink:#102d2b;--home-muted:#394b50;--home-teal:#07584f;-
 .home-redesign .philosophy p{max-width:34ch;margin:0 0 13px;color:#f7f5ed;font-size:14px;line-height:1.45}
 .home-redesign .philosophy .button{min-height:39px;padding-inline:15px;font-size:13px}
 @media(max-width:540px){.home-redesign .philosophy{min-height:0;display:flex;flex-direction:column;border-radius:14px}.home-redesign .philosophy::after{display:none}.home-redesign .philosophy>img{position:relative;inset:auto;order:1;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:center}.home-redesign .philosophy-copy{position:relative;inset:auto;order:0;width:100%;padding:18px 17px 16px;background:linear-gradient(125deg,#092e2b,#164a40)}.home-redesign .philosophy h2{font-size:27px}.home-redesign .philosophy p{max-width:38ch;margin-bottom:11px;font-size:13px}}
-
-
-/* Homepage scrollbar follows the light teal brand surface. */
-html.home-redesign-document{scrollbar-color:#087f70 #e6f1ed;scrollbar-width:thin}
-html.home-redesign-document::-webkit-scrollbar-track{background:#e6f1ed}
-html.home-redesign-document::-webkit-scrollbar-thumb{background:#087f70;border-radius:4px}
-html.home-redesign-document::-webkit-scrollbar-thumb:hover{background:#07584f}

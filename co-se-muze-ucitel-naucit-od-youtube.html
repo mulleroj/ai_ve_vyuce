@@ -8,6 +8,9 @@
     <meta name="author" content="AI ve Výuce" />
     <meta property="article:published_time" content="2026-10-16" />
     <link rel="stylesheet" href="css/workflow.css?v=20261016-youtube-infographic" />
+    <link rel="stylesheet" href="css/light-background-pilot.css?v=20261109-7k" />
+    <link rel="stylesheet" href="css/ai-agent-light-page.css?v=20261120-hero-top-spacing" />
+    <link rel="stylesheet" href="css/article-content-navigation.css?v=20261114-8f" />
     <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/co-se-muze-ucitel-naucit-od-youtube" />
     <meta property="og:title" content="Co se může učitel naučit od YouTube? Pozornost žáků není samozřejmost" />
     <meta property="og:description" content="Jak využít principy úspěšných videí při tvorbě výukových materiálů – a proč ze školy rozhodně nemusíme dělat TikTok." />
@@ -22,13 +25,87 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
-<body class="workflow-page workflow-youtube-article">
-    <header class="workflow-shell">
-        <div class="workflow-topbar">
-            <a href="index.html" class="nav-logo"><span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span></a>
-            <a class="workflow-back" href="ai.html#novinky">← AI ve vzdělávání</a>
+<body class="workflow-page workflow-youtube-article workflow-news-roundup light-background-pilot ai-agent-light-page site-navigation-enabled wave16-topic-news" data-site-navigation-area="discover">
+    <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
         </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
+<nav class="site-breadcrumbs" aria-label="Drobečková navigace"><ol><li><a href="index.html">Domů</a></li><li><a href="ai.html#novinky">AI ve vzdělávání</a></li><li aria-current="page">Co se může učitel naučit od YouTube? Pozornost žáků není samozřejmost</li></ol></nav>
+<section class="workflow-shell">
+        
         <div class="workflow-hero">
             <div>
                 <div class="workflow-eyebrow">Autorský metodický článek</div>
@@ -37,8 +114,22 @@
                 <div class="workflow-meta"><span>16. října 2026</span><span>AI ve vzdělávání</span><span>Didaktika · Výuková videa</span></div>
             </div>
         </div>
-    </header>
-    <main class="workflow-main">
+    </section>
+    <main class="workflow-main article-content-layout">
+<details class="article-content-navigation" open aria-labelledby="wave16-toc-label-co-se-muze-ucitel-naucit-od-youtube">
+  <summary id="wave16-toc-label-co-se-muze-ucitel-naucit-od-youtube">V tomto článku</summary>
+  <nav aria-label="Obsah článku"><ol>
+<li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h2-01">1. YouTube bojuje o sledovanost. Učitel o porozumění.</a></li>
+<li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h2-02">2. Prvních třicet sekund: nezačínejme definicí, ale problémem</a></li>
+<li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h2-03">3. Změna každých patnáct sekund? Raději smysluplný rytmus</a></li>
+<li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h2-04">4. Interaktivita není tlačítko. Je to přemýšlení.</a></li>
+<li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h2-05">5. Každá lekce může otevřít dveře k další</a></li>
+<li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h2-06">6. Co s tím dokáže umělá inteligence?</a><ol><li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h3-02">Praktický prompt pro učitele</a></li></ol></li>
+<li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h2-07">7. Pozor na jednu zásadní past: zábava není vzdělávací výsledek</a></li>
+<li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h2-08">8. Budoucnost výukových materiálů: méně pasivního sledování, více aktivního učení</a><ol><li><a href="#wave16-co-se-muze-ucitel-naucit-od-youtube-h3-03">Použité zdroje a další čtení</a></li></ol></li>
+  </ol></nav>
+</details>
+
         <article class="workflow-article">
             <div class="workflow-article-intro">
                 <p class="workflow-article-summary">Co si mohou učitelé odnést z postupů profesionálních tvůrců videí? Praktický pohled na pozornost, scénáře, interaktivitu a využití AI při tvorbě výukových materiálů – bez zbytečných marketingových triků.</p>
@@ -54,7 +145,7 @@
 
                 <p>A právě tady začíná být celá problematika zajímavá.</p>
 
-                <h2>1. YouTube bojuje o sledovanost. Učitel o porozumění.</h2>
+                <h2 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h2-01" tabindex="-1">1. YouTube bojuje o sledovanost. Učitel o porozumění.</h2>
 
                 <p>Algoritmy video platforem pracují s ukazateli, jako je míra prokliků, délka sledování nebo okamžiky, kdy diváci přestávají video sledovat.</p>
 
@@ -70,7 +161,7 @@
 
                 <p>To ovšem neznamená, že bychom měli pozornost žáků ignorovat. Naopak. Pozornost je důležitým předpokladem učení, nikoliv jeho konečným výsledkem.</p>
 
-                <h2>2. Prvních třicet sekund: nezačínejme definicí, ale problémem</h2>
+                <h2 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h2-02" tabindex="-1">2. Prvních třicet sekund: nezačínejme definicí, ale problémem</h2>
 
                 <p>Mnoho výukových prezentací začíná velmi podobně.</p>
 
@@ -94,7 +185,7 @@
 
                 <p>Zásadní rozdíl je v tom, že ve výuce musí úvodní otázka skutečně souviset s následujícím obsahem. Klamavý titulek může krátkodobě přilákat diváka, ale pro vzdělávání je kontraproduktivní.</p>
 
-                <h2>3. Změna každých patnáct sekund? Raději smysluplný rytmus</h2>
+                <h2 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h2-03" tabindex="-1">3. Změna každých patnáct sekund? Raději smysluplný rytmus</h2>
 
                 <p>Jeden z populárních AI promptů doporučuje vkládat do videí vizuální změny každých patnáct sekund, aby divák neztratil pozornost.</p>
 
@@ -116,7 +207,7 @@
 
                 <p>Ticho totiž nemusí znamenat ztrátu pozornosti. Někdy právě tehdy žák přemýšlí.</p>
 
-                <h2>4. Interaktivita není tlačítko. Je to přemýšlení.</h2>
+                <h2 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h2-04" tabindex="-1">4. Interaktivita není tlačítko. Je to přemýšlení.</h2>
 
                 <p>Moderní digitální výuka bývá označována jako interaktivní už tehdy, když obsahuje několik klikacích prvků.</p>
 
@@ -138,7 +229,7 @@
 
                 <p>Smyslem není přidat co nejvíce aktivit. Smyslem je vytvořit příležitosti, při kterých žák aktivně pracuje s učivem.</p>
 
-                <h2>5. Každá lekce může otevřít dveře k další</h2>
+                <h2 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h2-05" tabindex="-1">5. Každá lekce může otevřít dveře k další</h2>
 
                 <p>YouTube tvůrci často budují série propojených videí. Závěr jednoho videa přirozeně odkazuje na pokračování.</p>
 
@@ -156,7 +247,7 @@
 
                 <p>Důležité však je, aby každá lekce měla vlastní uzavřený vzdělávací výsledek. Pokračování nesmí nahrazovat vysvětlení, které mělo zaznít už v aktuální lekci.</p>
 
-                <h3>Od pozornosti k porozumění: pět principů v jedné infografice</h3>
+                <h3 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h3-01" tabindex="-1">Od pozornosti k porozumění: pět principů v jedné infografice</h3>
 
                 <figure class="article-figure article-figure-infographic">
                     <a href="images/od-pozornosti-k-porozumeni.webp" target="_blank" rel="noopener noreferrer" aria-label="Otevřít infografiku v plném rozlišení">
@@ -165,7 +256,7 @@
                     <figcaption>Pět principů pro tvorbu smysluplných výukových videí a interaktivních materiálů. Cílem není délka sledování, ale skutečné porozumění učivu. <a href="images/od-pozornosti-k-porozumeni.webp" target="_blank" rel="noopener noreferrer">Zobrazit v plném rozlišení</a></figcaption>
                 </figure>
 
-                <h2>6. Co s tím dokáže umělá inteligence?</h2>
+                <h2 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h2-06" tabindex="-1">6. Co s tím dokáže umělá inteligence?</h2>
 
                 <p>Právě zde se otevírá zajímavá možnost využití generativní AI.</p>
 
@@ -185,7 +276,7 @@
 
                 <p>A především určit, že každá navržená aktivita musí mít didaktický smysl.</p>
 
-                <h3>Praktický prompt pro učitele</h3>
+                <h3 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h3-02" tabindex="-1">Praktický prompt pro učitele</h3>
 
                 <div class="article-prompt"><p><strong>Zadání pro AI:</strong></p><blockquote>
 
@@ -205,7 +296,7 @@
 
                 <p>Takové zadání lze využít při práci s jazykovým modelem i při přípravě podkladů pro specializované nástroje určené k tvorbě vzdělávacího obsahu.</p>
 
-                <h2>7. Pozor na jednu zásadní past: zábava není vzdělávací výsledek</h2>
+                <h2 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h2-07" tabindex="-1">7. Pozor na jednu zásadní past: zábava není vzdělávací výsledek</h2>
 
                 <p>Převzetí marketingových principů do školy má také svá rizika.</p>
 
@@ -223,7 +314,7 @@
 
                 <p>Mnohem cennější informaci získáme, když dokážou vysvětlit pojem vlastními slovy, vyřešit nový problém nebo si důležitou informaci vybavit v následující hodině.</p>
 
-                <h2>8. Budoucnost výukových materiálů: méně pasivního sledování, více aktivního učení</h2>
+                <h2 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h2-08" tabindex="-1">8. Budoucnost výukových materiálů: méně pasivního sledování, více aktivního učení</h2>
 
                 <p>Generativní AI nám dává nástroje, díky nimž můžeme relativně rychle vytvářet obsah, který by ještě před několika lety vyžadoval spolupráci scénáristy, grafika, programátora a metodika.</p>
 
@@ -241,7 +332,7 @@
 
                 <p>A právě v tomto rozdílu leží hranice mezi optimalizací sledovanosti a smysluplným využitím AI ve vzdělávání.</p>
 
-                <h3>Použité zdroje a další čtení</h3>
+                <h3 id="wave16-co-se-muze-ucitel-naucit-od-youtube-h3-03" tabindex="-1">Použité zdroje a další čtení</h3>
 
                 <ul><li><a href="https://support.google.com/youtube/answer/9314415" target="_blank" rel="noopener noreferrer">YouTube Help – Measure key moments for audience retention</a> – vysvětlení ukazatelů sledovanosti a analýzy pozornosti diváků.</li><li><a href="https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/principles-for-managing-essential-processing-in-multimedia-learning-segmenting-pretraining-and-modality-principles/DD24C2F48B9B1277CE59F78276110258" target="_blank" rel="noopener noreferrer">Mayer &amp; Pilegard – Principles for Managing Essential Processing in Multimedia Learning</a> – principy rozdělování multimediálního obsahu a kognitivní zátěže.</li><li><a href="https://udlguidelines.cast.org/" target="_blank" rel="noopener noreferrer">CAST – Universal Design for Learning Guidelines 3.0</a> – doporučení pro přístupnost, zapojení žáků a snižování překážek v učení.</li></ul>
 
@@ -251,7 +342,10 @@
             </div>
         </article>
     </main>
-    <footer class="workflow-footer">© 2026 AI ve Výuce · <a href="ai.html#novinky">Zpět na AI ve vzdělávání</a></footer>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
     <script src="js/site-footer.js?v=20260927-human-loop"></script>
+
+    <script src="js/article-content-navigation.js?v=20261114-8f" defer></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 </html>

@@ -20,22 +20,84 @@
 <meta property="og:type" content="article" />
 <link rel="stylesheet" href="css/home.css?v=pr19-robot-brand-20261103" />
 <link rel="stylesheet" href="css/guide-article.css" />
+<link rel="stylesheet" href="css/article-content-navigation.css?v=20261113-7y" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
-<body class="home-redesign guide-page">
+<body class="home-redesign guide-page site-navigation-enabled">
 <a class="skip-link" href="#main-content">Přeskočit na obsah</a>
-<header class="site-header" id="top">
-  <nav class="site-nav" aria-label="Hlavní navigace">
-    <a class="brand" href="index.html" aria-label="AI ve výuce – domů"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Otevřít navigaci"><span></span><span></span><span class="visually-hidden">Otevřít navigaci</span></button>
-    <div class="nav-content" id="primary-menu">
-      <a class="nav-home" href="index.html">Domů</a>
-      <details class="nav-dropdown"><summary>Články</summary><div class="dropdown-panel"><a href="ai-novinky.html">Nejnovější články</a><a href="ai.html">Všechny články</a><a href="ai.html?filter=philosophy">Filozofování s AI</a></div></details>
-      <details class="nav-dropdown"><summary>Návody a workflow</summary><div class="dropdown-panel"><a href="ai-navody.html">Praktické návody</a><a href="ai-workflow.html">Workflow</a><a href="prompty.html">Knihovna promptů</a></div></details>
-      <a href="asistenti.html">AI nástroje</a>
-      <details class="nav-dropdown"><summary>Pro školy</summary><div class="dropdown-panel"><a href="ai.html">AI ve vzdělávání</a><a href="aktivity.html">Aktivity do výuky</a><a href="anglictina.html">Předměty</a></div></details>
-      <a href="ai.html?filter=philosophy">Filozofování s AI</a>
-      <form class="site-search" role="search" action="ai.html" method="get"><label class="visually-hidden" for="site-search-input">Hledat na webu</label><input id="site-search-input" name="q" type="search" placeholder="Hledat články…" /><button aria-label="Hledat" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Hledat</span></button></form>
+<header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html" aria-current="page">Bezpečný začátek</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
     </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
   </nav>
 </header>
 <main id="main-content" class="guide-main">
@@ -51,42 +113,19 @@
                     <img src="images/chatgpt-pro-ucitele-zacatek-bezpecne.png" alt="Infografika ChatGPT pro učitele s pěti kroky po přihlášení, bezpečností dat, možnostmi bezplatné verze a porovnáním Free a Plus" / width="1055" height="1491" loading="eager" decoding="async">
                     <figcaption>Bezpečný začátek s ChatGPT stojí na nastavení účtu, anonymizaci dat a realistickém očekávání od bezplatné verze.</figcaption>
                 </figure></div>
-<div class="guide-toc-mobile"><details><summary>V tomto návodu</summary><nav aria-label="Obsah návodu"><ul class="guide-toc-list"><li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-1-zacnete-na-oficialnim-chatgpt-1">1. Začněte na oficiálním ChatGPT</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-2-zapnete-si-vicefaktorove-overovani-2">2. Zapněte si vícefaktorové ověřování</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-3-vypnete-pouzivani-svych-konverzaci-k-trenovani-modelu-3">3. Vypněte používání svých konverzací k trénování modelů</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-dulezite-4">Důležité</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-4-rozhodnete-se-zda-chcete-pouzivat-pamet-5">4. Rozhodněte se, zda chcete používat Paměť</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-pamet-neni-totez-jako-trenovani-modelu-6">Paměť není totéž jako trénování modelu</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-5-na-citlivejsi-praci-pouzijte-docasny-chat-7">5. Na citlivější práci použijte Dočasný chat</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-6-zakladni-pravidlo-pro-ucitele-anonymizujte-data-zaku-8">6. Základní pravidlo pro učitele: anonymizujte data žáků</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-jednoduche-pravidlo-9">Jednoduché pravidlo</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-7-opatrne-s-pripojovanim-dalsich-sluzeb-10">7. Opatrně s připojováním dalších služeb</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-co-vsechno-zvladne-chatgpt-zdarma-11">Co všechno zvládne ChatGPT zdarma?</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-chatgpt-free-nebo-plus-12">ChatGPT Free nebo Plus?</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-free-13">Free</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-plus-14">Plus</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-potrebuje-ucitel-chatgpt-plus-15">Potřebuje učitel ChatGPT Plus?</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-pozor-plus-neni-skolni-licence-16">Pozor: Plus není školní licence</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-prvnich-pet-minut-s-chatgpt-17">Prvních pět minut s ChatGPT</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-a-potom-uz-zacnete-experimentovat-18">A potom už začněte experimentovat</a></li></ul></nav></details></div>
-<div class="guide-layout"><aside class="guide-toc guide-toc-desktop"><nav aria-label="Obsah návodu"><h2>V tomto návodu</h2><ul><li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-1-zacnete-na-oficialnim-chatgpt-1">1. Začněte na oficiálním ChatGPT</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-2-zapnete-si-vicefaktorove-overovani-2">2. Zapněte si vícefaktorové ověřování</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-3-vypnete-pouzivani-svych-konverzaci-k-trenovani-modelu-3">3. Vypněte používání svých konverzací k trénování modelů</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-dulezite-4">Důležité</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-4-rozhodnete-se-zda-chcete-pouzivat-pamet-5">4. Rozhodněte se, zda chcete používat Paměť</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-pamet-neni-totez-jako-trenovani-modelu-6">Paměť není totéž jako trénování modelu</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-5-na-citlivejsi-praci-pouzijte-docasny-chat-7">5. Na citlivější práci použijte Dočasný chat</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-6-zakladni-pravidlo-pro-ucitele-anonymizujte-data-zaku-8">6. Základní pravidlo pro učitele: anonymizujte data žáků</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-jednoduche-pravidlo-9">Jednoduché pravidlo</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-7-opatrne-s-pripojovanim-dalsich-sluzeb-10">7. Opatrně s připojováním dalších služeb</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-co-vsechno-zvladne-chatgpt-zdarma-11">Co všechno zvládne ChatGPT zdarma?</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-chatgpt-free-nebo-plus-12">ChatGPT Free nebo Plus?</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-free-13">Free</a></li>
-<li class="guide-toc-sub"><a href="#guide-chatgpt-zacatek-bezpecne-plus-14">Plus</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-potrebuje-ucitel-chatgpt-plus-15">Potřebuje učitel ChatGPT Plus?</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-pozor-plus-neni-skolni-licence-16">Pozor: Plus není školní licence</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-prvnich-pet-minut-s-chatgpt-17">Prvních pět minut s ChatGPT</a></li>
-<li class="guide-toc-major"><a href="#guide-chatgpt-zacatek-bezpecne-a-potom-uz-zacnete-experimentovat-18">A potom už začněte experimentovat</a></li></ul></nav></aside><article class="guide-article"><div class="article-content">
+<div class="guide-layout article-content-layout"><details class="article-content-navigation" open><summary>V tomto článku</summary><nav aria-label="Obsah článku"><ol><li><a href="#guide-chatgpt-zacatek-bezpecne-1-zacnete-na-oficialnim-chatgpt-1">1. Začněte na oficiálním ChatGPT</a></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-2-zapnete-si-vicefaktorove-overovani-2">2. Zapněte si vícefaktorové ověřování</a></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-3-vypnete-pouzivani-svych-konverzaci-k-trenovani-modelu-3">3. Vypněte používání svých konverzací k trénování modelů</a><ol><li><a href="#guide-chatgpt-zacatek-bezpecne-dulezite-4">Důležité</a></li></ol></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-4-rozhodnete-se-zda-chcete-pouzivat-pamet-5">4. Rozhodněte se, zda chcete používat Paměť</a><ol><li><a href="#guide-chatgpt-zacatek-bezpecne-pamet-neni-totez-jako-trenovani-modelu-6">Paměť není totéž jako trénování modelu</a></li></ol></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-5-na-citlivejsi-praci-pouzijte-docasny-chat-7">5. Na citlivější práci použijte Dočasný chat</a></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-6-zakladni-pravidlo-pro-ucitele-anonymizujte-data-zaku-8">6. Základní pravidlo pro učitele: anonymizujte data žáků</a><ol><li><a href="#guide-chatgpt-zacatek-bezpecne-jednoduche-pravidlo-9">Jednoduché pravidlo</a></li></ol></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-7-opatrne-s-pripojovanim-dalsich-sluzeb-10">7. Opatrně s připojováním dalších služeb</a></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-co-vsechno-zvladne-chatgpt-zdarma-11">Co všechno zvládne ChatGPT zdarma?</a></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-chatgpt-free-nebo-plus-12">ChatGPT Free nebo Plus?</a><ol><li><a href="#guide-chatgpt-zacatek-bezpecne-free-13">Free</a></li><li><a href="#guide-chatgpt-zacatek-bezpecne-plus-14">Plus</a></li></ol></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-potrebuje-ucitel-chatgpt-plus-15">Potřebuje učitel ChatGPT Plus?</a></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-pozor-plus-neni-skolni-licence-16">Pozor: Plus není školní licence</a></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-prvnich-pet-minut-s-chatgpt-17">Prvních pět minut s ChatGPT</a></li>
+<li><a href="#guide-chatgpt-zacatek-bezpecne-a-potom-uz-zacnete-experimentovat-18">A potom už začněte experimentovat</a></li></ol></nav></details><article class="guide-article"><div class="article-content">
 
                 <p>Pomůže s přípravou hodin, tvorbou pracovních listů, vysvětlováním učiva, otázkami do testů, překlady, úpravou textů, analýzou dokumentů nebo hledáním nápadů do výuky.</p>
                 <p>Než ale začnete nahrávat první materiály, vyplatí se věnovat několik minut základnímu nastavení účtu a ochraně dat. Zvlášť ve škole, kde běžně pracujeme s informacemi o žácích.</p>
@@ -305,9 +344,11 @@
                 </article>
             </div>
         </section></section>
-<footer class="guide-footer">© 2026 AI ve Výuce · <a href="chatgpt-pro-ucitele.html">Zpět na ChatGPT pro učitele</a><span class="guide-human-mark" data-site-footer-mark>AI + 👤 | HUMAN IN THE LOOP</span></footer>
+<footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
 </main>
 <script src="js/main.js" defer></script>
 <script src="js/tool-guide.js" defer></script>
+<script src="js/article-content-navigation.js?v=20261113-7y" defer></script>
 <script src="js/site-footer.js" defer></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body></html>

@@ -13,7 +13,7 @@
   <meta property="og:image" content="https://ai-ve-vyuce.netlify.app/images/home-hero-teacher-v2.jpg" />
 <meta name="theme-color" content="#07584f" />
   <link rel="stylesheet" href="css/style.css?v=pr19-robot-brand-20261103" />
-  <link rel="stylesheet" href="css/home.css?v=pr19-robot-brand-20261103" />
+  <link rel="stylesheet" href="css/home.css?v=practical-generators" />
 
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=robot-20261103" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=robot-20261103" />
@@ -23,27 +23,85 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
 <body class="home-redesign">
   <a class="skip-link" href="#main-content">Přeskočit na obsah</a>
-  <header class="site-header" id="top">
-    <nav class="site-nav" aria-label="Hlavní navigace">
-      <a class="brand" href="index.html" aria-label="AI ve výuce – domů">
-        <img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" />
-        <span class="brand-copy"><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu"><span></span><span></span><span class="visually-hidden">Otevřít navigaci</span></button>
-      <div class="nav-content" id="primary-menu">
-        <a class="nav-home" href="#top" aria-current="page">Domů</a>
-        <details class="nav-dropdown"><summary>Články</summary><div class="dropdown-panel"><a href="#articles">Nejnovější články</a><a href="ai.html">Všechny články</a><a href="#philosophy">Filozofování s AI</a></div></details>
-        <details class="nav-dropdown"><summary>Návody a workflow</summary><div class="dropdown-panel"><a href="ai-navody.html">Praktické návody</a><a href="ai-workflow.html">Workflow</a><a href="prompty.html">Knihovna promptů</a></div></details>
-        <a href="#tools">AI nástroje</a>
-        <details class="nav-dropdown"><summary>Pro školy</summary><div class="dropdown-panel"><a href="ai.html">AI ve vzdělávání</a><a href="aktivity.html">Aktivity do výuky</a><a href="anglictina.html">Předměty</a></div></details>
-        <a href="#philosophy">Filozofování s AI</a>
-        <form class="site-search" role="search" action="ai.html" method="get"><label class="visually-hidden" for="home-search">Hledat na webu</label><input id="home-search" name="q" type="search" placeholder="Hledat články…" /><button aria-label="Hledat" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Hledat</span></button></form>
-      </div>
-    </nav>
-  </header>
+  <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů" aria-current="page">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
 
   <main id="main-content">
     <section class="hero" aria-labelledby="hero-title">
@@ -77,6 +135,39 @@
           <a href="claude-pro-ucitele.html" class="tool-link"><span class="tool-mark claude" aria-hidden="true">✣</span><span><strong>Claude</strong><small>Tvorba textů, analýzy a materiály</small></span></a>
           <a href="perplexity-pro-ucitele.html" class="tool-link"><span class="tool-mark perplexity" aria-hidden="true">⌕</span><span><strong>Perplexity</strong><small>Rešerše, aktuální informace a zdroje</small></span></a>
         </div>
+        <section class="tools-generators" aria-labelledby="tools-generators-title">
+          <h3 id="tools-generators-title">Praktické generátory</h3>
+          <div class="tools-generator-group">
+            <h4>Vlastní generátory</h4>
+            <a href="/qr-kod.html" class="tool-link">
+              <span class="tool-mark" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" focusable="false">
+                  <path fill-rule="evenodd" d="M1 1h7v7H1V1Zm2 2v3h3V3H3Zm9-2h7v7h-7V1Zm2 2v3h3V3h-3ZM1 12h7v7H1v-7Zm2 2v3h3v-3H3Zm9-2h3v3h-3v-3Zm4 0h3v2h-3v-2Zm-4 5h2v2h-2v-2Zm4-2h3v4h-3v-4Z"/>
+                </svg>
+              </span>
+              <span><strong>Generátor QR kódů</strong><small>Odkazy na pracovní listy, prezentace a výukové materiály</small></span>
+            </a>
+            <a href="/gemini-notebook-generator-promptu.html" class="tool-link">
+              <span class="tool-mark notebook" aria-hidden="true">▤</span>
+              <span><strong>Generátor promptů pro Gemini Notebook</strong><small>Zadání pro konverzaci nad výukovými zdroji</small></span>
+            </a>
+          </div>
+          <div class="tools-generator-group tools-generator-external">
+            <h4>Specializované generátory</h4>
+            <a href="https://ntb-presentation-prompt.netlify.app/" class="tool-link" target="_blank" rel="noopener noreferrer">
+              <span class="tool-mark" aria-hidden="true">↗</span>
+              <span><strong>Generátor promptů pro prezentace</strong><small>Zadání pro prezentaci ze zdrojů v Gemini Notebooku</small><span class="visually-hidden">Otevře se v nové kartě</span></span>
+            </a>
+            <a href="https://promptgenerator-audio-video.netlify.app/" class="tool-link" target="_blank" rel="noopener noreferrer">
+              <span class="tool-mark" aria-hidden="true">↗</span>
+              <span><strong>Generátor promptů pro audio a video</strong><small>Zadání pro audio, video a Cinematic Overview ve Studiu Gemini Notebooku</small><span class="visually-hidden">Otevře se v nové kartě</span></span>
+            </a>
+            <a href="https://generator-promptu.netlify.app/" class="tool-link" target="_blank" rel="noopener noreferrer">
+              <span class="tool-mark" aria-hidden="true">↗</span>
+              <span><strong>Generátor promptů pro infografiky</strong><small>Zadání pro obsah, strukturu a styl infografiky</small><span class="visually-hidden">Otevře se v nové kartě</span></span>
+            </a>
+          </div>
+        </section>
         <section class="tools-advanced" aria-labelledby="tools-advanced-title">
           <h3 id="tools-advanced-title">Pro pokročilé</h3>
           <div class="tools-advanced-grid">
@@ -89,7 +180,7 @@
     </section>
 
     <div class="midrow section-wrap">
-      <section class="philosophy" id="philosophy" aria-labelledby="philosophy-title"><img src="images/home-philosophy-banner-v2.jpg" width="2048" height="683" alt="Malý robot sedí na knihách pod teplým světlem lampy v tmavě zelené knihovně" loading="lazy" decoding="async"/><div class="philosophy-copy"><span class="eyebrow">— SÉRIE</span><h2 id="philosophy-title">Filozofování s AI</h2><p>Otázky, které technologie otevírá. A odpovědi, které musíme hledat sami.</p><a class="button button-light" href="ai.html?filter=philosophy">Prozkoumat sérii <span aria-hidden="true">→</span></a></div></section>
+      <section class="philosophy" id="philosophy" aria-labelledby="philosophy-title"><img src="images/home-philosophy-banner-v2.jpg" width="2048" height="683" alt="Malý robot sedí na knihách pod teplým světlem lampy v tmavě zelené knihovně" loading="lazy" decoding="async"/><div class="philosophy-copy"><span class="eyebrow">— SÉRIE</span><h2 id="philosophy-title">Filozofování s AI</h2><p>Otázky, které technologie otevírá. A odpovědi, které musíme hledat sami.</p><a class="button button-light" href="filozofovani-s-ai.html">Prozkoumat sérii <span aria-hidden="true">→</span></a></div></section>
       <section class="subjects" id="subjects" aria-labelledby="subjects-title"><div class="section-heading"><h2 id="subjects-title">AI ve vybraných předmětech</h2><a href="aktivity.html">Aktivity podle předmětu <span aria-hidden="true">→</span></a></div><div class="subject-grid">
         <a href="anglictina.html"><img src="images/home-subject-english.webp" width="300" height="180" alt="Britská vlajka" loading="lazy"/><strong>Angličtina</strong></a><a href="dejepis.html"><img src="images/home-subject-history.webp" width="300" height="180" alt="Historická knihovna" loading="lazy"/><strong>Dějepis</strong></a><a href="prirodoveda.html"><img src="images/home-subject-science.webp" width="300" height="180" alt="Měřicí přístroj pro přírodovědný pokus" loading="lazy"/><strong>Přírodní vědy</strong></a><a href="matematika.html"><img src="images/home-subject-math.webp" width="300" height="180" alt="Převody a technická součástka" loading="lazy"/><strong>Matematika</strong></a><a href="cestina.html"><img src="images/home-subject-czech.webp" width="300" height="180" alt="Socha spravedlnosti s vahami" loading="lazy"/><strong>Český jazyk</strong></a>
       </div></section>
@@ -97,10 +188,11 @@
     <section class="value-strip section-wrap" aria-label="Co na webu najdete"><a href="ai-navody.html"><span aria-hidden="true">♧</span><span><strong>Praktické návody</strong><small>Krok za krokem, do výuky hned</small></span></a><a href="asistenti.html"><span aria-hidden="true">♧</span><span><strong>Ověřené nástroje</strong><small>Co skutečně funguje</small></span></a><a href="prompty.html"><span aria-hidden="true">▱</span><span><strong>Materiály ke stažení</strong><small>Pracovní listy, šablony, prompty</small></span></a><a href="aktivity.html"><span aria-hidden="true">♧</span><span><strong>Zkušenosti z praxe</strong><small>Tipy, postupy a reálné příklady</small></span></a></section>
   </main>
 
-  <footer class="footer home-footer"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div></footer>
+  <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
   <script src="js/site-articles.js?v=20261102-pr19-visual"></script>
-  <script src="js/main.js?v=20261102-pr19-visual"></script>
+<script src="js/main.js?v=20261102-pr19-visual"></script>
   <script src="js/home.js?v=20261101-home-redesign"></script>
   <script src="js/site-footer.js?v=20260927-human-loop"></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 </html>

@@ -6,7 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Výkonnější AI se stává běžně dostupnou | AI ve Výuce</title>
     <meta name="description" content="Proč dostupnější a výkonnější AI mění školní zadání, detekci AI, bezpečnost mladších uživatelů a AI gramotnost." />
-    <link rel="stylesheet" href="css/workflow.css?v=20260823-news-stronger-ai" />
+    <link rel="stylesheet" href="css/workflow.css?v=20260827-ai-vzdelavani-news" />
+    <link rel="stylesheet" href="css/light-background-pilot.css?v=20261114-8e" />
+    <link rel="stylesheet" href="css/ai-agent-light-page.css?v=20261120-hero-top-spacing" />
+    <link rel="stylesheet" href="css/article-content-navigation.css?v=20261113-8a" />
     <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/ai-novinka-vykonnejsi-ai" />
     <meta property="og:title" content="V&#253;konnějš&#237; AI se st&#225;v&#225; běžně dostupnou | AI ve V&#253;uce" />
     <meta property="og:description" content="Proč dostupnějš&#237; a v&#253;konnějš&#237; AI měn&#237; školn&#237; zad&#225;n&#237;, detekci AI, bezpečnost mladš&#237;ch uživatelů a AI gramotnost." />
@@ -20,14 +23,87 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
 
-<body class="workflow-page">
-    <header class="workflow-shell">
-        <div class="workflow-topbar">
-            <a href="index.html" class="nav-logo"><span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span></a>
-<a class="workflow-back" href="ai.html#novinky">← AI ve vzdělávání</a>
+<body class="workflow-page workflow-news-roundup light-background-pilot ai-agent-light-page site-navigation-enabled" data-site-navigation-area="discover">
+    <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
         </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
+<nav class="site-breadcrumbs" aria-label="Drobečková navigace"><ol><li><a href="index.html">Domů</a></li><li><a href="ai.html#novinky">AI ve vzdělávání</a></li><li aria-current="page">Výkonnější AI se stává běžně dostupnou</li></ol></nav>
+<section class="workflow-shell">
         <div class="workflow-hero">
             <div>
                 <div class="workflow-eyebrow">AI novinky · 14. srpna 2026</div>
@@ -42,9 +118,11 @@
                 <div class="workflow-news-panel-meta"><span>Nové modely</span><span>Školní zadání</span><span>Ověřování</span></div>
             </div>
         </div>
-    </header>
+    </section>
 
-    <main class="workflow-main">
+    <main class="workflow-main article-content-layout">
+        <details class="article-content-navigation" open><summary><span>V tomto článku</span></summary><nav aria-label="Obsah článku"><ol><li><a href="#wave15-vykonnejsi-ai-h2-01">Vyšší kvalita modelů mění školní realitu</a></li><li><a href="#wave15-vykonnejsi-ai-h2-02">Detekce AI není řešení</a></li><li><a href="#wave15-vykonnejsi-ai-h2-03">Větší důraz na bezpečnost mladších uživatelů</a></li><li><a href="#wave15-vykonnejsi-ai-h2-04">AI gramotnost podle evropských pravidel</a></li><li><a href="#wave15-vykonnejsi-ai-h2-05">Co stojí za vyzkoušení</a></li><li><a href="#wave15-vykonnejsi-ai-h2-06">Zdroje</a></li></ol></nav></details>
+
         <article class="workflow-article">
             <div class="workflow-article-intro">
                 <p class="workflow-article-summary">Schopnosti generativní AI dál rostou. Pro školy proto bude důležitější učit žáky AI používat tak, aby podporovala jejich vlastní přemýšlení místo jeho nahrazování.</p>
@@ -61,13 +139,13 @@
 
                 <p>Mnohem důležitější bude naučit žáky používat AI tak, aby podporovala jejich vlastní přemýšlení místo jeho nahrazování.</p>
 
-                <h2>Vyšší kvalita modelů mění školní realitu</h2>
+                <h2 id="wave15-vykonnejsi-ai-h2-01">Vyšší kvalita modelů mění školní realitu</h2>
                 <p>Nové generace modelů ChatGPT nabízejí lepší práci s fakty, komplexnějšími úlohami i možností zvolit hlubší způsob uvažování.</p>
                 <p>Současně se výkonnější funkce postupně dostávají i k bezplatným účtům.</p>
                 <p>To je pro školu podstatné především proto, že rozdíl mezi placenou a bezplatnou AI už nemusí být při běžných textových školních úlohách tak dramatický jako dříve.</p>
                 <p>Prakticky to znamená, že při návrhu zadání bychom měli předpokládat, že velká část studentů má k poměrně schopnému AI nástroji přístup.</p>
 
-                <h2>Detekce AI není řešení</h2>
+                <h2 id="wave15-vykonnejsi-ai-h2-02">Detekce AI není řešení</h2>
                 <p>Čím kvalitnější modely jsou, tím méně smysluplná je snaha určovat autorství školní práce pouze pomocí automatických „AI detektorů“.</p>
                 <p>Ty byly nespolehlivé už dříve a s přirozenějším jazykem nových modelů se jejich vypovídací hodnota dále snižuje.</p>
                 <p>Lepším řešením je upravit způsob zadávání práce. Například požadovat:</p>
@@ -79,7 +157,7 @@
                     <li>průběžné odevzdávání jednotlivých kroků.</li>
                 </ul>
 
-                <h2>Větší důraz na bezpečnost mladších uživatelů</h2>
+                <h2 id="wave15-vykonnejsi-ai-h2-03">Větší důraz na bezpečnost mladších uživatelů</h2>
                 <p>Vývojáři AI zároveň postupně zavádějí silnější ochrany pro uživatele mladší 18 let. Zaměřují se například na rizikový obsah, nebezpečné aktivity nebo situace, kdy by chatbot mohl nevhodně nahrazovat reálné mezilidské vztahy.</p>
                 <p>Je to pozitivní vývoj, ale pro školu neznamená, že lze bezpečnost přestat řešit.</p>
                 <p>Stále zůstává nutné hlídat:</p>
@@ -90,13 +168,13 @@
                     <li>přiměřenost použití AI konkrétnímu věku a úloze.</li>
                 </ul>
 
-                <h2>AI gramotnost podle evropských pravidel</h2>
+                <h2 id="wave15-vykonnejsi-ai-h2-04">AI gramotnost podle evropských pravidel</h2>
                 <p>Významná je také evropská oblast AI literacy. Smyslem není absolvovat jeden povinný univerzální kurz nebo získat speciální certifikát.</p>
                 <p>Organizace by však měly zajistit, aby lidé používající AI rozuměli jejím základním možnostem i rizikům – například halucinacím, práci s daty nebo nutnosti ověřovat důležité informace.</p>
                 <p>Pro školu může praktické minimum vypadat velmi jednoduše:</p>
                 <blockquote><strong>Krátké školení pedagogů + interní pravidla + základní dokumentace + průběžné aktualizace.</strong></blockquote>
 
-                <h2>Co stojí za vyzkoušení</h2>
+                <h2 id="wave15-vykonnejsi-ai-h2-05">Co stojí za vyzkoušení</h2>
                 <p>Vhodnou úvodní aktivitou pro studenty může být práce s AI odpovědí obsahující jednu věcnou chybu.</p>
                 <p>Úkolem není pouze chybu odhalit, ale především určit:</p>
                 <ol>
@@ -106,7 +184,7 @@
                 </ol>
                 <p>Právě schopnost ověřovat AI bude ve školách pravděpodobně důležitější než schopnost psát komplikované prompty.</p>
 
-                <h2>Zdroje</h2>
+                <h2 id="wave15-vykonnejsi-ai-h2-06">Zdroje</h2>
                 <p>OpenAI · Evropská komise.</p>
             </div>
         </article>
@@ -136,8 +214,10 @@
         </section>
     </main>
 
-    <footer class="workflow-footer">© 2026 AI ve Výuce · <a href="ai.html">Zpět na AI pro výuku</a></footer>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
     <script src="js/site-footer.js?v=20260927-human-loop"></script>
+    <script src="js/article-content-navigation.js?v=20261113-8a"></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 
 </html>

@@ -1,24 +1,16 @@
 const fs = require('fs');
 const path = require('path');
-const { buildSubjectNavigation } = require('./subject-navigation');
+const { generate } = require('./build-site-header');
 
 const ROOT = path.resolve(__dirname, '..');
 const SUBJECT_PAGES = ['anglictina', 'matematika', 'cestina', 'prirodoveda', 'dejepis'];
 
-function renderPage(file, subjectId) {
+function renderPage(file) {
     const filePath = path.join(ROOT, file);
     const source = fs.readFileSync(filePath, 'utf8');
     const lineEnding = source.includes('\r\n') ? '\r\n' : '\n';
     const html = source.replace(/\r\n?/g, '\n');
-    const modernStart = html.indexOf('<header class="site-header"');
-    const legacyStart = html.indexOf('<nav class="nav" id="nav"');
-    const start = modernStart >= 0 ? modernStart : legacyStart;
-    const end = html.indexOf('<section class="page-hero"', start);
-    if (start === -1 || end === -1 || end < start) throw new Error(`${file}: shared subject navigation boundaries are missing`);
-    const regionStart = html.lastIndexOf('\n', start) + 1;
-    const heroComment = subjectId === 'matematika' ? '    <!-- Page Hero -->\n' : '';
-    const expected = `${buildSubjectNavigation(subjectId)}\n${heroComment}    `;
-    const updated = `${html.slice(0, regionStart)}${expected}${html.slice(end)}`;
+    const updated = generate(file, html);
     return { file, filePath, html, updated, lineEnding };
 }
 
@@ -28,7 +20,7 @@ function main() {
     const checkOnly = args.includes('--check');
     let driftCount = 0;
     SUBJECT_PAGES.forEach(subjectId => {
-        const result = renderPage(`${subjectId}.html`, subjectId);
+        const result = renderPage(`${subjectId}.html`);
         const drift = result.updated !== result.html;
         console.log(`${result.file}: ${drift ? 'DRIFT' : 'OK'}`);
         if (drift && checkOnly) driftCount += 1;

@@ -11,7 +11,9 @@ if (nav) {
 }
 
 /* ── Mobile menu ── */
-const mobileToggle = document.querySelector('.nav-mobile-toggle, .menu-toggle');
+const legacyMobileToggle = document.querySelector('.nav-mobile-toggle');
+const sharedMobileToggle = document.querySelector('.site-navigation-enabled .menu-toggle');
+const mobileToggle = legacyMobileToggle || (sharedMobileToggle ? null : document.querySelector('.menu-toggle'));
 const mobileMenu = document.querySelector('.mobile-menu, #primary-menu');
 if (mobileToggle && mobileMenu) {
     mobileToggle.addEventListener('click', () => {
@@ -36,6 +38,24 @@ if (mobileToggle && mobileMenu) {
             mobileMenu.querySelectorAll('details').forEach(other => { if (other !== details) other.open = false; });
         });
     });
+
+    const desktopNavigation = window.matchMedia('(min-width: 801px)');
+    const closeMobileMenu = () => {
+        mobileMenu.classList.remove('open', 'is-open');
+        mobileMenu.querySelectorAll('details[open]').forEach(details => { details.open = false; });
+        mobileToggle.setAttribute('aria-expanded', 'false');
+        mobileToggle.setAttribute('aria-label', 'Otevřít navigaci');
+        document.body.style.overflow = '';
+    };
+    if (desktopNavigation.addEventListener) {
+        desktopNavigation.addEventListener('change', event => {
+            if (event.matches) closeMobileMenu();
+        });
+    } else if (desktopNavigation.addListener) {
+        desktopNavigation.addListener(event => {
+            if (event.matches) closeMobileMenu();
+        });
+    }
 }
 
 /* ── Particle canvas (hero background) ── */
@@ -507,3 +527,4 @@ if ('IntersectionObserver' in window) {
         if (!isNaN(target)) el.textContent = target + (el.dataset.suffix || '');
     });
 }
+

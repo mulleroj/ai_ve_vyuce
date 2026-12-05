@@ -1,0 +1,11 @@
+# Uchovat přesné zdrojové bajty nezávisle na core.autocrlf.
+# Distribuční konce řádků určuje scripts/publishing/public-files.json.
+*.html -text
+*.css -text
+*.js -text
+*.json -text
+*.svg -text
+/*.xml -text
+/robots.txt -text
+/_redirects -text
+/skills/** -text

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Claude pro učitele – články, návody a workflow | AI ve Výuce</title>
     <meta name="description" content="Články, praktické návody a workflow o Claude AI pro učitele: práce s textem, zpětná vazba, prompty a kontrola výstupů." />
-    <link rel="stylesheet" href="css/workflow.css?v=20260829-claude-directory-rows" />
+    <link rel="stylesheet" href="css/catalog-directory.css?v=20261103-catalog-cta" />
     <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/claude-pro-ucitele" />
     <meta property="og:title" content="Claude pro učitele – čl&#225;nky, n&#225;vody a workflow | AI ve V&#253;uce" />
     <meta property="og:description" content="Čl&#225;nky, praktick&#233; n&#225;vody a workflow o Claude AI pro učitele: pr&#225;ce s textem, zpětn&#225; vazba, prompty a kontrola v&#253;stupů." />
@@ -20,30 +20,103 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
 </head>
 
-<body class="workflow-page">
-    <header class="workflow-shell">
-        <div class="workflow-topbar">
-            <a href="index.html" class="nav-logo"><span class="nav-logo-icon" aria-hidden="true"></span>AI ve <span>Výuce</span></a>
-            <a class="workflow-back" href="asistenti.html">← AI Asistenti</a>
+<body class="workflow-page catalog-product-page site-navigation-enabled" data-site-navigation-area="tools">
+<header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
         </div>
-        <div class="workflow-hero">
-            <div>
-                <div class="workflow-eyebrow">AI asistent pro učitele · Claude</div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
+<nav class="site-breadcrumbs" aria-label="Drobečková navigace"><ol><li><a href="index.html">Domů</a></li><li><a href="asistenti.html">AI Asistenti</a></li><li aria-current="page">Claude pro učitele</li></ol></nav>
+    <section class="catalog-hero catalog-hero-compact">
+        <div class="chatgpt-hero">
+            <div class="catalog-hero-copy">
+                <div class="eyebrow">AI asistent pro učitele · Claude</div>
                 <h1>Claude<br /><span>pro učitele</span></h1>
-                <p class="workflow-hero-lead">Praktický rozcestník pro práci s textem, zpětnou vazbou, prompty a workflow, která pomáhají připravit srozumitelnější výuku.</p>
-                <div class="workflow-meta"><span>Text a zpětná vazba</span><span>Prompty</span><span>Výuka</span><span>Workflow</span></div>
+                <p class="hero-lead">Praktický rozcestník pro práci s textem, zpětnou vazbou, prompty a workflow, která pomáhají připravit srozumitelnější výuku.</p>
+                <div class="hero-links"><span>Text a zpětná vazba</span><span>Prompty</span><span>Výuka</span><span>Workflow</span></div>
             </div>
-            <div class="workflow-news-panel">
-                <span class="workflow-news-panel-label">Centrální rozcestník</span>
+            <div class="product-callout">
+                <span class="eyebrow">Centrální rozcestník</span>
                 <h2>Najděte správný postup pro svůj úkol</h2>
                 <p>Na jednom místě najdete články, ve kterých Claude pomáhá s tvorbou, kontrolou nebo promyšleným zpracováním výukových materiálů.</p>
-                <div class="workflow-news-panel-meta"><span>Články</span><span>Návody</span><span>Workflow</span></div>
-                <a class="workflow-launch-link" href="https://claude.ai" target="_blank" rel="noopener noreferrer">Otevřít skutečný Claude →</a>
+                <div class="product-callout-meta"><span>Články</span><span>Návody</span><span>Workflow</span></div>
+                <a class="chatgpt-launch-link" href="https://claude.ai" target="_blank" rel="noopener noreferrer">Otevřít skutečný Claude →</a>
             </div>
         </div>
-    </header>
+    </section>
 
     <main class="workflow-main">
         <section class="workflow-related" aria-labelledby="claude-articles-heading">
@@ -51,21 +124,21 @@
                 <h2 id="claude-articles-heading">Články o Claude AI</h2>
                 <p>Výběr článků a workflow, ve kterých Claude hraje aktivní roli nebo patří mezi podporované nástroje.</p>
             </div>
-            <div class="workflow-related-grid claude-articles-grid">
-                <article class="workflow-related-card">
-                    <span class="workflow-card-number">01</span>
-                    <div class="claude-article-meta">Workflow pro učitele · Claude</div>
+            <div class="card-grid claude-articles-grid">
+                <article class="article-card card-copy">
+                    <span class="section-count">01</span>
+                    <div class="card-meta claude-article-meta">Workflow pro učitele · Claude</div>
                     <h3><a href="ai-workflow.html">Workflow: ChatGPT → Claude</a></h3>
                     <p>ChatGPT připraví obsah a vizuál, Claude zkontroluje správnost a ChatGPT podle připomínek provede opravu.</p>
-                    <a href="ai-workflow.html" class="claude-article-link">Číst workflow →</a>
+                    <a href="ai-workflow.html" class="card-cta claude-article-link">Číst workflow →</a>
                 </article>
 
-                <article class="workflow-related-card">
-                    <span class="workflow-card-number">02</span>
-                    <div class="claude-article-meta">Praktický návod · 29. srpna 2026</div>
+                <article class="article-card card-copy">
+                    <span class="section-count">02</span>
+                    <div class="card-meta claude-article-meta">Praktický návod · 29. srpna 2026</div>
                     <h3><a href="ai-navod-7-univerzalnich-promptu.html">7 univerzálních AI promptů pro učitele</a></h3>
                     <p>Sedm šablon použitelných v ChatGPT, Gemini i Claude: pracovní listy, studijní materiály, prezentace a diferenciace.</p>
-                    <a href="ai-navod-7-univerzalnich-promptu.html" class="claude-article-link">Číst návod →</a>
+                    <a href="ai-navod-7-univerzalnich-promptu.html" class="card-cta claude-article-link">Číst návod →</a>
                 </article>
             </div>
         </section>
@@ -101,8 +174,9 @@
 
     </main>
 
-    <footer class="workflow-footer">© 2026 AI ve Výuce · <a href="asistenti.html">Zpět na AI Asistenti</a></footer>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
     <script src="js/site-footer.js?v=20260927-human-loop"></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
 </body>
 
 </html>
