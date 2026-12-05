@@ -143,7 +143,8 @@ function renderHeroImage(image) {
   const picture = image.srcSet
     ? `<picture><source srcset="${escapeHtml(image.srcSet)}" type="image/webp" /><img class="philosophy-cover-image" src="${escapeHtml(image.src)}" width="${Number(image.width)}" height="${Number(image.height)}" alt="${escapeHtml(image.alt)}" fetchpriority="high" decoding="async" /></picture>`
     : `<img class="philosophy-cover-image" src="${escapeHtml(image.src)}" width="${Number(image.width)}" height="${Number(image.height)}" alt="${escapeHtml(image.alt)}" fetchpriority="high" decoding="async" />`;
-  return `<figure class="philosophy-hero-cover"><a href="${escapeHtml(image.href)}" aria-label="${escapeHtml(image.label)}">${picture}</a></figure>`;
+  const caption = image.caption ? `<figcaption>${escapeHtml(image.caption)}</figcaption>` : '';
+  return `<figure class="philosophy-hero-cover"><a href="${escapeHtml(image.href)}" aria-label="${escapeHtml(image.label)}">${picture}</a>${caption}</figure>`;
 }
 
 function renderHighlights(article) {
@@ -188,8 +189,8 @@ function renderFooter(article) {
 }
 
 function renderSeo(article, catalogEntry) {
-  const title = `${catalogEntry.title} | AI ve Výuce`;
   const seo = article.seo || {};
+  const title = `${seo.title || catalogEntry.title} | AI ve Výuce`;
   const tags = [
     `<title>${escapeHtml(title)}</title>`,
     `<meta name="description" content="${escapeHtml(seo.description || catalogEntry.summary)}" />`,
@@ -242,7 +243,7 @@ function renderArticle(article, catalogEntry) {
     .replace('{{GRID_CLASS}}', toc ? '' : ' magazine-reading-grid-no-toc')
     .replace('{{TOC}}', toc)
     .replace('{{ARTICLE_ID}}', escapeHtml(article.articleId))
-    .replace('{{INTRO}}', renderIntro(article, catalogEntry))
+    .replace('{{INTRO}}', article.showIntro === false ? '' : renderIntro(article, catalogEntry))
     .replace('{{ARTICLE_BODY}}', `<div class="article-content">${body}</div>`)
     .replace('{{BACK_TO_TOP}}', template('back-to-top'))
     .replace('{{RELATED}}', renderRelated(article))

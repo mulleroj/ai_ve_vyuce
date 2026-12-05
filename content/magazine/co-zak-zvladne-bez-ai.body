@@ -1,0 +1,65 @@
+<p>Na papíře je údaj z výkresu a naměřený průměr. Chatbot doporučí hodnotu zaokrouhlit a tvrdí, že součást vyhoví. Žák má rozhodnout, jestli tomu může věřit. Když chybu odhalí ve dvojici a s podkladem před sebou, ukáže užitečnou dovednost: umí návrh ověřit. Teprve nový příklad ukáže, co v danou chvíli zvládne sám.</p>
+
+<p>Na webu AI ve výuce už najdete texty „<a class="workflow-inline-link" href="https://ai-ve-vyuce.netlify.app/uci-se-zak-nebo-za-nej-premysli-ai">Učí se žák, nebo za něj přemýšlí AI?</a>“ a „<a class="workflow-inline-link" href="https://ai-ve-vyuce.netlify.app/ai-novinka-ai-duvod-premyslet">AI nemá za žáka přemýšlet. Má mu dát důvod přemýšlet.</a>“ Tady tuto otázku převádíme do konkrétního pozorování ve třídě: jednu dovednost zkusíme ověřit při práci s návrhem AI, hned po ní a s odstupem.</p>
+
+<h2 id="oprava-navrhu-ai">1. S návrhem AI: najděte a opravte chybu</h2>
+
+<p>Karta A: Ø20,00 mm ±0,10 mm; naměřeno 20,12 mm. Určete obě meze, rozhodněte, zda rozměr vyhoví, a rozhodnutí zdůvodněte. V tomto modelu se před porovnáním nezaokrouhluje a obě mezní hodnoty do intervalu patří.</p>
+
+<p>První tři minuty nechte žáky řešit úlohu jednotlivě. Teprve potom ukažte simulovanou odpověď chatbota: „Součást vyhoví. Hodnotu 20,12 mm zaokrouhlíme na 20,1 mm a to je horní mez.“ Ve dvojici mají označit chybný krok, opravit verdikt a uvést údaj z karty, o který se opírají. Stačí papír; žádný účet ani živý chatbot není potřeba.</p>
+
+<p>Klíč A: dolní mez 19,90 mm, horní mez 20,10 mm. Rozměr nevyhoví. Hodnota 20,12 mm je o 0,02 mm nad horní mezí. Zápisy 20,1 mm a 20,10 mm označují stejnou hodnotu; chybný je krok, při němž návrh změnil porovnávanou hodnotu 20,12 mm.</p>
+
+<h2 id="hned-bez-ai">2. Hned bez AI: použijte stejný postup na nová čísla</h2>
+
+<p>Karta B: Ø12,00 mm ±0,05 mm; naměřeno 11,94 mm. Bez AI, bez karty A a bez předchozího řešení vypočítejte dolní a horní mez, rozhodněte, zda rozměr vyhoví, a zdůvodněte proč. Před porovnáním nezaokrouhlujte.</p>
+
+<p>Klíč B: dolní mez 11,95 mm, horní mez 12,05 mm. Rozměr nevyhoví. Hodnota 11,94 mm je o 0,01 mm pod dolní mezí. Nestačí zopakovat argument z A: tentokrát rozhoduje dolní mez.</p>
+
+<p>Rozvrh první hodiny: 0–3 min samostatný pokus A; 3–6 min hledání chyby ve dvojici; 6–10 min formulace opravy a zpětná vazba; 10–13 min samostatná karta B; 13–15 min kontrola. Klíče žákům před pokusem neukazujte.</p>
+
+<h2 id="s-odstupem">3. S odstupem: zjistěte, co žák použije znovu</h2>
+
+<p>Karta C: Ø15,00 mm ±0,05 mm; naměřeno 14,96 mm. Přibližně za týden dejte na začátek hodiny asi tři minuty na samostatný pokus, ještě před opakováním a bez AI, předchozích karet či řešení. Žák opět spočítá meze a zdůvodní verdikt. Skutečný odstup si poznamenejte.</p>
+
+<p>Klíč C: dolní mez 14,95 mm, horní mez 15,05 mm. Rozměr vyhoví, protože 14,95 mm ≤ 14,96 mm ≤ 15,05 mm. Žák tak musí rozpoznat i vyhovující případ, nejen jiný typ chyby.</p>
+
+<figure class="article-figure article-figure-infographic">
+  <img src="images/co-zak-zvladne-bez-ai-infografika.png" width="900" height="1130" alt="Tři kontroly učení: A oprava návrhu AI, B nová samostatná úloha hned, C nová samostatná úloha přibližně za týden. V každé se hodnotí meze, verdikt a zdůvodnění." loading="lazy" decoding="async" />
+  <figcaption>Tři kontroly učení: oprava návrhu AI, samostatná úloha bez AI bezprostředně po procvičení a kontrola přibližně za týden. <a class="workflow-inline-link" href="images/co-zak-zvladne-bez-ai-infografika.png">Otevřít infografiku v plné velikosti</a></figcaption>
+</figure>
+
+<h2 id="rubrika">Stejná rubrika, oddělené výsledky</h2>
+
+<p>Za každou složku dejte 1 bod, je-li doložená, jinak 0: (1) správně určí obě meze v mm; (2) správně rozhodne, zda rozměr vyhoví; (3) zdůvodní verdikt porovnáním s rozhodující mezí, nebo u vyhovujícího rozměru s celým intervalem. Maximum jsou 3 body na kartu. Použijte je pro zpětnou vazbu, ne pro známku. U A si první samostatný pokus a následnou opravu ve dvojici evidujte odděleně; výsledek dvojice nepřičítejte jednotlivci. B a C porovnejte po jednotlivých kritériích, nikoli jediným součtem přes všechny fáze.</p>
+
+<p>Chybí-li správné meze, vraťte se k tomu, co se od jmenovitého rozměru odečítá a co se k němu přičítá. Jsou-li meze správně, ale závěr chybný, nechte žáka zakreslit hodnotu na číselnou osu. Správný verdikt bez vysvětlení berte jako signál k doplňující otázce, ne jako plný důkaz porozumění.</p>
+
+<aside class="article-prompt" aria-label="Tisková příloha pro učitele">
+  <p><a class="workflow-inline-link" href="prilohy/co-zak-zvladne-bez-ai-tiskova-priloha.pdf" download>Stáhnout tiskovou přílohu (PDF, 5 stran)</a></p>
+  <p>Přílohu tiskněte po jednotlivých listech. Karty rozdávejte postupně podle popsaného postupu. Simulovanou radu ukažte až po samostatném pokusu A. Klíče a učitelské pokyny si ponechte.</p>
+</aside>
+
+<h2 id="vyhodnoceni-a-omezeni">Co z kontrol vyčíst a co už ne</h2>
+
+<p>Když žák opraví návrh ve dvojici, ale v B se splete, víte, který krok ještě potřebuje samostatně procvičit. Jestli zvládne B a udělá chybu v C, podívejte se, zda se změnil výpočet, porovnání, nebo zdůvodnění. Nevyvozujte z toho, že dovednost určitě zapomněl. Příklady mají jiné údaje a jiný verdikt, pořadí není náhodné a mezi pokusy proběhla zpětná vazba. Změnu nelze připsat AI ani samotnému časovému odstupu. Karta C dává jeden signál o výkonu s odstupem v podobné úloze. Neprokazuje trvalé osvojení, širší přenos ani schopnost změřit a posoudit reálný díl.</p>
+
+<p>Všechny hodnoty jsou fiktivní. Úlohy předpokládají přímo zadanou naměřenou hodnotu a neřeší nejistotu měření, vhodnost měřidla ani pravidla dílenské přejímky. V dílně se posouzení řídí konkrétní dokumentací a schváleným postupem.</p>
+
+<h2 id="proc-rozlisovat-podminky">Proč rozlišovat podmínky výkonu</h2>
+
+<p>Bastani a kol. při výuce matematiky na jedné turecké střední škole oddělili procvičování s GPT-4 od následného testu bez AI v téže výukové jednotce. Při procvičování se s AI dařilo lépe. V testu bez pomůcek dopadla skupina s běžným chatbotem hůř než skupina bez AI. U nástroje s učitelem připravenými nápovědami se průkazný rozdíl proti skupině bez AI nenašel; to nedokládá rovnocennost ani dlouhodobý přínos. <a class="workflow-inline-link" href="https://doi.org/10.1073/pnas.2422633122">[1]</a></p>
+
+<p>Ma, Yue a Li ve vyšším odborném vzdělávání v Číně zkoumali i práci se zdroji. Kombinace AI a webového vyhledávání vedla k lepšímu výsledku v navazující podobné úloze, ale účastníci v ní mohli dál používat přidělené nástroje. Autoři tedy měřili bezprostřední výkon s podporou, ne výkon bez ní. <a class="workflow-inline-link" href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1946196/full">[2]</a></p>
+
+<p>Oreopoulos a kol. zařadili test po týdnu v americkém experimentu s procvičováním matematiky u mladších žáků. Nerecenzovaná pracovní studie uvádí jen dílčí náznak přínosu na jedné procvičené položce u skupiny, která postupovala až po zvládnutí látky. Nejde o přesvědčivý důkaz přenosu na jiné úlohy. <a class="workflow-inline-link" href="https://edworkingpapers.com/ai26-1552">[3]</a></p>
+
+<p>Tyto studie pomáhají zpřesnit otázku, kterou učitel ve třídě klade. Neověřovaly uvedené karty ani českou odbornou výuku. Pro další hodinu stačí vybrat jeden krok, který má žák zvládnout sám, a dát mu novou úlohu, v níž ho skutečně musí udělat.</p>
+
+<h2 id="zdroje">Zdroje</h2>
+
+<p><a class="workflow-inline-link" href="https://doi.org/10.1073/pnas.2422633122">[1]</a> Bastani a kol. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122.</p>
+
+<p><a class="workflow-inline-link" href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1946196/full">[2]</a> Ma, Yue a Li (2026). Responsible use of generative AI in Chinese vocational education: eye-tracking evidence on source verification and immediate near-transfer across three information-seeking conditions. Frontiers in Psychology, 17, 1946196.</p>
+
+<p><a class="workflow-inline-link" href="https://edworkingpapers.com/ai26-1552">[3]</a> Oreopoulos, Liut, Sungu a Low (2026). Making AI Tutoring Productive: Evidence from a Mastery-Based Math Practice Experiment. EdWorkingPaper 26-1552, Annenberg Institute at Brown University. Pracovní studie.</p>

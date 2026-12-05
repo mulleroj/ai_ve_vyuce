@@ -1,5 +1,63 @@
 [
   {
+    "file": "co-zak-zvladne-bez-ai.html",
+    "bodySource": "content/magazine/co-zak-zvladne-bez-ai.body",
+    "articleId": "co-zak-zvladne-bez-ai",
+    "canonical": "https://ai-ve-vyuce.netlify.app/co-zak-zvladne-bez-ai",
+    "seo": {
+      "title": "Co žák zvládne bez AI? Tři kontroly učení na SOŠ",
+      "description": "Tři krátké kontroly učení na SOŠ: oprava návrhu AI, samostatná úloha hned a úloha za týden. Fiktivní příklady tolerance, klíč a jednoduchá rubrika.",
+      "ogImage": "https://ai-ve-vyuce.netlify.app/images/co-zak-zvladne-bez-ai-hero.png",
+      "ogImageAlt": "Ruce u pracovního listu v dílně. Na stole leží posuvné měřítko a kovový díl."
+    },
+    "breadcrumbs": [
+      {
+        "label": "Domů",
+        "href": "index.html"
+      },
+      {
+        "label": "AI ve vzdělávání",
+        "href": "ai.html#novinky"
+      },
+      {
+        "label": "Didaktika",
+        "current": true
+      }
+    ],
+    "eyebrow": "AI ve vzdělávání · Didaktika",
+    "heroTitleHtml": "<h1>Co žák zvládne bez AI? <span>Tři krátké kontroly učení na příkladu ze SOŠ.</span></h1>",
+    "heroLead": "Žák správně opraví radu chatbota. Zvládne stejný postup za chvíli sám? A co za týden? Na třech krátkých úlohách s tolerancí rozměru ukážeme, jak tyto výkony odlišit a jak podle nich naplánovat další výuku.",
+    "showIntro": false,
+    "metaLabels": [
+      "Didaktika",
+      "Formativní hodnocení",
+      "Učení"
+    ],
+    "heroImage": {
+      "href": "images/co-zak-zvladne-bez-ai-hero.png",
+      "src": "images/co-zak-zvladne-bez-ai-hero.png",
+      "srcSet": "images/co-zak-zvladne-bez-ai-hero.webp",
+      "alt": "Ruce u pracovního listu v dílně. Na stole leží posuvné měřítko a kovový díl.",
+      "caption": "Ilustrační pohled na práci s odbornou úlohou v dílně. Obrázek vytvořený pomocí AI.",
+      "width": 1200,
+      "height": 675,
+      "label": "Otevřít úvodní ilustraci v plné velikosti"
+    },
+    "relatedHeading": "Další články o učení s AI",
+    "related": [
+      {
+        "href": "uci-se-zak-nebo-za-nej-premysli-ai.html",
+        "title": "Učí se žák, nebo za něj přemýšlí AI?",
+        "summary": "Jak poznat, kdy AI podporuje učení a kdy přebírá práci studenta."
+      },
+      {
+        "href": "ai-novinka-ai-duvod-premyslet.html",
+        "title": "AI nemá za žáka přemýšlet. Má mu dát důvod přemýšlet.",
+        "summary": "Praktický postup s ověřením, co žák zvládne samostatně bez AI."
+      }
+    ]
+  },
+  {
     "file": "ai-novinka-ai-duvod-premyslet.html",
     "bodySource": "content/magazine/ai-novinka-ai-duvod-premyslet.body",
     "articleId": "ai-duvod-premyslet",

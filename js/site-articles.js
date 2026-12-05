@@ -5,6 +5,20 @@
  */
 window.siteArticles = [
   {
+    href: 'co-zak-zvladne-bez-ai.html',
+    title: 'Co žák zvládne bez AI? Tři krátké kontroly učení na příkladu ze SOŠ.',
+    summary: 'Tři kontroly jedné dovednosti na příkladu tolerance rozměru: oprava návrhu AI, nová úloha bez AI hned a krátká kontrola za týden. Součástí je tisková příloha s klíči a rubrikou.',
+    category: 'AI ve vzdělávání',
+    contentType: 'magazine',
+    date: '2026-12-05',
+    dateLabel: '5. prosince 2026',
+    icon: '🎓',
+    tags: ['Didaktika', 'Formativní hodnocení', 'Učení'],
+    badgeClass: 'badge-blue',
+    image: 'images/co-zak-zvladne-bez-ai-hero.webp',
+    imageAlt: 'Ruce u pracovního listu v dílně. Na stole leží posuvné měřítko a kovový díl.'
+  },
+  {
     href: 'skill-anglictina-vyukove-materialy.html',
     title: 'Jeden SKILL, sedm výukových materiálů: AI pomocník pro angličtinu',
     summary: 'Jeden otevřený SKILL pro učitele angličtiny, který pomáhá připravit sedm druhů materiálů. Obsahuje kompletní ZIP a návody pro ChatGPT, Claude a import do Dovedností Gemini.',
