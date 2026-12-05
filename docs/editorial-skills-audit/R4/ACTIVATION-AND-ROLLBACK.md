@@ -1,0 +1,8 @@
+# Instalace a návrat redakčního skillu 2.0.1
+
+Zdrojem je [archivovaný skill](kandidat/ai-ve-vyuce-article-pages/SKILL.md) a jeho [metadata](kandidat/ai-ve-vyuce-article-pages/agents/openai.yaml). Adresář v dokumentaci je zdroj pro verzování. Codex jej při běžném otevření repozitáře neobjevuje jako projektový skill.
+
+1. Před místní instalací identifikuj kořen repozitáře a předchozí aktivní kopie. Porovnej SHA‑256 souborů proti [manifestu](KANDIDAT-SHA256.csv). Ověř také `AGENTS.md`, [společný standard](EDITORIAL-STANDARD.md), [hierarchii](INSTRUCTION-HIERARCHY.md), [pravidla výběru](PROFILE-SELECTION.md), [matici profilů](ARTICLE-PROFILES.md) a [validační postup](VALIDATION-WORKFLOW.md).
+2. Místní projektovou kopii lze po schválení umístit do `.agents/skills/ai-ve-vyuce-article-pages/`. Použij ji jen v kontextu, kde `skills/list` dává právě jednu povolenou kopii daného jména. Případnou původní verzi vypni pro příslušnou relaci prostřednictvím podporovaných voleb Codexu. Předchozí kopii uchovej v ověřené záloze mimo vyhledávací kořeny. [Objevování skillů v Codexu](https://learn.chatgpt.com/docs/build-skills).
+3. V nové relaci ověř nespecifikovaným názvem přirozený požadavek na návrh zpracování článku a nesouvisející úkol. U článku dolož otevření čtyř referencí, rozhodnutí podle skutečné předlohy a validaci katalogu podle projektového postupu. Pro realizaci ověř spouštění příkazů v povoleném sandboxu. Při chybějícím podkladu nebo nezajištěném výhradním výběru odlož závislou práci.
+4. Při návratu ukonči relaci, odpoj místní instalační kopii a zruš její procesní nastavení. Zálohu obnov pouze do předem určeného umístění a ověř její otisk a jedinou povolenou kopii v nové relaci. Návrat skillu probíhá odděleně od integrace a vydání webu.
