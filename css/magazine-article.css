@@ -60,7 +60,7 @@ body.magazine-article-page {
 .magazine-article-hero::after { display: none; }
 .magazine-hero-inner { width: min(1150px, 100%); margin: auto; }
 .magazine-article-page .workflow-hero.magazine-hero { display: flex; width: 100%; flex-direction: column; gap: 0; align-items: stretch; margin: 0; padding: 0; }
-.magazine-breadcrumb { display: flex; flex-wrap: wrap; gap: 8px; padding: 22px 0 16px; color: #65776f; font-size: 13px; }
+.magazine-breadcrumb { display: flex; flex-wrap: wrap; gap: 8px; padding: 22px 0 16px; color: var(--magazine-muted); font-size: 13px; }
 .magazine-breadcrumb a { color: #315b51; text-decoration: none; }
 .magazine-breadcrumb a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .magazine-hero-copy { max-width: 990px; margin: auto; padding: 22px 0 30px; }
@@ -77,6 +77,8 @@ body.magazine-article-page {
 .magazine-hero-highlights small { display: block; margin-top: 4px; color: var(--magazine-muted); font-size: 11px; line-height: 1.4; }
 .magazine-article-page .philosophy-hero-cover { width: 100%; max-width: none; margin: 0; overflow: hidden; border: 1px solid #e4e9df; border-radius: 20px; background: #e8eee7; box-shadow: 0 16px 38px #183b2d18; }
 .magazine-article-page .philosophy-hero-cover > a { display: block; }
+.magazine-article-page .philosophy-hero-cover:has(figcaption) > a:focus-visible { outline: 3px solid #fff; outline-offset: -5px; box-shadow: inset 0 0 0 7px #123b2d; position: relative; z-index: 1; }
+.magazine-article-page .philosophy-hero-cover figcaption { padding: 8px 12px; color: var(--magazine-muted); background: #fff; font-size: 13px; line-height: 1.5; text-align: center; }
 .magazine-article-page .philosophy-cover-image { display: block; width: 100%; height: auto; max-height: 590px; object-fit: cover; object-position: center 48%; }
 
 .magazine-main { width: min(1150px, calc(100% - 48px)); margin: 0 auto; padding: 48px 0 70px; }
