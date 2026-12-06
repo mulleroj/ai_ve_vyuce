@@ -47,3 +47,16 @@
 .ai-agents-hero-art img{display:block;width:100%;height:auto;aspect-ratio:2172/724;object-fit:contain;background:transparent}
 @media(max-width:900px){.ai-agents-hero{grid-template-columns:minmax(0,1fr);gap:14px;padding-top:38px;padding-bottom:30px}.ai-agents-hero .catalog-hero-copy{max-width:760px}.ai-agents-hero-art{width:min(100%,760px);justify-self:center}.ai-agents-hero-art:before{inset:10% 8%}}
 @media(max-width:620px){.ai-agents-hero{padding:34px 20px 24px;gap:10px}.ai-agents-hero .catalog-hero-copy{max-width:none}.ai-agents-hero-art{width:100%;margin-top:2px}.ai-agents-hero-art img{max-width:100%}}
+
+/* Larger illustration only on the Practical guides landing page. */
+@media(min-width:901px){
+  .catalog-hero-guides .catalog-hero-art img{width:110%;max-width:none;justify-self:center}
+}
+@media(min-width:621px) and (max-width:900px){
+  .catalog-hero-guides .catalog-hero-art{width:min(100%,490px)}
+  .catalog-hero-guides .catalog-hero-art img{max-width:100%;max-height:270px}
+}
+@media(max-width:620px){
+  .catalog-hero-guides .catalog-hero-art{width:min(calc(100% + 16px),380px)}
+  .catalog-hero-guides .catalog-hero-art img{max-width:100%;max-height:215px}
+}
