@@ -4,6 +4,26 @@
  * bez ohledu na jeho obsahovou kategorii.
  */
 window.siteArticles = [
+{
+  "href": "ai-workflow-gemini-canvas-interaktivni-cviceni.html",
+  "title": "Od podkladů k interaktivnímu cvičení v Gemini Canvasu",
+  "summary": "Dva české prompty, krátké procvičování na příkladu z angličtiny a kontrola před sdílením žákům.",
+  "category": "Workflow",
+  "date": "2026-12-06",
+  "dateLabel": "6. prosince 2026",
+  "icon": "🌐",
+  "tags": [
+    "Gemini",
+    "Výukové materiály",
+    "Didaktika"
+  ],
+  "platforms": [
+    "gemini"
+  ],
+  "badgeClass": "badge-blue",
+  "image": "images/ai-workflow-gemini-canvas-interaktivni-cviceni-hero.webp",
+  "contentType": "workflow"
+},
   {
     href: 'preklad-zni-spravne-dorazi-ale-spravny-dil.html',
     title: 'Překlad zní správně. Dorazí ale správný díl?',

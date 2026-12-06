@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Od podkladů k interaktivnímu cvičení v Gemini Canvasu | AI ve výuce</title>
+    <meta name="description" content="Připravte v Gemini Canvasu krátké cvičení pro SOŠ. Dva české prompty, kontrola obsahu a ukázka, jak ověřit, co žák zvládne bez nápovědy." />
+    <link rel="stylesheet" href="css/workflow.css?v=20261206" />
+    <link rel="stylesheet" href="css/light-background-pilot.css?v=20261114-8b" />
+    <link rel="stylesheet" href="css/ai-agent-light-page.css?v=20261120-hero-top-spacing" />
+    <link rel="stylesheet" href="css/article-content-navigation.css?v=20261113-8a" />
+    <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/ai-workflow-gemini-canvas-interaktivni-cviceni" />
+    <meta property="og:title" content="Od podkladů k interaktivnímu cvičení v Gemini Canvasu | AI ve výuce" />
+    <meta property="og:description" content="Připravte v Gemini Canvasu krátké cvičení pro SOŠ. Dva české prompty, kontrola obsahu a ukázka, jak ověřit, co žák zvládne bez nápovědy." />
+    <meta property="og:url" content="https://ai-ve-vyuce.netlify.app/ai-workflow-gemini-canvas-interaktivni-cviceni" />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="https://ai-ve-vyuce.netlify.app/images/ai-workflow-gemini-canvas-interaktivni-cviceni-hero.png" />
+    <meta property="og:image:alt" content="Notebook s ilustračním náhledem cvičení, učitelské poznámky a kartička na pracovním stole." />
+
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64x64.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
+  <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
+</head>
+
+<body class="workflow-page light-background-pilot ai-agent-light-page tool-guide-page site-navigation-enabled" data-site-navigation-area="prepare">
+<a href="#obsah" class="skip-link">Přeskočit na obsah</a>
+    <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai-workflow.html">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding-bezpecnost-kodu-php2shell.html">Bezpečnost kódu</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
+<nav class="site-breadcrumbs" aria-label="Drobečková navigace"><ol><li><a href="index.html">Domů</a></li><li><a href="ai.html#workflow">Workflow pro učitele</a></li><li aria-current="page">Gemini Canvas</li></ol></nav>
+<header class="workflow-shell"><div class="workflow-hero">
+<div><div class="workflow-eyebrow">Praktický návod · <time datetime="2026-12-06">6. prosince 2026</time></div><h1>Od podkladů k interaktivnímu cvičení v Gemini Canvasu</h1>
+<p class="workflow-hero-lead">Ze čtyř vět a dvou jednoduchých ilustrací může vzniknout cvičení, které žákům pomůže popsat novou postavu v angličtině. V Gemini nejdřív zkontrolujete osnovu a klíč odpovědí. Teprve potom necháte Canvas připravit stránku.</p>
+<div class="workflow-meta"><span>Gemini Canvas</span><span>SOŠ · A1–A2</span></div></div>
+<figure class="article-figure"><picture><source srcset="images/ai-workflow-gemini-canvas-interaktivni-cviceni-hero.webp" type="image/webp"><img src="images/ai-workflow-gemini-canvas-interaktivni-cviceni-hero.png" width="1440" height="810" alt="Notebook s ilustračním náhledem cvičení, učitelské poznámky a kartička na pracovním stole." fetchpriority="high"></picture><figcaption>Ilustrační pohled na přípravu hodiny. Obrázek vytvořený pomocí AI; nejde o snímek rozhraní Gemini.</figcaption></figure>
+</div></header>
+<main id="obsah" class="workflow-main article-content-layout">
+<details class="article-content-navigation" open><summary><span>V tomto článku</span></summary><nav aria-label="Obsah článku"><ol><li><a href="#pripravte-cil">1. Připravte cíl a malý vzorek</a></li><li><a href="#pripravte-osnovu">2. V běžném chatu si nechte navrhnout osnovu</a></li><li><a href="#otevrete-canvas">3. Ze schválené osnovy vytvořte stránku v Canvasu</a></li><li><a href="#overte-stranku">4. Vyzkoušejte ho dřív, než ho dostanou žáci</a></li><li><a href="#nacvik-a-overeni">5. V hodině oddělte nácvik od ověření</a></li><li><a href="#zdroje">Zdroje a související čtení</a></li></ol></nav></details>
+<article class="workflow-article"><div class="article-content">
+<p>Znáte to: žák správně vybere větu „She’s wearing a red jacket“, ale u nového obrázku neví, jak začít. Kliknutí prokáže, že větu poznal, ne že ji umí sám vytvořit. Proto rozdělíme práci na dvě části: web poskytne bezpečný prostor pro procvičení a učitel na konci zadá nový obrázek bez nápovědy.</p>
+<figure class="article-figure article-figure-infographic"><picture><source srcset="images/ai-workflow-gemini-canvas-interaktivni-cviceni-infografika.webp" type="image/webp"><img src="images/ai-workflow-gemini-canvas-interaktivni-cviceni-infografika.png" width="1086" height="1448" alt="Pět kroků od podkladů k cvičení v Gemini Canvasu. Přesný postup je popsán pod obrázkem." loading="lazy" decoding="async"></picture><figcaption>Pět kroků pro učitele. <a class="workflow-inline-link" href="images/ai-workflow-gemini-canvas-interaktivni-cviceni-infografika.png">Otevřít infografiku v plné velikosti</a></figcaption></figure>
+<p class="infografika-text">Postup v pěti krocích: 1. Stanovte výukový cíl a vyberte bezpečné podklady. 2. V běžném chatu připravte osnovu a zkontrolujte klíč. 3. Schvalte osnovu; do Canvasu vložte blok z Dovednosti nebo druhý prompt. 4. Před sdílením vyzkoušejte úlohy, mobil, klávesnici a případně provoz offline. 5. Zadejte novou úlohu bez nápovědy; její zadání a klíč zůstanou oddělené. Dovednost se v Canvasu nespouští. Náhled není export; offline fungování ověřte mimo Gemini.</p>
+<h2 id="pripravte-cil">1. Připravte cíl a malý vzorek</h2>
+<p>Příklad pro SOŠ, angličtina A1–A2, 12 minut práce v hodině. Cíl: žák samostatně popíše dva viditelné detaily fiktivní postavy: jeden s has got a druhý s is wearing.</p>
+<p>Připravte tři fiktivní postavy. Pro nácvik: Mia má krátké vlasy a červenou bundu, Ben má kudrnaté vlasy a modré tričko. Pro závěr si nechte obrázek nové postavy: Lea má dlouhé vlasy a zelený svetr. Tento třetí obrázek a klíč do webu nevkládejte. Použijte vlastní jednoduché ilustrace nebo materiály, u kterých máte ověřené oprávnění k použití. Nenahrávejte fotografie žáků, jejich práce ani identifikační údaje.</p>
+<figure class="article-figure"><picture><source srcset="images/ai-workflow-gemini-canvas-interaktivni-cviceni-postavy.webp" type="image/webp"><img src="images/ai-workflow-gemini-canvas-interaktivni-cviceni-postavy.png" width="960" height="495" alt="Mia má krátké vlasy a červenou bundu; Ben má kudrnaté vlasy a modré tričko." loading="lazy" decoding="async"></picture><figcaption>Obrázek k procvičování: Mia má krátké vlasy a červenou bundu, Ben kudrnaté vlasy a modré tričko. Nová postava Lea je na samostatné kartě pro závěrečný úkol u učitele.</figcaption></figure>
+<h2 id="pripravte-osnovu">2. V běžném chatu si nechte navrhnout osnovu</h2>
+<p>Vložte krátké podklady přímo do chatu. Máte-li podklady v Gemini Notebooku, přidejte ho jen tehdy, pokud to váš účet umožňuje, nebo vložte stručný výtah, který smíte sdílet. Pokud se zdroje rozcházejí, nechte si rozpor vypsat a rozhodněte před tvorbou stránky.</p>
+<div class="prompt-card"><div class="prompt-card-header"><h3>Prompt 1: podklady → osnova</h3><button type="button" class="prompt-copy-button" data-copy-prompt="canvas-prompt-1" aria-label="Kopírovat prompt 1">Kopírovat prompt</button></div><div class="prompt-body" id="canvas-prompt-1">Připrav osnovu krátkého cvičení How to Describe pro SOŠ, úroveň A1–A2. Cíl: žák samostatně vytvoří dvě věty o fiktivní postavě, jednu s has got a druhou s is wearing. Pro nácvik použij jen tyto údaje: Mia má krátké vlasy a červenou bundu. Ben má kudrnaté vlasy a modré tričko. Navrhni dva krátké vzory a tři otázky pro procvičování. U každé uveď správnou odpověď, proč platí, a krátkou zpětnou vazbu k typické chybě. Slabším nabídni na vyžádání začátky vět, pokročilým ústní popis bez opory. Pokud něco chybí, zeptej se. Nevytvářej web a počkej na moje schválení.</div><p class="prompt-copy-feedback" role="status" aria-live="polite"></p></div>
+<p>Ověřte, že obrázek odpovídá textu a že každá otázka má právě jednu správnou volbu. Například Mia: „She’s got short hair. She’s wearing a red jacket.“ Dvě možné věty mohou být obě správné; v takovém případě nestačí k odpovědi přidat vysvětlení, je třeba přeformulovat otázku.</p>
+<h3 id="ulozte-dovednost">Děláte to častěji? Uložte si první krok jako Dovednost</h3>
+<p>Na účtu, který Dovednosti nabízí, si můžete jednou uložit instrukce pro osnovu v běžném chatu. Příště dodáte už jen téma, úroveň, cíl, čas a povolené podklady. Dovednost nabídne osnovu a po jejím výslovném schválení vrátí jeden hotový blok pro Canvas. Ten vložíte sami; podle Googlu Dovednosti přímo v Canvasu zatím nefungují.</p>
+<p>Pokud Dovednosti nemáte, pokračujte dvěma prompty v tomto návodu. Výsledek stále potřebuje učitelskou kontrolu. Nové téma měníte v zadání, nikoli v uložených pravidlech.</p>
+<ul><li><a href="downloads/gemini-canvas/osnova-interaktivniho-cviceni.skill.md" download="SKILL.md">Stáhnout Dovednost (SKILL.md, kandidát)</a></li><li><a href="downloads/gemini-canvas/start-bez-dovednosti.txt" download>Stáhnout text bez instalace (TXT)</a></li><li><a href="downloads/gemini-canvas/pokyny-k-dovednosti.txt" download>Stáhnout pokyny k použití (TXT)</a></li></ul>
+<p><strong>Stav ověření:</strong> Import Dovednosti, ruční předání a export na školním účtu jsme dosud neověřili. Před hodinou si postup vyzkoušejte.</p>
+<h2 id="otevrete-canvas">3. Ze schválené osnovy vytvořte stránku v Canvasu</h2>
+<p>Otevřete v Gemini Canvas. Pokud máte z Dovednosti už připravený blok „Předání do Canvasu“, vložte ho místo druhého promptu. Jinak použijte druhý prompt ve stejném chatu; v novém chatu k němu přidejte schválenou osnovu. Není třeba upravovat kód ani pracovat s JSON.</p>
+<div class="prompt-card"><div class="prompt-card-header"><h3>Prompt 2: osnova → interaktivní stránka</h3><button type="button" class="prompt-copy-button" data-copy-prompt="canvas-prompt-2" aria-label="Kopírovat prompt 2">Kopírovat prompt</button></div><div class="prompt-body" id="canvas-prompt-2">Ze schválené osnovy vytvoř v Canvasu krátkou stránku pro nácvik. Neměň ověřené věty a klíč, nepřidávej nová tvrzení. Použij dvě jednoduché vlastní ilustrace nebo schematické kresby s textovým popisem, tři otázky a krátké vysvětlení po odpovědi. Přidej možnost zkusit úlohy znovu. Rozhraní nech česky, jazykové příklady anglicky. Použij světlé čitelné rozložení pro mobil i počítač a ovládání klávesnicí; chybu neoznačuj jen barvou. Bez účtů pro žáky, sběru dat, ukládání postupu, vzdálených médií a dalších funkcí AI. Pokud lze výstup získat jako soubor, chci jediný samostatný index.html (UTF‑8) bez externích závislostí. Když jej nelze získat, neslibuj offline použití.</div><p class="prompt-copy-feedback" role="status" aria-live="polite"></p></div>
+<h2 id="overte-stranku">4. Vyzkoušejte ho dřív, než ho dostanou žáci</h2>
+<p>Na počítači i mobilu zkuste správnou a chybnou odpověď, opakování a zobrazení bez myši. Zkontrolujte, že náhradní popis umožní splnit stejnou úlohu, a že nikde není přihlašovací formulář ani požadavek na údaje. Pokud získáte samostatný soubor, otevřete ho mimo Gemini a zkuste vypnout internet. Bez tohoto testu soubor nepovažujte za offline variantu.</p>
+<p>Podle Googlu může volba Export → Google Sites u interaktivní aplikace vytvořit nový soukromý koncept, pokud to účet a pravidla organizace umožňují. Koncept v Sites, odkaz na Canvas a samostatný HTML soubor nejsou totéž. Než něco nasdílíte, ověřte přístup podle pravidel školy. Pokud výstup nefunguje mimo váš účet, promítněte ho jen z učitelského zařízení nebo použijte papírovou variantu.</p>
+<h2 id="nacvik-a-overeni">5. V hodině oddělte nácvik od ověření</h2>
+<p>2 min: společně popište Miu. 6 min: žáci procvičí tři otázky na mobilu nebo na papíře. 4 min: vypněte nápovědu, ukažte novou postavu a nechte každého napsat dvě věty bez předlohy. Například: „She’s got long hair. She’s wearing a green sweater.“ Přidělte jeden bod za každou větu, která odpovídá obrázku a používá požadovanou vazbu. Pro rychlou zpětnou vazbu zvlášť označte chybu v detailu a chybu ve vazbě. Tím získáte krátký snímek samostatného výkonu, nikoli důkaz dlouhodobého zvládnutí učiva.</p>
+<p><a class="workflow-inline-link" href="downloads/gemini-canvas/how-to-describe-karta-lea.pdf" download>Stáhnout kartu s Leou bez řešení (PDF, jedna strana)</a>. Kartu použijte až při samostatném úkolu.</p>
+<h2 id="zdroje">Zdroje a související čtení</h2>
+<p><a href="https://support.google.com/gemini/answer/16047321?hl=cs">Google: Nápověda pro Gemini Canvas (otevření Canvasu, úpravy aplikací a sdílení).</a></p>
+<p><a href="https://support.google.com/gemini/answer/17094296?hl=cs">Google: Jak vytvořit Dovednost.</a></p>
+<p><a href="https://support.google.com/gemini/answer/18560919?hl=en-cl">Google: Omezení Dovedností v Canvasu.</a></p>
+<p><a href="https://workspaceupdates.googleblog.com/2026/10/publish-interactive-apps-from-gemini-app-to-Google-Sites.html">Google Workspace Updates: Export interaktivních aplikací do Google Sites (19. 10. 2026).</a></p>
+<p><a href="https://educraft.tech/i-can-now-build-e-learning-courses-with-gemini-in-minutes/">Námět: Theodosis Karageorgakis, I Can Now Build e-Learning Courses With Gemini in Minutes. Český text a oba české prompty jsou původní zpracování; článek nepřebírá ani nepřekládá jeho prompty.</a></p>
+<p><a href="ai-workflow-prezentace-webova-stranka.html">Na webu AI ve výuce: Od prezentace k webové stránce.</a></p>
+<p><a href="co-zak-zvladne-bez-ai.html">Navazující metodika: Co žák zvládne bez AI?</a></p>
+<p><a href="#top" class="workflow-inline-link">Zpět nahoru</a></p>
+</div></article>
+<section class="workflow-related" aria-labelledby="dalsi-workflow"><div class="workflow-related-heading"><h2 id="dalsi-workflow">Další workflow a návody</h2></div><div class="workflow-related-grid">
+<article class="workflow-related-card"><span class="workflow-card-number">01</span><h3><a href="ai-workflow-prezentace-webova-stranka.html">Od prezentace k webové stránce</a></h3><p>Jak přeměnit výukové podklady v materiál k procvičování.</p></article><article class="workflow-related-card"><span class="workflow-card-number">02</span><h3><a href="gemini-skills-pro-ucitele.html">Dovednosti Gemini pro učitele</a></h3><p>Jak v běžném chatu uložit opakovaně použitelné instrukce.</p></article><article class="workflow-related-card"><span class="workflow-card-number">03</span><h3><a href="co-zak-zvladne-bez-ai.html">Co žák zvládne bez AI?</a></h3><p>Tři krátké kontroly učení na příkladu ze SOŠ.</p></article>
+</div></section></main>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
+    <script src="js/site-footer.js?v=20260927-human-loop"></script>
+    <script src="js/article-content-navigation.js?v=20261113-8a"></script>
+<script src="js/tool-guide.js" defer></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
+</body>
+
+</html>
