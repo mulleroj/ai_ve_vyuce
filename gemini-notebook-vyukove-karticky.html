@@ -1,0 +1,196 @@
+<!doctype html><html lang="cs"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Výukové kartičky z vlastních podkladů v Gemini Notebooku | AI ve výuce</title>
+<meta name="description" content="Jeden postup a čtyři příklady pro SOŠ: angličtina, občanská nauka, elektrotechnika a matematika. Stáhněte si vzorové podklady a zkopírujte prompt.">
+<link rel="canonical" href="https://ai-ve-vyuce.netlify.app/gemini-notebook-vyukove-karticky">
+<meta property="og:title" content="Výukové kartičky z vlastních podkladů v Gemini Notebooku">
+<meta property="og:description" content="Jeden postup a čtyři příklady pro SOŠ: angličtina, občanská nauka, elektrotechnika a matematika. Stáhněte si vzorové podklady a zkopírujte prompt.">
+<meta property="og:url" content="https://ai-ve-vyuce.netlify.app/gemini-notebook-vyukove-karticky">
+<link rel="icon" type="image/png" href="/favicon-32x32.png?v=robot-20261103">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/assistant-detail.css?v=20261202-v4">
+<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+<link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
+<style>
+.assistant-detail-page .helper-shell{padding-top:clamp(16px,3vw,34px);padding-bottom:clamp(32px,5vw,62px)}
+.helper-back{display:inline-block;margin-bottom:12px;color:#075c3f;font-weight:700}
+.assistant-detail-page .helper-header{margin-bottom:14px}
+.helper-header .detail-platform{margin-top:0;margin-bottom:7px}
+.helper-lead{margin-top:.65em;font-size:1.04rem;line-height:1.6}
+.helper-nav,.helper-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0 18px}
+.helper-nav a,.helper-actions a,.helper-details a,.helper-shell .sidebar-box a{color:#075c3f;text-decoration:underline;text-underline-offset:.18em}
+.helper-nav a{padding:.32rem .55rem;background:#edf5e9;border-radius:8px}
+.helper-shell .content-section{scroll-margin-top:105px}
+.helper-details{margin:.85rem 0 0;padding:.65rem .8rem;border:1px solid #c9dfcf;border-radius:10px;background:#edf5e9}
+.helper-details summary{cursor:pointer;font-weight:700;color:#18332a}
+.helper-details p,.helper-details pre,.helper-shell .sidebar-box p+p{margin-top:.65em}
+.helper-details pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text}
+.helper-note{color:#4f665d;font-size:.94rem}
+.helper-note:empty{margin:0}
+.helper-copy{padding:.65rem .9rem;min-height:44px;background:#075c3f;color:white;font:inherit;font-weight:700;border:1px solid #075c3f;border-radius:9px;cursor:pointer}
+.helper-copy:hover{background:#064a34}
+.helper-robot{display:block;width:min(100%,240px);height:auto;margin:0 auto .65rem}
+.helper-skip{position:absolute;left:1rem;top:-8rem;z-index:2000;padding:.6rem;background:white;color:#075c3f}
+.helper-skip:focus{top:1rem}
+</style></head><body class="assistant-detail-page">
+  <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít s AI</summary>
+        <div class="global-area-panel">
+          <a href="bezpecny-zacatek-s-ai.html">Bezpečný začátek</a>
+          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek s ChatGPT</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit výuku</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html">Návody pro učitele</a>
+          <a href="prompty.html">Knihovna promptů</a>
+          <a href="ai.html#workflow">Workflow pro učitele</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Učit s AI</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="dejepis.html">Dějepis</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Nástroje a asistenti</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html">AI asistenti</a>
+          <a href="katalog-asistenti.html">Katalog asistentů</a>
+          <a href="qr-kod.html">Generátor QR kódů</a>
+          <a href="gemini-notebook.html">Gemini Notebook</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvořit s AI</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Vibe coding</a>
+          <a href="ai-agenti.html">AI agenti</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Číst a objevovat</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Články a návody</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
+  
+
+<a class="helper-skip" href="#obsah">Přeskočit na obsah</a>
+<main id="obsah" tabindex="-1"><div class="container assistant-detail-body helper-shell">
+<a class="helper-back" href="gemini-notebook.html">← Zpět na rozcestník Gemini Notebook</a>
+<div class="assistant-detail-grid"><div class="detail-main">
+<header class="detail-header helper-header"><div class="detail-title">
+<p class="detail-platform">Gemini Notebook · Praktický návod · Pilot</p>
+<h1>Výukové kartičky z vlastních podkladů v Gemini Notebooku</h1>
+<p class="helper-lead">Anglické názvy nářadí, role institucí nebo jednotky v elektrotechnice. Stejný postup: žák nejprve odpoví bez nápovědy, až potom otočí kartu a zkontroluje se.</p>
+</div></header>
+<nav class="helper-nav" aria-label="Na této stránce">
+<a href="#postup">Postup</a><a href="#prompt">Prompt</a>
+<a href="#anglictina">Angličtina</a><a href="#obcanka">Občanská nauka</a>
+<a href="#elektrotechnika">Elektrotechnika</a><a href="#matematika">Matematika</a><a href="#vyuka">Použití ve výuce</a></nav>
+<section id="postup" class="content-section"><h2>Od zdroje ke kartičkám ve třech krocích</h2>
+<ol style="padding-inline-start:1.55rem">
+<li><strong>Přidejte podklad.</strong> V <a href="https://notebooklm.google.com/">Gemini Notebooku</a> vytvořte sešit a nahrajte krátký, ověřený materiál k jednomu tématu. Použijte vlastní či povolený podklad bez osobních údajů žáků.</li>
+<li><strong>Zadejte prompt.</strong> Ve Studiu najděte Výukové kartičky, otevřete nastavení ikonou tužky, vložte prompt a spusťte generování. <a href="https://support.google.com/gemininotebook/answer/16958963?hl=cs">Oficiální návod Google</a>.</li>
+<li><strong>Projděte výsledek.</strong> Zkontrolujte počet, jazyk, duplicity, věcnou správnost a to, že na líci není odpověď. Počet zadaný v promptu je požadavek, ne záruka.</li></ol></section>
+<section id="prompt" class="content-section"><h2>Univerzální prompt</h2>
+<p>Doplňte údaje v hranatých závorkách. Pro krátký zdroj obvykle stačí 3–8 různých karet.</p>
+<div class="helper-actions"><button class="helper-copy" type="button" id="kopirovat" hidden>Zkopírovat prompt</button>
+<a href="downloads/gemini-notebook-vyukove-karticky-prompt.txt" download>Stáhnout prompt (TXT)</a></div>
+<p id="stav-kopirovani" class="helper-note" role="status"></p>
+<details id="cele-instrukce" class="helper-details"><summary>Zobrazit celý prompt</summary><pre id="text-instrukci">Vytvoř krátkou sadu výukových kartiček pro [předmět, ročník nebo úroveň] na téma [téma]. Cílem je, aby žák samostatně vybavil znalost [co má pojmenovat, rozlišit nebo vysvětlit]. Připrav [počet] různých kartiček; pokud zdroj neposkytuje dost ověřitelných informací, vytvoř méně.
+
+Používej pouze vybrané zdroje. Na líci uveď jednu krátkou otázku bez řešení, prvního písmene nebo nabídky odpovědí. Na rubu uveď stručnou odpověď, případně jednu příkladovou větu nebo krátké zdůvodnění z podkladu. Pokud se zdroje rozcházejí, sporné tvrzení nepoužívej. Nepřidávej domněnky.
+U cizích jazyků drž jazykovou úroveň a zachovej správné tvary; u odborných předmětů ověř značky a jednotky proti zdroji. Neodvozuj normy, bezpečnostní instrukce ani pracovní postupy, které zdroj neobsahuje.
+Zkontroluj, že se žádná karta neopakuje a odpověď není na líci.</pre></details>
+</section>
+<section id="anglictina" class="content-section">
+   <p class="detail-platform">Angličtina</p><h2>Nářadí v dílně</h2>
+   <p>A1–A2 · česká otázka, anglické heslo a krátká věta. U klíče na matice uznejte <em lang="en">spanner</em> i <em lang="en">wrench</em>.</p>
+   <div class="example-box" style="margin-top:.75rem"><p><strong>Líc:</strong> Jak se anglicky řekne: svinovací metr?</p>
+   <details class="helper-details"><summary>Otočit ukázkovou kartu</summary><p><strong>Rub:</strong> <span lang="en"><strong>a tape measure</strong>. I need a tape measure.</span></p></details></div>
+   <p class="helper-actions"><a href="downloads/tools-in-the-workshop-zdroj.txt" download>Stáhnout podklad: Nářadí v dílně (TXT)</a></p>
+  </section>
+<section id="obcanka" class="content-section">
+   <p class="detail-platform">Občanská nauka</p><h2>Dělba státní moci</h2>
+   <p>Procvičte role institucí. Zdroj: <a href="https://www.psp.cz/docs/laws/constitution.html">Ústava ČR, čl. 15, 67, 81</a>.</p>
+   <div class="example-box" style="margin-top:.75rem"><p><strong>Líc:</strong> Kterému orgánu náleží zákonodárná moc v České republice?</p>
+   <details class="helper-details"><summary>Otočit ukázkovou kartu</summary><p><strong>Rub:</strong> Parlamentu České republiky.</p></details></div>
+   <p class="helper-actions"><a href="downloads/karticky-obcanska-nauka-zdroj.txt" download>Stáhnout podklad: Dělba státní moci (TXT)</a></p>
+  </section>
+<section id="elektrotechnika" class="content-section">
+   <p class="detail-platform">Elektrotechnika</p><h2>Elektrické veličiny a jednotky</h2>
+   <p>Procvičte vazbu veličina → jednotka. Zdroj: <a href="https://www.bipm.org/en/publications/si-brochure">BIPM, příručka SI</a>. Jde o pojmy, ne o bezpečnostní nebo pracovní návody. Odborné materiály před použitím zkontroluje odborný učitel.</p>
+   <div class="example-box" style="margin-top:.75rem"><p><strong>Líc:</strong> Jak se jmenuje jednotka elektrického odporu a jakou má značku?</p>
+   <details class="helper-details"><summary>Otočit ukázkovou kartu</summary><p><strong>Rub:</strong> Ohm (Ω).</p></details></div>
+   <p class="helper-actions"><a href="downloads/karticky-elektrotechnika-zdroj.txt" download>Stáhnout podklad: Elektrické veličiny a jednotky (TXT)</a></p>
+  </section>
+<section id="matematika" class="content-section">
+   <p class="detail-platform">Matematika</p><h2>Převody délek</h2>
+   <p>Ptejte se i na převod s jinou hodnotou, aby žáci neopakovali jen zapamatovaný výsledek.</p>
+   <div class="example-box" style="margin-top:.75rem"><p><strong>Líc:</strong> Kolik centimetrů je 250 milimetrů?</p>
+   <details class="helper-details"><summary>Otočit ukázkovou kartu</summary><p><strong>Rub:</strong> 25 cm. Protože 10 mm = 1 cm, dělíme 250 deseti.</p></details></div>
+   <p class="helper-actions"><a href="downloads/karticky-matematika-zdroj.txt" download>Stáhnout podklad: Převody délek (TXT)</a></p>
+  </section>
+<section id="vyuka" class="content-section"><h2>Pět minut ve třídě</h2>
+<p>Promítněte líc. Nechte žáky odpověď nejdřív napsat nebo říct potichu ve dvojici. Pak kartu otočte. Na konci zopakujte dvě obtížné otázky bez podkladu. Při společné projekci nepotřebuje každý žák účet. Když je cílem vyhledat nebo posoudit zdroj, použijte zvláštní úlohu se zdrojem místo této kontroly vybavení.</p>
+<p class="helper-note"><strong>Pilot:</strong> Ukázkové karty na této stránce jsou připravené ručně. Generování těchto sad v Gemini Notebooku a použití ve výuce zatím nebylo ověřeno.</p></section>
+</div><aside class="detail-sidebar" aria-label="Další materiály"><div class="sidebar-box">
+<img src="images/ai-ve-vyuce-robot-asistenti.webp" class="helper-robot" width="900" height="600" alt="">
+<h2>Začněte jedním tématem</h2><p>Pro první pokus vyberte jednu ukázku a nahrajte jen její podklad. Další témata vyzkoušejte samostatně.</p>
+<p><a href="anglictina.html">Angličtina s AI</a></p><p><a href="co-zak-zvladne-bez-ai.html">Co žák zvládne bez AI?</a></p>
+</div></aside></div></div></main>
+<footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
+<script>
+(() => {
+ const button=document.getElementById('kopirovat'), status=document.getElementById('stav-kopirovani');
+ const details=document.getElementById('cele-instrukce');
+ button.hidden=false;
+ button.addEventListener('click', async () => {
+  try {
+   await navigator.clipboard.writeText(document.getElementById('text-instrukci').textContent.trim());
+   status.textContent='Prompt zkopírován.';
+  } catch {
+   details.open=true;
+   status.textContent='Schránka není dostupná. Označte text promptu a zkopírujte ho ručně.';
+  }
+ });
+})();
+</script>
+<script src="js/site-footer.js?v=20260927-human-loop"></script>
+<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
+</body></html>
