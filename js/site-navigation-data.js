@@ -4,7 +4,7 @@ window.siteNavigationAreas = [
     ['Bezpečný začátek', 'ai-navod-chatgpt-zacatek-bezpecne.html']
   ] },
   { id: 'prepare', label: 'Připravit výuku', href: 'ai-navody.html', links: [
-    ['Návody pro učitele', 'ai-navody.html'], ['Knihovna promptů', 'prompty.html'], ['Workflow pro učitele', 'ai-workflow.html']
+    ['Návody pro učitele', 'ai-navody.html'], ['Knihovna promptů', 'prompty.html'], ['Workflow pro učitele', 'ai.html#workflow']
   ] },
   { id: 'teach', label: 'Učit s AI', href: 'aktivity.html', links: [
     ['Výukové aktivity', 'aktivity.html'], ['Matematika', 'matematika.html'], ['Čeština', 'cestina.html'], ['Angličtina', 'anglictina.html'], ['Přírodní vědy', 'prirodoveda.html'], ['Dějepis', 'dejepis.html']
