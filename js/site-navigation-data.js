@@ -14,7 +14,7 @@ window.siteNavigationAreas = [
     ['AI asistenti', 'asistenti.html'], ['Katalog asistentů', 'katalog-asistenti.html'], ['Generátor QR kódů', 'qr-kod.html'], ['Gemini Notebook', 'gemini-notebook.html']
   ] },
   { id: 'create', label: 'Tvořit s AI', href: 'vibe-coding.html', links: [
-    ['Vibe coding', 'vibe-coding.html'], ['AI agenti', 'ai-agenti.html'], ['Bezpečnost kódu', 'vibe-coding-bezpecnost-kodu-php2shell.html']
+    ['Vibe coding', 'vibe-coding.html'], ['AI agenti', 'ai-agenti.html']
   ] },
   { id: 'discover', label: 'Číst a objevovat', href: 'ai.html', links: [
     ['Články a návody', 'ai.html'], ['Novinky', 'ai-novinky.html'], ['Filozofování s AI', 'filozofovani-s-ai.html']
