@@ -407,6 +407,38 @@
                 transition: none !important;
             }
         }
+
+        .wave23-vibe-page .page-hero:has(> .vc-hero-layout) {
+            padding-top: clamp(28px, 4.4vw, 60px);
+        }
+        .wave23-vibe-page .vc-hero-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
+            align-items: center;
+            gap: clamp(24px, 4vw, 52px);
+        }
+        .wave23-vibe-page .vc-hero-art {
+            position: relative;
+            min-width: 0;
+            width: min(100%, 560px);
+            justify-self: center;
+        }
+        .wave23-vibe-page .vc-hero-art img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        @media (max-width: 850px) {
+            .wave23-vibe-page .vc-hero-layout {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 20px;
+            }
+            .wave23-vibe-page .vc-hero-art { width: min(100%, 450px); }
+        }
+        @media (max-width: 480px) {
+            .wave23-vibe-page .vc-hero-layout { gap: 14px; }
+            .wave23-vibe-page .vc-hero-art { width: 100%; }
+        }
     </style>
     <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/vibe-coding" />
     <meta property="og:title" content="Vibe Coding – AI ve V&#253;uce | Tvořte v&#253;ukov&#233; aplikace s AI" />
@@ -509,7 +541,7 @@
     <section class="page-hero" style="background:linear-gradient(135deg,#0a0f1e 0%,#1a0035 100%)">
         <div class="page-hero-glow"
             style="background:radial-gradient(ellipse,rgba(138,43,226,0.15) 0%,transparent 70%)"></div>
-        <div class="container">
+        <div class="container vc-hero-layout">
             <div class="page-hero-content">
                 <div class="page-hero-icon"
                     style="background:linear-gradient(135deg,rgba(138,43,226,0.2),rgba(0,212,168,0.1))">💻</div>
@@ -526,6 +558,9 @@
                 <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
                     <a href="#vibe-coding-rozcesti" class="btn btn-primary">Vybrat cestu ↓</a>
                 </div>
+            </div>
+            <div class="vc-hero-art" aria-hidden="true">
+                <img src="images/ai-ve-vyuce-robot-vibe-coding.webp" alt="" width="1672" height="941" decoding="async" fetchpriority="high">
             </div>
         </div>
     </section>
