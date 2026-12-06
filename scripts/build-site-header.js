@@ -19,7 +19,8 @@ const prefix = (file) => '../'.repeat(file.split('/').length - 1);
 function render(file, areaHint) {
   const current = path.posix.basename(file);
   const linked = areas.find(({ href, links }) => href === current || links.some(([, url]) => url === current));
-  const inferred = current.startsWith('ai-novinka-') ? 'discover'
+  const inferred = current === 'ai-workflow.html' ? 'prepare'
+    : current.startsWith('ai-novinka-') ? 'discover'
     : /^(ai-navod-|ai-workflow-|gemini-notebook-prompty)/.test(current) ? 'prepare'
     : /^(ai-agenti-|vibe-coding-prompty)/.test(current) ? 'create'
     : file.startsWith('asistenti/') ? 'tools' : null;

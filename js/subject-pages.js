@@ -43,11 +43,38 @@ document.querySelectorAll('.subject-page').forEach((page) => {
     });
     updateCount();
 
-    page.querySelectorAll('.tabs .tab-btn').forEach((button) => {
+    const tabs = [...page.querySelectorAll('.tabs .tab-btn')];
+    const linkedTabs = tabs.filter((tab) => tab.hasAttribute('data-tab-link') && tab.id);
+    const defaultTab = tabs.find((tab) => tab.classList.contains('active'));
+    const tabFromHash = () => linkedTabs.find((tab) => window.location.hash === '#' + tab.id);
+    let syncingFromLocation = false;
+    tabs.forEach((button) => {
         button.addEventListener('click', () => {
-            page.querySelectorAll('.tabs .tab-btn').forEach((tab) => {
+            tabs.forEach((tab) => {
                 tab.setAttribute('aria-pressed', tab === button ? 'true' : 'false');
             });
+            if (syncingFromLocation || !linkedTabs.length) return;
+            const targetHash = linkedTabs.includes(button) ? '#' + button.id : '';
+            if (targetHash && window.location.hash !== targetHash) {
+                window.history.pushState(null, '', targetHash);
+            } else if (!targetHash && tabFromHash()) {
+                window.history.pushState(null, '', window.location.pathname + window.location.search);
+            }
         });
     });
+    if (linkedTabs.length) {
+        const syncTab = () => {
+            const target = tabFromHash() ||
+                (linkedTabs.some((tab) => tab.classList.contains('active')) ? defaultTab : null);
+            if (!target || target.classList.contains('active')) return;
+            syncingFromLocation = true;
+            try {
+                target.click(); // Reuse the pre-existing panel and filter interactions.
+            } finally {
+                syncingFromLocation = false;
+            }
+        };
+        window.addEventListener('hashchange', syncTab);
+        syncTab();
+    }
 });
