@@ -1,0 +1,9 @@
+Elektrické veličiny a jednotky | stručný podklad pro kartičky
+Zdroj: BIPM, příručka SI — https://www.bipm.org/en/publications/si-brochure
+
+Jednotkou elektrického odporu je ohm (Ω).
+Jednotkou elektrického proudu je ampér (A).
+Jednotkou elektrického napětí je volt (V).
+Jednotkou výkonu je watt (W).
+
+Tento soubor je určen k procvičování názvů a značek, ne jako pracovní nebo bezpečnostní návod.

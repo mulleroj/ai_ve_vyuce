@@ -20,6 +20,12 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<style>
+  .catalog-hero.gemini-notebook-hero{padding-top:clamp(16px,2.4vw,36px);padding-bottom:clamp(22px,3vw,40px);align-items:start}
+  .gemini-notebook-hero .product-callout{padding:clamp(16px,2vw,24px)}
+  .gemini-notebook-hero .hero-links{row-gap:8px;align-items:center}
+  @media(max-width:600px){.catalog-hero.gemini-notebook-hero{padding-top:16px;padding-bottom:24px}}
+</style>
 </head>
 
 <body class="workflow-page">
@@ -104,6 +110,7 @@
 
                 <h2>Pokračujte připravenými prompty</h2>
                 <p>Na stránce <a class="workflow-inline-link" href="gemini-notebook-prompty.html">Prompty pro Gemini Notebook</a> najdete šablony pro práci se zdroji, infografiky, slovní zásobu, četbu, poslech, psaní, mluvení i celou lekci.</p>
+                <p><a class="workflow-inline-link" href="gemini-notebook-vyukove-karticky">Výukové kartičky z vlastních podkladů</a>: postup, prompt a příklady ze čtyř předmětů.</p>
             </div>
         </article>
 

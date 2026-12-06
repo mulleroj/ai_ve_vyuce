@@ -1,0 +1,12 @@
+Tools in the workshop | Nářadí v dílně
+Odborná angličtina pro učební obory, A1–A2. Pilotní sada v0.1.
+
+Český výraz | Anglický výraz | Příklad věty
+kladivo | a hammer | This is a hammer.
+šroubovák | a screwdriver | I need a screwdriver.
+klíč na matice a šrouby | a spanner (UK) / a wrench (US) | Pass me the spanner, please.
+kleště | pliers | These are pliers.
+svinovací metr | a tape measure | I need a tape measure.
+ruční pila | a hand saw | This is a hand saw.
+pilník | a file | Pass me the file, please.
+imbusový klíč | an Allen key | I need an Allen key.

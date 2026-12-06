@@ -1,0 +1,5 @@
+Vytvoř krátkou sadu výukových kartiček pro [předmět, ročník nebo úroveň] na téma [téma]. Cílem je, aby žák samostatně vybavil znalost [co má pojmenovat, rozlišit nebo vysvětlit]. Připrav [počet] různých kartiček; pokud zdroj neposkytuje dost ověřitelných informací, vytvoř méně.
+
+Používej pouze vybrané zdroje. Na líci uveď jednu krátkou otázku bez řešení, prvního písmene nebo nabídky odpovědí. Na rubu uveď stručnou odpověď, případně jednu příkladovou větu nebo krátké zdůvodnění z podkladu. Pokud se zdroje rozcházejí, sporné tvrzení nepoužívej. Nepřidávej domněnky.
+U cizích jazyků drž jazykovou úroveň a zachovej správné tvary; u odborných předmětů ověř značky a jednotky proti zdroji. Neodvozuj normy, bezpečnostní instrukce ani pracovní postupy, které zdroj neobsahuje.
+Zkontroluj, že se žádná karta neopakuje a odpověď není na líci.

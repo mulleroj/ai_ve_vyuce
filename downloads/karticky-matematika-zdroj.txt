@@ -1,0 +1,5 @@
+Převody délek | stručný podklad pro kartičky
+
+10 mm = 1 cm. Při převodu z milimetrů na centimetry dělíme deseti. Například 250 mm = 25 cm.
+100 cm = 1 m. Při převodu z metrů na centimetry násobíme stem. Například 2,4 m = 240 cm.
+1000 m = 1 km. Při převodu z metrů na kilometry dělíme tisícem. Například 1500 m = 1,5 km.
