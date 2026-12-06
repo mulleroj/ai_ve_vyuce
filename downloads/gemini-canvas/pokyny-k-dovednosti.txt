@@ -1,0 +1,10 @@
+Gemini Canvas – praktický návod pro učitele | Doplněk v0.1 NÁVRH, 6. 12. 2026
+
+1. Pokud váš školní účet nabízí Dovednosti, ve webové aplikaci Gemini zvolte Přizpůsobit → Dovednosti a nahrajte SKILL.md. Alternativně vytvořte dovednost ručně a vložte instrukce z části pod hlavičkou souboru. Do dovednosti nevkládejte podklady konkrétní třídy.
+2. V běžném chatu dovednost výslovně vyberte (podle účtu přes / nebo @) a doplňte téma, skupinu, čas, cíl a povolené zdroje. Ověřte osnovu, odpovědi a zdroje. Pak napište „Osnovu schvaluji. Připrav předání do Canvasu.“
+3. Otevřete Canvas a vložte jeden hotový blok. Dovednost se v Canvasu nespouští. Pokud Dovednosti nemáte, použijte START-bez-dovednosti.txt nebo dva prompty z článku.
+4. Než použijete výstup v hodině, ověřte správnou i chybnou větev, mobil, klávesnici a bezpečné sdílení. Přenositelný soubor otestujte mimo Gemini; bez ověření neslibujte offline provoz. Uzavřený klíč držte mimo žákovský výstup.
+
+Stav: připravený kandidát, import, ruční předání a export na školním účtu dosud neověřeny. Původní balíček Janinka Interactive Course Builder C2 zůstává beze změny. Tento doplněk není nový generátor ani nový pilot.
+Google: https://support.google.com/gemini/answer/17094296?hl=cs
+Omezení: https://support.google.com/gemini/answer/18560919?hl=en-cl
