@@ -1,0 +1,33 @@
+<h2 id="dvanáct-nebo-dvacet">Dvanáct, nebo dvacet?</h2>
+<p>Představte si, že dílna volá do skladu: „Please send twelve spacers, not twenty.“ Překlad zní plynule. Skladník odpoví „OK“ a hovor končí. Co ale opravdu pošle? Z pouhého „OK“ nepoznáme, jestli zachytil, že má poslat <strong>dvanáct distančních podložek</strong>, nikoli dvacet.</p>
+<p>V <a href="anglictina.html">překladatelské dílně na stránce Angličtina</a> žáci porovnávají vlastní překlad s verzí od AI. Tady je cílem něco jiného: <strong>ověřit, že příjemce podle pokynu udělá to, co měl mluvčí na mysli.</strong> Žáci nemusí překládat celý dialog.</p>
+<figure class="article-figure article-figure-infographic">
+<img src="images/preklad-zni-spravne-dorazi-ale-spravny-dil-infografika.png" width="960" height="1600" alt="Tři kroky ověření objednávky a ukázka, jak si dílna a sklad potvrdí počet." loading="lazy" decoding="async" />
+<figcaption>
+Vizuální shrnutí: co říct, když si dílna a sklad nerozumějí. <a class="workflow-inline-link" href="images/preklad-zni-spravne-dorazi-ale-spravny-dil-infografika.png">Otevřít infografiku v plné velikosti</a>
+</figcaption>
+</figure>
+<p><strong>Ukázka rozhovoru:</strong> Sklad: „Twenty?“ Dílna: „No, twelve.“ Sklad: „Twelve in total, right?“ Dílna: „Yes.“</p>
+<h2 id="tři-kroky-před-odesláním">Tři kroky před odesláním</h2>
+<ol type="1">
+<li><strong>Zachyťte údaj.</strong> Příjemce si zapíše, co má skutečně udělat: kolik, v jaké jednotce, s jakým dílem a co naopak neplatí.</li>
+<li><strong>Řekněte ho zpět.</strong> Místo „OK“ příjemce vlastními slovy zopakuje rozhodující detail: „Just to check: twelve spacers in total, right?“</li>
+<li><strong>Počkejte na potvrzení.</strong> Mluvčí zopakovaný údaj potvrdí nebo opraví. Po opravě ho příjemce řekne ještě jednou. Dokud význam nesouhlasí, objednávku nepotvrdí.</li>
+</ol>
+<p>Postup je didaktická adaptace techniky <a href="https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html">check-back popsané americkou AHRQ</a>, která pochází ze zdravotnictví. Je to inspirace pro nácvik komunikace, nikoli výzkumný důkaz účinnosti této aktivity na SOŠ.</p>
+<h2 id="patnáct-minut-v-odborné-angličtině">Patnáct minut v odborné angličtině</h2>
+<p><strong>Pro koho:</strong> druhý ročník SOŠ nebo učebního oboru, orientačně A1–A2, práce ve dvojicích. <strong>Cíl:</strong> žák v angličtině ověří rozhodující údaj a počká, až ho druhý člověk potvrdí. Stačí papír a dvě oddělené kartičky. Jde o fiktivní objednávku, nic se skutečně neodesílá.</p>
+<p><strong>0–3 minuty | Ukažte rozdíl.</strong> Přečtěte „Please send twelve spacers, not twenty.“ Nechte zaznít „OK“ a pak „Just to check: twelve spacers, right?“ Zeptejte se, po které odpovědi víme, co příjemce slyšel.</p>
+<p><strong>3–9 minut | Zahrajte hovor.</strong> Učitel rozdá ve dvojici různé kartičky. Při prvním pokusu žáci kartičky neukazují jeden druhému:</p>
+<ul>
+<li><strong>A, dílna:</strong> „Please send twelve spacers in total, not twenty. Pack one spacer per bag.“</li>
+<li><strong>B, sklad:</strong> „Na objednávce máte předtištěno: 20 spacers; 2 per bag. Než ji potvrdíte, ověřte, kolik podložek poslat celkem a kolik jich bude v jednom sáčku. Začněte: <em>Just to check: …, right?</em>“</li>
+</ul>
+<p><strong>9–13 minut | Vyměňte role.</strong> Nová kartička A: „Please send eight washers, not eighteen. Pack two washers per bag.“ Nová kartička B: „Předtištěno: 18 washers; 1 per bag. Ověřte oba údaje.“ Žáci postup zopakují s novými čísly a jiným dílem.</p>
+<p><strong>13–15 minut | Jedno ověření nahlas.</strong> Nechte dvojici ukázat otázku i potvrzení. Hodnoťte, zda zazněl správný díl, celkový počet a množství v sáčku a zda příjemce počkal na potvrzení nebo si opravu nechal potvrdit znovu. Drobné gramatické chyby nevadí, pokud nemění význam.</p>
+<p><strong>Klíč pro učitele:</strong> 1. kolo: 12 distančních podložek, po jedné v sáčku. 2. kolo: 8 plochých podložek, po dvou v sáčku. Možná odpověď: „Just to check: twelve spacers, one per bag, right?“ Mluvčí: „Yes. Twelve in total, one per bag.“ Při záměně: „No, twelve, not twenty.“ Příjemce opravený počet zopakuje a mluvčí ho potvrdí.</p>
+<p><strong>Podpora pro A1:</strong> nabídněte obrázkový slovníček <em>spacer</em>, <em>washer</em>, <em>bag</em> a rámce „___ in total?“ a „___ per bag?“. Správné číslo na kartičku B nepředepisujte. <strong>Rozšíření pro A2:</strong> žák formuluje otázku bez rámce a po opravě řekne celý pokyn znovu.</p>
+<h2 id="a-kde-je-ai">A kde je AI?</h2>
+<p>V základní variantě představuje předtištěný údaj možnou chybu při předání. Je to záměrně vytvořený příklad, ne zachycený výstup konkrétního překladače. Pokud má škola funkci schválenou a dostupnou, může učitel ukázat živý překlad na stejném fiktivním dialogu namluveném dospělými, bez nahrávání žáků a bez jejich údajů. I když AI přeloží větu bez chyby, dvojice ji ověří stejně.</p>
+<p>Google popsal rychlejší model pro překlad řeči v Meetu v <a href="https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html">oznámení z 3. prosince 2026</a>. V oznámení uvádí začátek postupného zpřístupňování 2. prosince a mezi školními možnostmi uvádí doplněk Google AI Pro for Education. Dostupnost v konkrétním školním účtu jsme netestovali. Rychlejší překlad sám o sobě neověří, že příjemce správně pochopil pokyn.</p>
+<p><strong>Smysl aktivity:</strong> Nehledáme, kdo překládá lépe. Trénujeme chvíli, kdy se vyplatí říct: „Jen si ověřím, že tomu rozumím správně.“ Aktivita je návrh k pilotnímu vyzkoušení, zatím neověřený ve výuce.</p>

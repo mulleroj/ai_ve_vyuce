@@ -1,5 +1,66 @@
 [
   {
+    "file": "preklad-zni-spravne-dorazi-ale-spravny-dil.html",
+    "bodySource": "content/magazine/preklad-zni-spravne-dorazi-ale-spravny-dil.body",
+    "articleId": "preklad-zni-spravne-dorazi-ale-spravny-dil",
+    "canonical": "https://ai-ve-vyuce.netlify.app/preklad-zni-spravne-dorazi-ale-spravny-dil",
+    "seo": {
+      "title": "Překlad zní správně. Dorazí ale správný díl? | AI ve výuce",
+      "description": "Patnáctiminutová aktivita pro angličtinu na SOŠ: žáci v modelové objednávce ověří počet, jednotku a název dílu. Funguje i bez AI a internetu.",
+      "ogImage": "https://ai-ve-vyuce.netlify.app/images/preklad-zni-spravne-dorazi-ale-spravny-dil-hero.png",
+      "ogImageAlt": "Ruce dvou lidí u pracovního stolu kontrolují drobné kovové díly vedle objednávky."
+    },
+    "breadcrumbs": [
+      {
+        "label": "Domů",
+        "href": "index.html"
+      },
+      {
+        "label": "AI ve vzdělávání",
+        "href": "ai.html#novinky"
+      },
+      {
+        "label": "Angličtina",
+        "href": "anglictina.html"
+      },
+      {
+        "label": "Praktická aktivita",
+        "current": true
+      }
+    ],
+    "eyebrow": "Angličtina · Praktická aktivita pro SOŠ",
+    "heroTitleHtml": "<h1>Překlad zní správně. Dorazí ale správný díl?</h1>",
+    "heroLead": "Plynulý překlad ještě neznamená, že si dva lidé rozumějí stejně. Vyzkoušejte v odborné angličtině krátkou situaci, ve které žáci před odesláním objednávky ověří počet, jednotku, zápor a název dílu. Aktivita trvá 15 minut a funguje i bez AI, účtů a internetu.",
+    "showIntro": false,
+    "metaLabels": [
+      "A1–A2",
+      "15 minut"
+    ],
+    "heroImage": {
+      "href": "images/preklad-zni-spravne-dorazi-ale-spravny-dil-hero.png",
+      "src": "images/preklad-zni-spravne-dorazi-ale-spravny-dil-hero.png",
+      "srcSet": "images/preklad-zni-spravne-dorazi-ale-spravny-dil-hero.webp",
+      "alt": "Ruce dvou lidí u pracovního stolu kontrolují drobné kovové díly vedle objednávky.",
+      "caption": "Ilustrační pohled na kontrolu fiktivní objednávky. Obrázek vytvořený pomocí AI.",
+      "width": 1200,
+      "height": 675,
+      "label": "Otevřít úvodní ilustraci v plné velikosti"
+    },
+    "relatedHeading": "Další čtení pro učitele",
+    "related": [
+      {
+        "href": "anglictina.html",
+        "title": "AI v angličtině",
+        "summary": "Další aktivity do angličtiny včetně překladatelské dílny."
+      },
+      {
+        "href": "co-zak-zvladne-bez-ai.html",
+        "title": "Co žák zvládne bez AI?",
+        "summary": "Tři krátké kontroly učení na příkladu ze SOŠ."
+      }
+    ]
+  },
+  {
     "file": "co-zak-zvladne-bez-ai.html",
     "bodySource": "content/magazine/co-zak-zvladne-bez-ai.body",
     "articleId": "co-zak-zvladne-bez-ai",

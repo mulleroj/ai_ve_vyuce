@@ -5,6 +5,20 @@
  */
 window.siteArticles = [
   {
+    href: 'preklad-zni-spravne-dorazi-ale-spravny-dil.html',
+    title: 'Překlad zní správně. Dorazí ale správný díl?',
+    summary: 'Patnáctiminutová aktivita pro angličtinu na SOŠ: žáci v modelové objednávce ověří počet, jednotku a název dílu. Funguje i bez AI a internetu.',
+    category: 'AI ve vzdělávání',
+    contentType: 'magazine',
+    date: '2026-12-06',
+    dateLabel: '6. prosince 2026',
+    icon: '🇬🇧',
+    tags: ['Angličtina', 'Didaktika', 'Praktický návod'],
+    badgeClass: 'badge-blue',
+    image: 'images/preklad-zni-spravne-dorazi-ale-spravny-dil-hero.webp',
+    imageAlt: 'Ruce dvou lidí u pracovního stolu kontrolují drobné kovové díly vedle objednávky.'
+  },
+  {
     href: 'co-zak-zvladne-bez-ai.html',
     title: 'Co žák zvládne bez AI? Tři krátké kontroly učení na příkladu ze SOŠ.',
     summary: 'Tři kontroly jedné dovednosti na příkladu tolerance rozměru: oprava návrhu AI, nová úloha bez AI hned a krátká kontrola za týden. Součástí je tisková příloha s klíči a rubrikou.',
