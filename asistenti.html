@@ -23,6 +23,32 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
 <link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
   <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
+    <style>
+        .asistenti-menu{width:min(1240px,calc(100% - 48px));margin:0 auto 24px;padding-top:16px}
+        .assistant-directory-page .asistenti-hero{padding:clamp(23px,3vw,42px) 0 clamp(20px,2.7vw,34px)!important}
+        .assistant-directory-page .asistenti-hero .asistenti-hero-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:center;gap:clamp(12px,3vw,44px)}
+        .asistenti-hero .page-hero-title{margin:0}
+        .asistenti-hero .page-hero-subtitle{margin:12px 0 0}
+        .asistenti-hero .page-hero-stats{margin:16px 0 0}
+        .asistenti-robot{display:block;width:100%;height:auto;max-width:354px;justify-self:center}
+        @media(max-width:700px){
+            .assistant-directory-page .asistenti-hero .asistenti-hero-layout{grid-template-columns:minmax(0,1fr) clamp(96px,32vw,140px);gap:10px}
+            .asistenti-hero .page-hero-content{display:contents}
+            .asistenti-hero .page-hero-title,.asistenti-hero .page-hero-subtitle{grid-column:1/-1}
+            .asistenti-hero .page-hero-subtitle{margin-top:0}
+            .asistenti-hero .page-hero-stats{margin-top:0;align-content:center}
+            .asistenti-robot{width:100%;justify-self:end}
+            .asistenti-menu{width:calc(100% - 36px);margin-bottom:20px;padding-top:12px}
+            .assistant-directory-main .asistenti-menu ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+            .asistenti-menu a{height:100%;width:100%;padding-inline:10px}
+        }
+        .asistenti-menu p{font-weight:700;color:#18342e;margin:0 0 8px}
+        .asistenti-menu ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+        .asistenti-menu a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #c8ded4;border-radius:10px;background:#fff;color:#155746;text-decoration:none;font-weight:600;line-height:1.35}
+        .asistenti-menu a:hover{background:#e8f5ee;text-decoration:underline}
+        .asistenti-menu a:focus-visible{outline:2px solid #155746;outline-offset:2px}
+        .assistant-directory-main :is(#asistenti-cesta,#asistenti-ochrana-dat,#rychle-srovnani,#asistenti-nastroje,#asistenti-vlastni){scroll-margin-top:112px}
+    </style>
 </head>
 
 <body class="site-navigation-enabled assistant-directory-page">
@@ -101,49 +127,69 @@
   </nav>
 </header>
     <main id="obsah" class="assistant-directory-main" tabindex="-1">
-    <section class="page-hero">
+    <section class="page-hero asistenti-hero">
         <div class="page-hero-glow"
             style="background:radial-gradient(ellipse,rgba(52,152,219,0.15) 0%,transparent 70%)"></div>
-        <div class="container">
+        <div class="container asistenti-hero-layout">
             <div class="page-hero-content">
-                <div class="page-hero-icon"
-                    style="background:linear-gradient(135deg,rgba(52,152,219,0.2),rgba(52,152,219,0.05))">🤖</div>
                 <h1 class="page-hero-title">AI <span
                         style="background:linear-gradient(135deg,#3498db,#00d4a8);-webkit-background-clip:text;-webkit-text-fill-color:transparent">asistenti a boti</span>
                 </h1>
-                <p class="page-hero-subtitle">Vyberte obecnou AI platformu, hotového specializovaného asistenta – nebo si postupně nastavte vlastního osobního AI pomocníka pro přípravy, plánování a administrativu.</p>
+                <p class="page-hero-subtitle">Vyberte si nástroj pro přípravu výuky, najděte hotového asistenta nebo si nastavte vlastního pomocníka pro úkoly, které se opakují.</p>
                 <div class="page-hero-stats">
-                    <div class="page-hero-stat"><span>🤖</span><strong>6</strong> AI platforem</div>
-                    <div class="page-hero-stat"><span>✅</span>Bezplatné i placené</div>
+                    <div class="page-hero-stat"><span>🤖</span><strong>6</strong> nástrojů</div>
+                    <div class="page-hero-stat"><span>✅</span>Dostupnost podle účtu</div>
                     <div class="page-hero-stat"><span>🧭</span>Orientační výběr</div>
                 </div>
             </div>
+            <img class="asistenti-robot" src="images/ai-ve-vyuce-robot-asistenti.webp" width="900" height="600" alt="" aria-hidden="true" decoding="async">
         </div>
     </section>
+
+    <nav class="container asistenti-menu" aria-labelledby="asistenti-menu">
+        <p id="asistenti-menu">Na této stránce</p>
+        <ul>
+            <li><a href="#asistenti-cesta">Kde začít</a></li>
+            <li><a href="#asistenti-ochrana-dat">Ochrana údajů</a></li>
+            <li><a href="#rychle-srovnani">Srovnání nástrojů</a></li>
+            <li><a href="#asistenti-nastroje">O jednotlivých nástrojích</a></li>
+            <li><a href="#asistenti-vlastni">Vlastní asistenti a boti</a></li>
+        </ul>
+    </nav>
 
     <section class="section" style="padding-top:0" aria-labelledby="asistenti-cesta">
         <div class="container">
             <div class="section-header">
                 <div>
                     <div class="section-label">Co hledáte?</div>
-                    <h2 id="asistenti-cesta" class="section-title">Vyberte si cestu</h2>
-                    <p class="section-subtitle">Platforma je obecné prostředí pro různé úkoly. Specializovaný asistent má předem připravené zaměření, instrukce nebo prompt pro konkrétní práci.</p>
+                    <h2 id="asistenti-cesta" tabindex="-1" class="section-title">Vyberte si cestu</h2>
+                    <p class="section-subtitle">Obecný nástroj se hodí pro jednorázová zadání. Hotový asistent má připravené pokyny pro konkrétní úkol. U vlastního pomocníka si je nastavíte podle svého postupu.</p>
                 </div>
             </div>
-            <div class="assistant-grid" style="margin-bottom:48px">
+            <aside class="info-box" aria-labelledby="asistenti-ochrana-dat" style="max-width:800px;margin:0 auto 32px;background:rgba(231,76,60,0.07);border-color:rgba(231,76,60,0.25)">
+                <span class="info-box-icon" aria-hidden="true">⚠️</span>
+                <div class="info-box-text">
+                    <strong id="asistenti-ochrana-dat" tabindex="-1">Než vložíte zadání:</strong> Pro první pokusy používejte fiktivní příklady. Údaje žáků nevkládejte do nástrojů, které škola pro tento účel neschválila. Vynechat jméno nestačí, pokud lze žáka poznat podle dalších údajů. Před vložením dokumentů nebo propojením aplikací si ověřte pravidla školy a nastavení účtu.
+                    <a href="bezpecny-zacatek-s-ai.html">Jak bezpečně začít s AI</a>.
+                </div>
+            </aside>
+            <div class="assistant-grid" style="margin-bottom:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))">
                 <article class="assistant-card reveal">
-                    <div class="assistant-header"><div class="assistant-logo" style="background:linear-gradient(135deg,#3498db,#00d4a8);font-size:2rem">🧭</div><div><div class="assistant-name">Chci vybrat AI platformu</div><div class="assistant-provider">ChatGPT · Gemini · Claude · Copilot · Perplexity · Gemini Notebook</div></div></div>
-                    <div class="assistant-desc">Porovnejte obecná prostředí podle toho, s čím vám mohou pomoci při přípravě, tvorbě materiálů, práci se zdroji nebo ve školním ekosystému.</div>
-                    <a href="#rychle-srovnani" class="btn btn-primary btn-sm" style="align-self:flex-start">Prohlédnout platformy ↓</a>
+                    <div class="assistant-header"><div class="assistant-logo" style="background:linear-gradient(135deg,#3498db,#00d4a8);font-size:2rem">🧭</div><div><div class="assistant-name">Chci vybrat AI nástroj</div><div class="assistant-provider">ChatGPT · Gemini · Claude · Copilot · Perplexity · Gemini Notebook</div></div></div>
+                    <div class="assistant-desc">Porovnejte nástroje podle toho, co právě potřebujete: připravit úlohu, pracovat s vlastními podklady nebo dohledat zdroje.</div>
+                    <a href="#rychle-srovnani" class="btn btn-primary btn-sm" style="align-self:flex-start">Porovnat nástroje ↓</a>
                 </article>
                 <article class="assistant-card reveal">
-                    <div class="assistant-header"><div class="assistant-logo" style="background:linear-gradient(135deg,#8a2be2,#00d4a8);font-size:2rem">🧩</div><div><div class="assistant-name">Chci hotového AI asistenta</div><div class="assistant-provider">Custom GPTs · Google Gemini · Claude projekty</div></div></div>
+                    <div class="assistant-header"><div class="assistant-logo" style="background:linear-gradient(135deg,#8a2be2,#00d4a8);font-size:2rem">🧩</div><div><div class="assistant-name">Chci hotového AI asistenta</div><div class="assistant-provider">Připravené pokyny pro konkrétní práci</div></div></div>
                     <div class="assistant-desc">Projděte katalog připravených specializovaných asistentů s popisem, promptem a odkazem pro použití nebo vlastní vytvoření.</div>
-                    <a href="katalog-asistenti.html" class="btn btn-secondary btn-sm" style="align-self:flex-start">Hledám hotového AI asistenta →</a>
+                    <a href="katalog-asistenti.html" class="btn btn-secondary btn-sm" style="align-self:flex-start">Otevřít katalog →</a>
+                </article>
+                <article class="assistant-card reveal" id="vytvorit-vlastniho-asistenta">
+                    <div class="assistant-header"><div class="assistant-logo" aria-hidden="true" style="background:linear-gradient(135deg,#3498db,#00d4a8);font-size:2rem">🛠️</div><div><div class="assistant-name">Chci si vytvořit vlastního asistenta</div><div class="assistant-provider">Vlastní pokyny · opakované úkoly</div></div></div>
+                    <div class="assistant-desc">Začněte jedním úkolem, třeba přípravou dvou verzí pracovního listu. Nastavte pokyny a ověřte je na fiktivním příkladu.</div>
+                    <a href="asistent-ucitele-osobni-ai-asistent.html" class="btn btn-primary btn-sm" style="align-self:flex-start">Přejít na návod →</a>
                 </article>
             </div>
-
-            <div id="rychle-srovnani"></div>
         </div>
     </section>
 
@@ -152,77 +198,38 @@
 
             <!-- Quick comparison table -->
             <div class="section-header">
-                <h2 class="section-title">⚡ Rychlé srovnání platforem</h2>
-                <p class="section-subtitle">Přehled dle hlavního použití ve výuce</p>
+                <h2 class="section-title" id="rychle-srovnani" tabindex="-1">⚡ Rychlé srovnání nástrojů</h2>
+                <p class="section-subtitle">Příklady, ne žebříček. Podobný úkol zvládne více nástrojů; vyberte podle zadání a účtu, který máte k dispozici.</p>
             </div>
-            <div class="reveal" style="overflow-x:auto;margin-bottom:48px">
-                <table style="width:100%;border-collapse:collapse;font-size:0.9rem">
-                    <thead>
-                        <tr style="background:rgba(255,255,255,0.05);text-align:left">
-                            <th
-                                style="padding:14px 16px;border-bottom:1px solid rgba(255,255,255,0.08);color:var(--text-secondary)">
-                                Platforma</th>
-                            <th
-                                style="padding:14px 16px;border-bottom:1px solid rgba(255,255,255,0.08);color:var(--text-secondary)">
-                                Klíčové použití</th>
-                            <th
-                                style="padding:14px 16px;border-bottom:1px solid rgba(255,255,255,0.08);color:var(--text-secondary)">
-                                Zdarma?</th>
-                            <th
-                                style="padding:14px 16px;border-bottom:1px solid rgba(255,255,255,0.08);color:var(--text-secondary)">
-                                Hodí se pro</th>
-                        </tr>
-                    </thead>
+            <div class="reveal" style="margin-bottom:18px">
+                <table aria-labelledby="rychle-srovnani" style="width:100%;min-width:0;hyphens:auto;border-collapse:collapse;table-layout:fixed;font-size:.95rem">
+                    <thead><tr style="border-bottom:1px solid #d6e3dc">
+                        <th scope="col" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top" width="24%">Nástroj</th>
+                        <th scope="col" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Co vyzkoušet</th>
+                        <th scope="col" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Co zkontrolovat</th>
+                    </tr></thead>
                     <tbody>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.05)">
-                            <td style="padding:14px 16px;font-weight:600">🟢 ChatGPT</td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Tvorba úloh, konverzace, obecné
-                                úkoly</td>
-                            <td style="padding:14px 16px"><span class="badge badge-green">✓ Zdarma</span></td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Mat, AJ, Obecné</td>
-                        </tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.05)">
-                            <td style="padding:14px 16px;font-weight:600">🟠 Claude</td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Opravování, zpětná vazba,
-                                literatura</td>
-                            <td style="padding:14px 16px"><span class="badge badge-green">✓ Zdarma</span></td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">ČJ, Dějepis, SŠ</td>
-                        </tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.05)">
-                            <td style="padding:14px 16px;font-weight:600">🔵 Gemini</td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Aktuální data, obrázky, Google
-                                integrace</td>
-                            <td style="padding:14px 16px"><span class="badge badge-green">✓ Zdarma</span></td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Přírodní vědy, AJ</td>
-                        </tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.05)">
-                            <td style="padding:14px 16px;font-weight:600">🔷 Copilot</td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Microsoft 365 integrace, firemní
-                                bezpečnost</td>
-                            <td style="padding:14px 16px"><span class="badge badge-green">✓ s M365</span></td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Školní prostředí</td>
-                        </tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.05)">
-                            <td style="padding:14px 16px;font-weight:600">🟤 Perplexity</td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Výzkum s citacemi, ověřená fakta
-                            </td>
-                            <td style="padding:14px 16px"><span class="badge badge-green">✓ Zdarma</span></td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Přírodní vědy, Dějepis</td>
-                        </tr>
-                        <tr>
-                            <td style="padding:14px 16px;font-weight:600">🟡 Gemini Notebook</td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Analýza dokumentů, příprava na
-                                hodinu z PDF</td>
-                            <td style="padding:14px 16px"><span class="badge badge-green">✓ Zdarma</span></td>
-                            <td style="padding:14px 16px;color:var(--text-secondary)">Příprava hodin</td>
-                        </tr>
+                        <tr style="border-bottom:1px solid #d6e3dc"><th scope="row" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">ChatGPT</th><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Připravte dvě obtížnosti téže úlohy a návrh řešení.</td><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Zkontrolujte zadání i klíč.</td></tr>
+                        <tr style="border-bottom:1px solid #d6e3dc"><th scope="row" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Claude</th><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Zkraťte dlouhý podklad nebo navrhněte zpětnou vazbu k fiktivní práci.</td><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Ověřte, že význam zůstal stejný.</td></tr>
+                        <tr style="border-bottom:1px solid #d6e3dc"><th scope="row" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Google Gemini</th><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Z vlastního obrázku vytvořte otázky do výuky.</td><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Ověřte, co nástroj na obrázku skutečně rozpoznal.</td></tr>
+                        <tr style="border-bottom:1px solid #d6e3dc"><th scope="row" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Microsoft Copilot</th><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Připravte osnovu hodiny nebo návrh organizačního sdělení.</td><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Ověřte licenci a dostupnost funkcí ve školním účtu.</td></tr>
+                        <tr style="border-bottom:1px solid #d6e3dc"><th scope="row" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Perplexity</th><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Najděte dva zdroje k tématu a porovnejte jejich závěry.</td><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Otevřete původní odkazy; citace není záruka správnosti.</td></tr>
+                        <tr style="border-bottom:1px solid #d6e3dc"><th scope="row" style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Gemini Notebook</th><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Z vlastních povolených podkladů vytvořte otázky pro opakování.</td><td style="padding:12px 10px;text-align:left;overflow-wrap:anywhere;vertical-align:top">Ověřte odpovědi v podkladech a dostupnost ve svém účtu.</td></tr>
                     </tbody>
                 </table>
             </div>
+            <p style="font-size:.9rem;color:var(--text-secondary);margin:0 0 42px">Dostupnost a limity ověřujte podle typu účtu a nastavení školy. Podklady ke kontrole 6. prosince 2026:
+                <a href="https://help.openai.com/cs-cz/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models">OpenAI</a>,
+                <a href="https://platform.claude.com/docs/en/about-claude/model-deprecations">Anthropic</a>,
+                <a href="https://support.google.com/gemini/answer/18648722?hl=cs">Google</a>,
+                <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-licensing">licence Microsoft</a>,
+                <a href="https://www.perplexity.ai/en-GB/hub/legal/terms-of-service">Perplexity</a>
+                a <a href="https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/application-gdpr_en">Evropská komise k ochraně údajů</a>.
+            </p>
 
             <!-- Detailed cards -->
             <div class="section-header">
-                <h2 class="section-title">📋 Platformy podle použití</h2>
+                <h2 class="section-title" id="asistenti-nastroje" tabindex="-1">📋 Podrobněji o nástrojích</h2>
             </div>
             <div class="assistant-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
 
@@ -232,7 +239,7 @@
                             style="background:linear-gradient(135deg,#00a67e,#008f6c);font-size:2rem">🟢</div>
                         <div>
                             <div class="assistant-name">ChatGPT</div>
-                            <div class="assistant-provider">OpenAI · GPT-4o · 2026</div>
+                            <div class="assistant-provider">OpenAI</div>
                         </div>
                     </div>
                     <div class="assistant-desc">Obecná platforma pro tvorbu úloh, práci s obrázky a konverzaci. Hodí se pro rychlé návrhy i iterativní úpravy zadání.</div>
@@ -240,7 +247,7 @@
                             class="badge badge-blue">Konverzace</span><span class="badge badge-orange">Matematika</span>
                     </div>
                     <div class="assistant-footer">
-                        <span style="font-size:0.8rem;color:var(--text-muted)">Zdarma · placené rozšíření</span>
+                        <span style="font-size:0.8rem;color:var(--text-muted)">Funkce a limity podle účtu</span>
                         <a href="chatgpt-pro-ucitele.html" class="btn btn-primary btn-sm">Více pro učitele →</a>
                     </div>
                 </div>
@@ -251,15 +258,15 @@
                             style="background:linear-gradient(135deg,#de7c3c,#c9561a);font-size:2rem">🟠</div>
                         <div>
                             <div class="assistant-name">Claude</div>
-                            <div class="assistant-provider">Anthropic · Claude 3.5 Sonnet</div>
+                            <div class="assistant-provider">Anthropic</div>
                         </div>
                     </div>
-                    <div class="assistant-desc">Platforma vhodná pro práci s delšími texty, zpětnou vazbou, psaním a literárními úkoly.</div>
+                    <div class="assistant-desc">Pomůže přepracovat delší text nebo navrhnout zpětnou vazbu k fiktivní ukázce. Její věcnou a jazykovou správnost zkontrolujte.</div>
                     <div class="assistant-tags"><span class="badge badge-purple">Opravování</span><span
                             class="badge badge-mint">Zpětná vazba</span><span class="badge badge-blue">Literatura</span>
                     </div>
                     <div class="assistant-footer">
-                        <span style="font-size:0.8rem;color:var(--text-muted)">Zdarma · placené rozšíření</span>
+                        <span style="font-size:0.8rem;color:var(--text-muted)">Funkce a limity podle účtu</span>
                         <a href="claude-pro-ucitele.html" class="btn btn-primary btn-sm" aria-label="Více pro učitele – Claude">Více pro učitele →</a>
                     </div>
                 </div>
@@ -270,15 +277,15 @@
                             style="background:linear-gradient(135deg,#4285f4,#34a853);font-size:2rem">🔵</div>
                         <div>
                             <div class="assistant-name">Google Gemini</div>
-                            <div class="assistant-provider">Google · Gemini 2.0</div>
+                            <div class="assistant-provider">Google</div>
                         </div>
                     </div>
-                    <div class="assistant-desc">Platforma pro práci s aktuálními informacemi, obrázky a nástroji Google. Hodí se pro přírodovědná témata i multimodální zadání.</div>
+                    <div class="assistant-desc">Z obrázku nebo textu můžete připravit zadání či otázky. Dostupnost práce se soubory a propojení s nástroji Google si ověřte u svého účtu.</div>
                     <div class="assistant-tags"><span class="badge badge-green">Přírodní vědy</span><span
                             class="badge badge-gold">Obrázky</span><span class="badge badge-blue">Aktuální data</span>
                     </div>
                     <div class="assistant-footer">
-                        <span style="font-size:0.8rem;color:var(--text-muted)">Zdarma · placené rozšíření</span>
+                        <span style="font-size:0.8rem;color:var(--text-muted)">Funkce a limity podle účtu</span>
                         <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
                             <a href="gemini-pro-ucitele.html" class="btn btn-primary btn-sm"
                                 aria-label="Více pro učitele – Google Gemini">Více pro učitele →</a>
@@ -292,12 +299,12 @@
                             style="background:linear-gradient(135deg,#0078d4,#005fa3);font-size:2rem">🔷</div>
                         <div>
                             <div class="assistant-name">Microsoft Copilot</div>
-                            <div class="assistant-provider">Microsoft · GPT-4 Turbo</div>
+                            <div class="assistant-provider">Microsoft</div>
                         </div>
                     </div>
-                    <div class="assistant-desc">Platforma propojená s Microsoft 365, například Wordem a Teams. Hodí se pro školy, které už používají školní Microsoft prostředí.</div>
+                    <div class="assistant-desc">Webový Microsoft 365 Copilot Chat může být součástí způsobilého školního předplatného bez příplatku. Práce se školními daty a přímo v aplikacích, jako je Word, závisí na licenci a nastavení školy.</div>
                     <div class="assistant-tags"><span class="badge badge-blue">Microsoft 365</span><span
-                            class="badge badge-green">GDPR</span><span class="badge badge-purple">Školní
+                            class="badge badge-green">Podle licence</span><span class="badge badge-purple">Školní
                             prostředí</span></div>
                     <div class="assistant-footer">
                         <span style="font-size:0.8rem;color:var(--text-muted)">Závisí na školní licenci</span>
@@ -315,11 +322,11 @@
                             <div class="assistant-provider">Perplexity</div>
                         </div>
                     </div>
-                    <div class="assistant-desc">Platforma zaměřená na práci s webovými zdroji a citacemi. Hodí se pro rešerše, ověřování informací a badatelská zadání.</div>
+                    <div class="assistant-desc">Pomáhá při rešerši a uvádí odkazy na zdroje. Před použitím ve výuce otevřete původní zdroj a ověřte, že tvrzení skutečně podporuje.</div>
                     <div class="assistant-tags"><span class="badge badge-orange">Citace</span><span
-                            class="badge badge-mint">Výzkum</span><span class="badge badge-blue">Fakta</span></div>
+                            class="badge badge-mint">Výzkum</span><span class="badge badge-blue">Ověření zdrojů</span></div>
                     <div class="assistant-footer">
-                        <span style="font-size:0.8rem;color:var(--text-muted)">Zdarma · placené rozšíření</span>
+                        <span style="font-size:0.8rem;color:var(--text-muted)">Funkce a limity podle účtu</span>
                         <a href="perplexity-pro-ucitele.html" class="btn btn-primary btn-sm"
                             aria-label="Více pro učitele – Perplexity">Více pro učitele →</a>
                     </div>
@@ -352,9 +359,9 @@
             <div id="osobni-asistenti-boti"></div>
             <div class="section-header" style="margin-top:48px">
                 <div>
-                    <div class="section-label">Nová série</div>
-                    <h2 class="section-title">🧑‍🏫 Vlastní osobní asistent a boti</h2>
-                    <p class="section-subtitle">Kromě hotových asistentů z katalogu si můžete v ChatGPT, Claude, Gemini nebo Copilotu postavit pomocníka, který zná vaše pokyny, dokumenty a opakované postupy – a postupně ho vylepšovat. Pokročilejší kroky vedou k propojení s kalendářem, diskem nebo vlastním botu ve Vibe Codingu.</p>
+                    <div class="section-label">Praktická série</div>
+                    <h2 class="section-title" id="asistenti-vlastni" tabindex="-1">🧑‍🏫 Vlastní osobní asistent a boti</h2>
+                    <p class="section-subtitle">Začněte jedním opakovaným úkolem, třeba přípravou dvou variant pracovního listu. Uložte si pokyny, vyzkoušejte je na fiktivním zadání a opravte podle výsledku. Propojení s diskem či kalendářem řešte až podle školních pravidel a možností účtu.</p>
                 </div>
             </div>
             <div class="assistant-grid reveal" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-bottom:48px">
@@ -375,16 +382,6 @@
                 </article>
             </div>
 
-            <!-- GDPR note -->
-            <div class="info-box reveal"
-                style="max-width:800px;margin:48px auto 0;background:rgba(231,76,60,0.07);border-color:rgba(231,76,60,0.25)">
-                <span class="info-box-icon">⚠️</span>
-                <div class="info-box-text">
-                    <strong>GDPR a ochrana dat žáků:</strong> Před vložením jakýchkoliv dat žáků do AI asistentů vždy
-                    anonymizujte osobní údaje. Pokud škola používá Microsoft 365, může být užitečné ověřit nastavení
-                    Copilotu a školního tenantu podle konkrétní licence.
-                </div>
-            </div>
         </div>
     </section>
 
