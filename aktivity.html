@@ -13,6 +13,20 @@
 <link rel="stylesheet" href="css/light-background-pilot.css?v=20261109-7k">
 <link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
   <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
+  <style>
+    .activity-library-page .activity-mascot-hero{padding-block:clamp(23px,3vw,42px) clamp(20px,2.7vw,34px)}
+    .activity-mascot-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:clamp(16px,3vw,44px)}
+    .activity-mascot-hero .page-hero-content{min-width:0;width:100%}
+    .activity-mascot-hero .page-hero-title{text-wrap:balance}
+    .activity-mascot-image{display:block;width:100%;height:auto;max-width:510px;justify-self:center}
+    @media(max-width:720px){
+      .activity-mascot-layout{grid-template-columns:minmax(0,1fr) clamp(100px,36vw,190px);gap:10px}
+      .activity-mascot-hero .page-hero-content{display:contents}
+      .activity-mascot-hero :is(.eyebrow,.page-hero-title,.page-hero-subtitle){grid-column:1/-1;margin:0}
+      .activity-mascot-hero .page-hero-stats{margin-top:0;gap:6px;align-content:center}
+      .activity-mascot-hero .page-hero-stat{padding:6px 9px;font-size:.81rem}
+    }
+  </style>
 </head>
 <body class="subject-page activity-library-page light-background-pilot site-navigation-enabled" data-site-navigation-area="teach">
 <a class="skip-link" href="#main-content">Přeskočit na obsah</a>
@@ -91,10 +105,10 @@
   </nav>
 </header>
 <main id="main-content">
-  <section class="page-hero" aria-labelledby="activity-library-title">
+  <section class="page-hero activity-mascot-hero" aria-labelledby="activity-library-title">
     <div class="page-hero-glow" aria-hidden="true"></div>
-    <div class="container"><div class="page-hero-content">
-      <div class="page-hero-icon" aria-hidden="true">🎯</div>
+    <div class="container activity-mascot-layout">
+      <div class="page-hero-content">
       <p class="eyebrow">AI ve výuce 2.0 · Knihovna aktivit</p>
       <h1 class="page-hero-title" id="activity-library-title">Výukové aktivity s AI</h1>
       <p class="page-hero-subtitle">Najděte praktickou aktivitu podle předmětu, ročníku a AI nástroje. Vyberte, upravte prompt a použijte ho ve své hodině.</p>
@@ -103,7 +117,9 @@
         <div class="page-hero-stat"><span aria-hidden="true">⭐</span><strong>14</strong> doporučených</div>
         <div class="page-hero-stat"><span aria-hidden="true">🏫</span>ZŠ · SŠ</div>
       </div>
-    </div></div>
+      </div>
+      <img class="activity-mascot-image" src="images/ai-ve-vyuce-robot-aktivity.webp" width="900" height="600" alt="" aria-hidden="true" fetchpriority="high">
+    </div>
   </section>
   <section class="section activity-library-section" aria-labelledby="activity-filter-title">
     <div class="container">
