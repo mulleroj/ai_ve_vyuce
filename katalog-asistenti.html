@@ -23,6 +23,19 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
 <link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
   <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
+    <style>
+        .assistant-directory-page #heroSection { padding: clamp(20px, 3vw, 40px) 0 clamp(20px, 2.8vw, 36px) !important; }
+        .assistant-directory-page #heroSection .catalog-hero-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .56fr); align-items: center; gap: clamp(16px, 3vw, 42px) !important; }
+        #heroSection .page-hero-title { margin: 0; text-wrap: balance; }
+        #heroSection .page-hero-subtitle { margin: 12px 0 0; }
+        #heroSection .page-hero-stats { margin: 14px 0 0; }
+        #heroSection .catalog-mascot { display: block; width: min(100%, 410px); height: auto; margin-inline: auto; }
+        .assistant-directory-page #heroSection + .section { padding-top: clamp(20px, 3vw, 35px); }
+        @media (max-width: 700px) {
+            .assistant-directory-page #heroSection .catalog-hero-layout { grid-template-columns: minmax(0, 1fr); gap: 8px !important; }
+            #heroSection .catalog-mascot { width: min(56vw, 230px); }
+        }
+    </style>
 </head>
 
 <body class="site-navigation-enabled assistant-directory-page">
@@ -108,10 +121,8 @@
         <div class="page-hero-glow"
             style="background:radial-gradient(ellipse,rgba(138,43,226,0.12) 0%,transparent 70%)"></div>
         <div class="container" style="position:relative;z-index:2">
-            <div style="display:flex;align-items:center;gap:48px;flex-wrap:wrap">
-                <div class="page-hero-content" style="flex:1;min-width:280px">
-                    <div class="page-hero-icon hero-text-animated"
-                        style="background:linear-gradient(135deg,rgba(138,43,226,0.2),rgba(0,212,168,0.1))">🚀</div>
+            <div class="catalog-hero-layout">
+                <div class="page-hero-content">
                     <h1 class="page-hero-title hero-text-animated">Hotoví <span
                             style="background:linear-gradient(135deg,#8a2be2,#00d4a8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">AI
                             asistenti</span> pro učitele</h1>
@@ -122,10 +133,7 @@
                         <div class="page-hero-stat"><span>🟠</span>Claude <strong>Projekty</strong></div>
                     </div>
                 </div>
-                <div class="hero-img-wrap" style="flex:0 0 auto;max-width:360px">
-                    <img src="images/asistent-hero.png" alt="Katalog AI asistentů pro učitele"
-                        style="width:100%;max-height:300px;object-fit:contain;display:block">
-                </div>
+                <img class="catalog-mascot" src="images/ai-ve-vyuce-robot-asistenti.webp" width="900" height="600" alt="" aria-hidden="true" decoding="async">
             </div>
         </div>
     </section>
@@ -135,7 +143,7 @@
         <div class="container">
 
             <div class="info-box reveal"
-                style="max-width:800px;margin:0 auto 48px;background:rgba(138,43,226,0.06);border-color:rgba(138,43,226,0.2)">
+                style="max-width:800px;margin:0 auto 20px;background:rgba(138,43,226,0.06);border-color:rgba(138,43,226,0.2)">
                 <span class="info-box-icon">💡</span>
                 <div class="info-box-text">
                     <strong>Jak to funguje?</strong> Klikněte na kartu asistenta → na detailní stránce najdete
@@ -145,7 +153,7 @@
                 </div>
             </div>
 
-            <div class="reveal" style="max-width:800px;margin:0 auto 32px;text-align:center">
+            <div class="reveal" style="max-width:800px;margin:0 auto 18px;text-align:center">
                 <a href="asistenti.html" class="btn btn-secondary">← Chci nejprve vybrat AI platformu</a>
             </div>
 
