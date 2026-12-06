@@ -1,7 +1,8 @@
 /* Shared pilot navigation contract for the six approved areas. */
 window.siteNavigationAreas = [
-  { id: 'start', label: 'Začít s AI', href: 'ai-navod-chatgpt-zacatek-bezpecne.html', links: [
-    ['Bezpečný začátek', 'ai-navod-chatgpt-zacatek-bezpecne.html']
+  { id: 'start', label: 'Začít s AI', href: 'bezpecny-zacatek-s-ai.html', links: [
+    ['Bezpečný začátek', 'bezpecny-zacatek-s-ai.html'],
+    ['Bezpečný začátek s ChatGPT', 'ai-navod-chatgpt-zacatek-bezpecne.html']
   ] },
   { id: 'prepare', label: 'Připravit výuku', href: 'ai-navody.html', links: [
     ['Návody pro učitele', 'ai-navody.html'], ['Knihovna promptů', 'prompty.html'], ['Workflow pro učitele', 'ai.html#workflow']
