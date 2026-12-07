@@ -119,7 +119,7 @@
             </div>
         </article>
 
-    </main>
+    <section id="od-nastroje-k-agentovi" class="nav-journey" aria-labelledby="od-nastroje-k-agentovi-title"><h2 id="od-nastroje-k-agentovi-title">ChatGPT jako nástroj, Dot jako agent</h2><p>Pokud chcete práci delegovat, pokračujte k osobním agentům a pravidlům jejich používání.</p><div class="nav-journey-grid"><article class="nav-journey-card"><h3>ChatGPT Dot</h3><p>Praktické vstupy pro učitele, kteří chtějí agentovi svěřit opakovanou práci.</p><div class="nav-journey-links"><a href="ai-agenti.html#osobni-ai-agenti">Osobní AI agenti v praxi</a></div></article></div></section></main>
 
     <footer class="workflow-footer">© 2026 AI ve Výuce · <a href="asistenti.html">Zpět na AI Asistenti</a></footer>
 

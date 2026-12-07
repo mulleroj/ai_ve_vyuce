@@ -21,7 +21,7 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
   <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
-<link rel="stylesheet" href="css/site-navigation.css?v=20261121-8q8a">
+<link rel="stylesheet" href="css/site-navigation.css?v=20261207-menu">
   <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
     <style>
         .asistenti-menu{width:min(1240px,calc(100% - 48px));margin:0 auto 24px;padding-top:16px}
@@ -63,51 +63,51 @@
     </button>
     <div class="global-menu" id="global-menu" data-site-navigation>
       <details class="global-area" name="site-navigation-area">
-        <summary>Začít s AI</summary>
+        <summary>Začít bezpečně</summary>
         <div class="global-area-panel">
-          <a href="bezpecny-zacatek-s-ai.html">Bezpečný začátek</a>
-          <a href="ai-navod-chatgpt-zacatek-bezpecne.html">Bezpečný začátek s ChatGPT</a>
+          <a href="bezpecny-zacatek-s-ai.html">První kroky s AI</a>
+          <a href="ai-novinka-pravidla-ve-skole.html">Pravidla AI ve škole</a>
         </div>
       </details>
       <details class="global-area" name="site-navigation-area">
-        <summary>Připravit výuku</summary>
+        <summary>Připravit hodinu</summary>
         <div class="global-area-panel">
-          <a href="ai-navody.html">Návody pro učitele</a>
-          <a href="prompty.html">Knihovna promptů</a>
-          <a href="ai.html#workflow">Workflow pro učitele</a>
+          <a href="ai-navody.html#rychle-podle-vysledku">Rychle podle výsledku</a>
+          <a href="ai.html#workflow">Pracovní postupy (workflow)</a>
+          <a href="ai-navody.html#navody-k-nastrojum">Návody k nástrojům</a>
+          <a href="prompty.html">Hotové prompty</a>
         </div>
       </details>
       <details class="global-area" name="site-navigation-area">
-        <summary>Učit s AI</summary>
+        <summary>Aktivity a předměty</summary>
         <div class="global-area-panel">
           <a href="aktivity.html">Výukové aktivity</a>
-          <a href="matematika.html">Matematika</a>
-          <a href="cestina.html">Čeština</a>
           <a href="anglictina.html">Angličtina</a>
-          <a href="prirodoveda.html">Přírodní vědy</a>
+          <a href="cestina.html">Čeština</a>
           <a href="dejepis.html">Dějepis</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
         </div>
       </details>
       <details class="global-area" name="site-navigation-area" data-active="true">
-        <summary>Nástroje a asistenti</summary>
+        <summary>Nástroje pro učitele</summary>
         <div class="global-area-panel">
-          <a href="asistenti.html" aria-current="page">AI asistenti</a>
-          <a href="katalog-asistenti.html">Katalog asistentů</a>
-          <a href="qr-kod.html">Generátor QR kódů</a>
-          <a href="gemini-notebook.html">Gemini Notebook</a>
+          <a href="asistenti.html#vyber-nastroje">Vybrat nástroj podle názvu či úkolu</a>
+          <a href="katalog-asistenti.html">Hotoví pomocníci a skilly</a>
+          <a href="gemini-notebook.html">Gemini Notebook: práce se zdroji</a>
         </div>
       </details>
       <details class="global-area" name="site-navigation-area">
-        <summary>Tvořit s AI</summary>
+        <summary>Tvorba webů a agenti</summary>
         <div class="global-area-panel">
-          <a href="vibe-coding.html">Vibe coding</a>
-          <a href="ai-agenti.html">AI agenti</a>
+          <a href="vibe-coding.html">Weby a aplikace s AI</a>
+          <a href="ai-agenti.html">AI agenti a automatizace</a>
         </div>
       </details>
       <details class="global-area" name="site-navigation-area">
-        <summary>Číst a objevovat</summary>
+        <summary>Články a novinky</summary>
         <div class="global-area-panel">
-          <a href="ai.html">Články a návody</a>
+          <a href="ai.html">Všechny články</a>
           <a href="ai-novinky.html">Novinky</a>
           <a href="filozofovani-s-ai.html">Filozofování s AI</a>
         </div>
@@ -116,10 +116,10 @@
     <details class="global-search">
       <summary>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
-        <span>Hledat</span>
+        <span>Hledat články</span>
       </summary>
       <form class="global-search-form" role="search" action="ai.html" method="get">
-        <label class="global-visually-hidden" for="global-search-query">Hledat na webu</label>
+        <label class="global-visually-hidden" for="global-search-query">Hledat články</label>
         <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
         <button type="submit">Hledat</button>
       </form>
@@ -157,7 +157,8 @@
         </ul>
     </nav>
 
-    <section class="section" style="padding-top:0" aria-labelledby="asistenti-cesta">
+    <section id="vyber-nastroje" class="nav-journey" aria-labelledby="vyber-nastroje-title"><h2 id="vyber-nastroje-title">Vybrat nástroj podle názvu či úkolu</h2><p>Znáte název? Otevřete přehled pro učitele. Pokud začínáte úkolem, vyberte si podle toho, co má vzniknout.</p><div class="nav-journey-grid"><article class="nav-journey-card"><h3>Znám název nástroje</h3><p>Přehledy pro učitele: zaměření nástroje, příklady a odkazy.</p><div class="nav-journey-links"><a href="chatgpt-pro-ucitele.html">ChatGPT</a><a href="gemini-pro-ucitele.html">Gemini</a><a href="claude-pro-ucitele.html">Claude</a><a href="perplexity-pro-ucitele.html">Perplexity</a><a href="copilot-pro-ucitele.html">Copilot</a></div></article><article class="nav-journey-card"><h3>Hlas a audio</h3><p>Pro namluvení vlastního výukového textu. Nepoužívejte hlasy žáků ani jiné osobní údaje.</p><div class="nav-journey-links"><a href="https://elevenlabs.io/text-to-speech">Otevřít ElevenLabs</a></div></article><article class="nav-journey-card"><h3>Práce s vlastními zdroji</h3><p>Od podkladů k prezentaci, kartičkám nebo studijním otázkám.</p><div class="nav-journey-links"><a href="gemini-notebook.html">Rozcestník Gemini Notebook</a><a href="gemini-notebook-vyukove-karticky.html">Návod: vytvořit kartičky</a></div></article><article class="nav-journey-card"><h3>Webové aplikace</h3><p>První výukový prototyp. Vyzkoušejte ho na fiktivních datech.</p><div class="nav-journey-links"><a href="https://aistudio.google.com/">Otevřít Google AI Studio</a><a href="google-ai-studio-2026-vibe-coding.html">Článek o tvorbě v Google AI Studiu</a></div></article><article class="nav-journey-card"><h3>Hotoví pomocníci a skilly</h3><p>Vyberte pomocníka k přímému otevření nebo balíček instrukcí k použití.</p><div class="nav-journey-links"><a href="katalog-asistenti.html">Otevřít katalog</a></div></article><article class="nav-journey-card"><h3>QR kódy pro materiály</h3><p>Převod odkazu na pracovní list, prezentaci či jiné veřejné podklady.</p><div class="nav-journey-links"><a href="qr-kod.html">Otevřít generátor QR kódů</a></div></article></div></section>
+<section class="section" style="padding-top:0" aria-labelledby="asistenti-cesta">
         <div class="container">
             <div class="section-header">
                 <div>
@@ -389,7 +390,7 @@
     <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
     <script src="js/main.js"></script>
     <script src="js/site-footer.js?v=20260927-human-loop"></script>
-<script src="js/site-navigation.js?v=20261121-8q8a" defer></script>
+<script src="js/site-navigation.js?v=20261207-menu" defer></script>
 </body>
 
 </html>

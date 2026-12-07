@@ -1,22 +1,21 @@
-/* Shared pilot navigation contract for the six approved areas. */
+/* Six task-based navigation areas. */
 window.siteNavigationAreas = [
-  { id: 'start', label: 'Začít s AI', href: 'bezpecny-zacatek-s-ai.html', links: [
-    ['Bezpečný začátek', 'bezpecny-zacatek-s-ai.html'],
-    ['Bezpečný začátek s ChatGPT', 'ai-navod-chatgpt-zacatek-bezpecne.html']
+  { id: 'start', label: 'Začít bezpečně', href: 'bezpecny-zacatek-s-ai.html', links: [
+    ['První kroky s AI', 'bezpecny-zacatek-s-ai.html'], ['Pravidla AI ve škole', 'ai-novinka-pravidla-ve-skole.html']
   ] },
-  { id: 'prepare', label: 'Připravit výuku', href: 'ai-navody.html', links: [
-    ['Návody pro učitele', 'ai-navody.html'], ['Knihovna promptů', 'prompty.html'], ['Workflow pro učitele', 'ai.html#workflow']
+  { id: 'prepare', label: 'Připravit hodinu', href: 'ai-navody.html#rychle-podle-vysledku', links: [
+    ['Rychle podle výsledku', 'ai-navody.html#rychle-podle-vysledku'], ['Pracovní postupy (workflow)', 'ai.html#workflow'], ['Návody k nástrojům', 'ai-navody.html#navody-k-nastrojum'], ['Hotové prompty', 'prompty.html']
   ] },
-  { id: 'teach', label: 'Učit s AI', href: 'aktivity.html', links: [
-    ['Výukové aktivity', 'aktivity.html'], ['Matematika', 'matematika.html'], ['Čeština', 'cestina.html'], ['Angličtina', 'anglictina.html'], ['Přírodní vědy', 'prirodoveda.html'], ['Dějepis', 'dejepis.html']
+  { id: 'teach', label: 'Aktivity a předměty', href: 'aktivity.html', links: [
+    ['Výukové aktivity', 'aktivity.html'], ['Angličtina', 'anglictina.html'], ['Čeština', 'cestina.html'], ['Dějepis', 'dejepis.html'], ['Matematika', 'matematika.html'], ['Přírodní vědy', 'prirodoveda.html']
   ] },
-  { id: 'tools', label: 'Nástroje a asistenti', href: 'asistenti.html', links: [
-    ['AI asistenti', 'asistenti.html'], ['Katalog asistentů', 'katalog-asistenti.html'], ['Generátor QR kódů', 'qr-kod.html'], ['Gemini Notebook', 'gemini-notebook.html']
+  { id: 'tools', label: 'Nástroje pro učitele', href: 'asistenti.html#vyber-nastroje', links: [
+    ['Vybrat nástroj podle názvu či úkolu', 'asistenti.html#vyber-nastroje'], ['Hotoví pomocníci a skilly', 'katalog-asistenti.html'], ['Gemini Notebook: práce se zdroji', 'gemini-notebook.html']
   ] },
-  { id: 'create', label: 'Tvořit s AI', href: 'vibe-coding.html', links: [
-    ['Vibe coding', 'vibe-coding.html'], ['AI agenti', 'ai-agenti.html']
+  { id: 'create', label: 'Tvorba webů a agenti', href: 'vibe-coding.html', links: [
+    ['Weby a aplikace s AI', 'vibe-coding.html'], ['AI agenti a automatizace', 'ai-agenti.html']
   ] },
-  { id: 'discover', label: 'Číst a objevovat', href: 'ai.html', links: [
-    ['Články a návody', 'ai.html'], ['Novinky', 'ai-novinky.html'], ['Filozofování s AI', 'filozofovani-s-ai.html']
+  { id: 'discover', label: 'Články a novinky', href: 'ai.html', links: [
+    ['Všechny články', 'ai.html'], ['Novinky', 'ai-novinky.html'], ['Filozofování s AI', 'filozofovani-s-ai.html']
   ] }
 ];

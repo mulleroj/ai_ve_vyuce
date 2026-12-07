@@ -9,7 +9,7 @@ const template = fs.readFileSync(path.join(root, 'templates/shared/site-header.h
 const config = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'js/site-navigation-data.js'), 'utf8'), config);
 const areas = config.window.siteNavigationAreas;
-const version = '20261121-8q8a';
+const version = '20261207-menu';
 
 const escape = (value) => value.replace(/[&<>"]/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'
@@ -18,7 +18,7 @@ const prefix = (file) => '../'.repeat(file.split('/').length - 1);
 
 function render(file, areaHint) {
   const current = path.posix.basename(file);
-  const linked = areas.find(({ href, links }) => href === current || links.some(([, url]) => url === current));
+  const linked = areas.find(({ href, links }) => href.split('#')[0] === current || links.some(([, url]) => !url.includes('#') && url === current));
   const inferred = current === 'ai-workflow.html' ? 'prepare'
     : current.startsWith('ai-novinka-') ? 'discover'
     : /^(ai-navod-|ai-workflow-|gemini-notebook-prompty)/.test(current) ? 'prepare'
