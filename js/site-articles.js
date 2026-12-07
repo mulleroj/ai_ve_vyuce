@@ -5,6 +5,48 @@
  */
 window.siteArticles = [
 {
+  "href": "chatgpt-dot-pro-ucitele.html",
+  "title": "ChatGPT Dot: první malý úkol pro učitele",
+  "summary": "ChatGPT Dot může převzít část přípravy. Vyzkoušejte ho nejdřív na fiktivních podkladech a nechte si vrátit návrh, o kterém rozhodnete vy.",
+  "category": "Návod",
+  "contentType": "tool-guide",
+  "date": "2026-12-07",
+  "dateLabel": "7. prosince 2026",
+  "icon": "🗂️",
+  "tags": [
+    "ChatGPT Dot",
+    "Osobní AI agenti",
+    "První kroky"
+  ],
+  "topics": [
+    "ai-agents"
+  ],
+  "directoryGroup": "Praxe",
+  "directoryOrder": 97,
+  "badgeClass": "badge-blue"
+},
+{
+  "href": "grok-bot-pro-ucitele.html",
+  "title": "Grok Bot: od jednorázového pokusu k rutině",
+  "summary": "Seznamte se s Grok Botem na jednom ručně spuštěném úkolu. Teprve podle výsledku se rozhodněte, zda má smysl postup opakovat.",
+  "category": "Návod",
+  "contentType": "tool-guide",
+  "date": "2026-12-07",
+  "dateLabel": "7. prosince 2026",
+  "icon": "📋",
+  "tags": [
+    "Grok Bot",
+    "Osobní AI agenti",
+    "První kroky"
+  ],
+  "topics": [
+    "ai-agents"
+  ],
+  "directoryGroup": "Praxe",
+  "directoryOrder": 98,
+  "badgeClass": "badge-blue"
+},
+{
   "href": "ai-workflow-gemini-canvas-interaktivni-cviceni.html",
   "title": "Od podkladů k interaktivnímu cvičení v Gemini Canvasu",
   "summary": "Dva české prompty, krátké procvičování na příkladu z angličtiny a kontrola před sdílením žákům.",
