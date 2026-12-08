@@ -5,6 +5,28 @@
  */
 window.siteArticles = [
 {
+  "href": "nano-banana-3-pro-ucitele.html",
+  "title": "Nano Banana 3: Google představuje novou generaci AI pro tvorbu obrázků",
+  "summary": "Google představil nový obrazový model Nano Banana 3. Učitelům může usnadnit tvorbu ilustrací, přesné úpravy, práci s průhledným pozadím a celé sady obrázků v jednotném stylu.",
+  "category": "Novinka",
+  "contentType": "magazine",
+  "date": "2026-12-08",
+  "dateLabel": "8. prosince 2026",
+  "icon": "🎨",
+  "tags": [
+    "Gemini",
+    "Nano Banana 3",
+    "Obrázky",
+    "Výukové materiály"
+  ],
+  "platforms": [
+    "gemini"
+  ],
+  "badgeClass": "badge-blue",
+  "image": "images/nano-banana-3-pro-ucitele-hero.png",
+  "imageAlt": "Notebook s ilustracemi nářadí na stole ve světlé učebně."
+},
+{
   "href": "chatgpt-dot-pro-ucitele.html",
   "title": "ChatGPT Dot: první malý úkol pro učitele",
   "summary": "ChatGPT Dot může převzít část přípravy. Vyzkoušejte ho nejdřív na fiktivních podkladech a nechte si vrátit návrh, o kterém rozhodnete vy.",
