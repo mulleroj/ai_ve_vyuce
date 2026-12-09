@@ -5,6 +5,28 @@
  */
 window.siteArticles = [
 {
+  "href": "ai-workflow-krizovka-nano-banana.html",
+  "title": "Výuková křížovka s Nano Banana 3 a Gemini 4 Neon",
+  "summary": "Dva nové modely Googlu, Nano Banana 3 a Gemini 4 Neon, otevírají praktickou cestu k výukové křížovce. V našem pokusu sedělo všech 11 délek i tajenka. Ukážeme, jak na to a co ověřit před tiskem.",
+  "category": "Workflow",
+  "date": "2026-12-09",
+  "dateLabel": "9. prosince 2026",
+  "icon": "🧩",
+  "tags": [
+    "Gemini",
+    "Nano Banana 3",
+    "Výukové materiály",
+    "Občanská nauka"
+  ],
+  "platforms": [
+    "gemini"
+  ],
+  "badgeClass": "badge-blue",
+  "image": "images/ai-workflow-krizovka-nano-banana-hero.webp",
+  "imageAlt": "Ruka s perem luští křížovku na papíře.",
+  "contentType": "workflow"
+},
+{
   "href": "nano-banana-3-pro-ucitele.html",
   "title": "Nano Banana 3: Google představuje novou generaci AI pro tvorbu obrázků",
   "summary": "Google představil nový obrazový model Nano Banana 3. Učitelům může usnadnit tvorbu ilustrací, přesné úpravy, práci s průhledným pozadím a celé sady obrázků v jednotném stylu.",

@@ -9,3 +9,4 @@
 /robots.txt -text
 /_redirects -text
 /skills/** -text
+/downloads/krizovka-nano-banana/prompt.txt text eol=lf
