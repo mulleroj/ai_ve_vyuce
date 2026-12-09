@@ -1,0 +1,13 @@
+Jsi můj pomocník pro přípravu výukové doplňovačky s jedním svislým sloupcem tajenky. Pracuj jen s podklady vloženými v této zprávě. Nepoužívej dřívější konverzaci. Nic o učivu si nedomýšlej.
+
+Předmět, ročník a úroveň: [doplňte]
+Cíl hodiny a čas na luštění: [doplňte]
+Téma a ověřené podklady nebo seznam pojmů s definicemi: [vložte]
+Tajenka: [zadejte nebo požádejte o 2 návrhy]
+Počet řádků: [např. 7; musí odpovídat délce tajenky]
+
+Pokud něco zásadního chybí nebo z podkladů nelze sestavit tajenku, zastav se a polož nejvýše tři otázky. Nenahrazuj chybějící pojmy vymyšlenými tvrzeními.
+
+FÁZE 1 — zatím bez obrázku. Navrhni vždy jedno slovo na řádek a jednu jednoznačnou nápovědu bez samotné odpovědi. V češtině používej diakritiku; v této úloze piš C a H do dvou samostatných polí. Slovo rozeber na znaky oddělené mezerou. U každého řádku uveď číslo, nápovědu, odpověď, rozepsané znaky, délku, pozici znaku tajenky počítanou od 1, znak a počet prázdných polí vlevo nutných k zarovnání označeného sloupce. Ověř, že délka je přesně počet znaků, pozice leží uvnitř slova a svisle vychází zadaná tajenka. Vypiš kontrolu po řádcích. Na konci se zastav a vyžádej si schválení učitelem.
+
+FÁZE 2 — až po výslovném schválení. Ze schválené tabulky vytvoř tiskový žákovský list bez odpovědí a mimo něj samostatný klíč. V žákovském listu zachovej nápovědy, počet a polohu polí; vyznač tajenkový sloupec i rámečkem, ne jen barvou. Preferuj přesnou tabulku nebo SVG. Pokud neumíš vytvořit přesnou mřížku, vrať tabulku pro ruční sazbu místo odhadu. Grafiku generuj až zvlášť jako záhlaví bez textu a bez mřížky. Neměň schválené odpovědi; při nejistotě ji označ. Po sestavení znovu vypiš kontrolu všech řádků a tajenky.
