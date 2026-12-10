@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="DejaVu Sans, sans-serif"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f8fcf8"/><stop offset="1" stop-color="#e7f2e9"/></linearGradient>
+<linearGradient id="body" x2="0.9" y2="1"><stop stop-color="#80b984"/><stop offset="1" stop-color="#347151"/></linearGradient>
+<linearGradient id="helmet" x2="0.9" y2="1"><stop stop-color="#fff5db"/><stop offset="1" stop-color="#cfdbb6"/></linearGradient>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l8 5-8 5" fill="none" stroke="#347151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<radialGradient id="lilac" cx=".35" cy=".2" r=".8"><stop stop-color="#eadfff"/><stop offset=".58" stop-color="#b79cf3"/><stop offset="1" stop-color="#8265cb"/></radialGradient>
+<radialGradient id="mint" cx=".34" cy=".18" r=".86"><stop stop-color="#c7f7de"/><stop offset=".62" stop-color="#71c7a2"/><stop offset="1" stop-color="#44937d"/></radialGradient>
+<radialGradient id="tip" cx=".35" cy=".2" r=".8"><stop stop-color="#fbddfd"/><stop offset="1" stop-color="#a876c9"/></radialGradient></defs><rect x="1" y="1" width="998" height="558" rx="30" fill="url(#bg)" stroke="#c7dbcf"/><rect x="40" y="34" width="218" height="31" rx="15" fill="#def0e3" stroke="none"/><text x="53" y="55" font-size="15" font-weight="700" fill="#206444">02  /  SROVNÁNÍ</text><text x="40" y="112" font-size="40" font-weight="700" fill="#18372b">Personal Mini versus Team Mini</text><text x="40" y="148" font-size="21" font-weight="500" fill="#496455">Rozdíl není jen v úkolu. Rozhoduje, pod čí identitou agent pracuje.</text><rect x="40" y="184" width="450" height="265" rx="21" fill="#fff" stroke="#c7dbcf"/><rect x="64" y="204" width="217" height="31" rx="15" fill="#def0e3" stroke="none"/><text x="77" y="225" font-size="15" font-weight="700" fill="#206444">Identita uživatele</text><text x="64" y="276" font-size="32" font-weight="700" fill="#18372b">Personal Mini</text><text x="64" y="310" font-size="19" font-weight="500" fill="#496455">Pracuje v rámci vašeho účtu.</text><text x="64" y="335" font-size="19" font-weight="500" fill="#496455">Používá nástroje a soubory,</text><text x="64" y="360" font-size="19" font-weight="500" fill="#496455">které mu povolíte.</text><text x="64" y="429" font-size="17" font-weight="700" fill="#206444">Příklad: osobní metodický asistent</text><rect x="510" y="184" width="450" height="265" rx="21" fill="#fff" stroke="#c7dbcf"/><rect x="534" y="204" width="217" height="31" rx="15" fill="#def0e3" stroke="none"/><text x="547" y="225" font-size="15" font-weight="700" fill="#206444">Samostatná identita</text><text x="534" y="276" font-size="32" font-weight="700" fill="#18372b">Team Mini</text><text x="534" y="310" font-size="19" font-weight="500" fill="#496455">Vlastní účet, e-mail, Disk a kalendář.</text><text x="534" y="335" font-size="19" font-weight="500" fill="#496455">Na začátku nemá přístup k vašim</text><text x="534" y="360" font-size="19" font-weight="500" fill="#496455">soukromým datům.</text><text x="534" y="429" font-size="17" font-weight="700" fill="#206444">Příklad: koordinace školního projektu</text><text x="40" y="493" font-size="20" font-weight="700" fill="#206444">Podle oznámené architektury Googlu; neověřeno v české škole.</text><g transform="translate(382 206)">
+<circle cx="47" cy="40" r="44" fill="#f3edfd"/>
+<ellipse cx="46" cy="70" rx="27" ry="5" fill="#d9cbef"/>
+<path d="M37 67q-11 5-18 1 4-5 5-13-7-8-7-19c0-17 12-29 30-29s31 12 31 30c0 18-12 30-30 30h-11z" fill="url(#lilac)"/>
+<path d="M25 29q4-12 16-14" fill="none" stroke="#fff" stroke-opacity=".48" stroke-width="3" stroke-linecap="round"/>
+<circle cx="42" cy="43" r="2" fill="#533878"/><circle cx="55" cy="43" r="2" fill="#533878"/>
+</g><g transform="translate(852 206)">
+<circle cx="45" cy="40" r="44" fill="#eaf7f0"/>
+<ellipse cx="45" cy="70" rx="28" ry="5" fill="#cbe4de"/>
+<path d="M37 56h17v11H37z" fill="#539492"/>
+<path d="M25 69q3-6 20-6t20 6q-8 7-20 7t-20-7z" fill="#6589bb"/>
+<path d="M15 38c0-14 16-21 29-20s32 7 32 22c0 13-14 22-29 22-18 0-32-11-32-24z" fill="url(#mint)"/>
+<path d="M40 23q-6-12 5-20 12 2 17 10-9 0-14 11z" fill="url(#tip)"/>
+<path d="M23 33q7-8 16-8" fill="none" stroke="#fff" stroke-opacity=".52" stroke-width="3" stroke-linecap="round"/>
+<circle cx="40" cy="43" r="2" fill="#23594f"/><circle cx="53" cy="43" r="2" fill="#23594f"/>
+</g><text x="40" y="528" font-size="17" font-weight="600" fill="#496455">Původní ilustrace avatarů, nikoli oficiální obrázek ani snímek rozhraní.</text></svg>
