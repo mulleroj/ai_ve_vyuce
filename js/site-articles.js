@@ -6,8 +6,8 @@
 window.siteArticles = [
 {
   "href": "ai-workflow-krizovka-nano-banana.html",
-  "title": "Výuková křížovka s Nano Banana 3 a Gemini 4 Neon",
-  "summary": "Dva nové modely Googlu, Nano Banana 3 a Gemini 4 Neon, otevírají praktickou cestu k výukové křížovce. V našem pokusu sedělo všech 11 délek i tajenka. Ukážeme, jak na to a co ověřit před tiskem.",
+  "title": "Křížovky pomocí AI: od obrázku k výukovému materiálu",
+  "summary": "Nechte Gemini 4 Neon navrhnout otázky, odpovědi a tajenku. Nano Banana 3 pak použijte na grafiku. V pěti krocích si připravíte křížovku, kterou můžete zkontrolovat a vytisknout.",
   "category": "Workflow",
   "date": "2026-12-09",
   "dateLabel": "9. prosince 2026",
