@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Komiks z vlastních podkladů: jak na to v Gemini Notebooku | AI ve výuce</title>
+    <meta name="description" content="Google přidal do Studia tvorbu komiksů. Ukážeme si, jak z krátkého výukového textu vytvořit český komiks, upravit nepovedenou stránku a využít výsledek v občanské nauce." />
+    <link rel="stylesheet" href="css/workflow.css?v=20260825-guide-edit" />
+    <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/gemini-notebook-komiks-pro-ucitele" />
+    <meta property="og:title" content="Komiks z vlastních podkladů: jak na to v Gemini Notebooku | AI ve výuce" />
+    <meta property="og:description" content="Google přidal do Studia tvorbu komiksů. Ukážeme si, jak z krátkého výukového textu vytvořit český komiks, upravit nepovedenou stránku a využít výsledek v občanské nauce." />
+    <meta property="og:url" content="https://ai-ve-vyuce.netlify.app/gemini-notebook-komiks-pro-ucitele" />
+
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64x64.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
+  <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+    <link rel="stylesheet" href="css/light-background-pilot.css?v=20261109-7k" />
+    <link rel="stylesheet" href="css/ai-agent-light-page.css?v=20261120-hero-top-spacing" />
+    <link rel="stylesheet" href="css/article-content-navigation.css?v=20261110-7q" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261207-menu">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261120-8q7a">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://ai-ve-vyuce.netlify.app/images/gemini-notebook-karty-foto/ai-navod-gemini-notebook-priprava.webp">
+    <meta property="og:image:alt" content="Knihy a poznámky na pracovním stole.">
+    <meta property="article:modified_time" content="2026-12-10">
+</head>
+
+<body class="workflow-page light-background-pilot ai-agent-light-page site-navigation-enabled" data-site-navigation-area="prepare">
+<a class="skip-link" href="#obsah">Přejít na obsah</a>
+<header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít bezpečně</summary>
+        <div class="global-area-panel">
+          <a href="bezpecny-zacatek-s-ai.html">První kroky s AI</a>
+          <a href="ai-novinka-pravidla-ve-skole.html">Pravidla AI ve škole</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area" data-active="true">
+        <summary>Připravit hodinu</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html#rychle-podle-vysledku">Rychle podle výsledku</a>
+          <a href="ai.html#workflow">Pracovní postupy (workflow)</a>
+          <a href="ai-navody.html#navody-k-nastrojum">Návody k nástrojům</a>
+          <a href="prompty.html">Hotové prompty</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Aktivity a předměty</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="dejepis.html">Dějepis</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje pro učitele</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html#vyber-nastroje">Vybrat nástroj podle názvu či úkolu</a>
+          <a href="katalog-asistenti.html">Hotoví pomocníci a skilly</a>
+          <a href="gemini-notebook.html">Gemini Notebook: práce se zdroji</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvorba webů a agenti</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Weby a aplikace s AI</a>
+          <a href="ai-agenti.html">AI agenti a automatizace</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Články a novinky</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Všechny články</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat články</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat články</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
+
+<nav class="site-breadcrumbs" aria-label="Drobečková navigace"><ol><li><a href="index.html">Domů</a></li><li><a href="ai-navody.html">Praktické návody</a></li><li><a href="gemini-notebook.html">Gemini Notebook</a></li><li aria-current="page">Komiks</li></ol></nav>
+<header class="workflow-shell">
+ <div class="workflow-hero">
+   <div><div class="workflow-eyebrow">Praktický návod · <time datetime="2026-12-10">10. prosince 2026</time></div>
+   <h1>Komiks z vlastních podkladů: jak na to v Gemini Notebooku</h1><p class="workflow-hero-lead">Google přidal do Studia tvorbu komiksů. Ukážeme si, jak z krátkého výukového textu vytvořit český komiks, upravit nepovedenou stránku a využít výsledek v občanské nauce.</p>
+   <div class="workflow-meta"><span>Gemini Notebook</span><span>Nano Banana 3</span><span>Ukázka z občanské nauky</span></div></div>
+   <div class="workflow-news-panel"><span class="workflow-news-panel-label">Ze Studia do hodiny</span><h2>Vlastní zdroj, krátký příběh</h2><p>Začněte jedním ověřeným podkladem. Než komiks ukážete žákům, porovnejte jeho bubliny s výkladem a opravte nepřesnosti.</p></div>
+ </div>
+</header>
+<main id="obsah" class="workflow-main article-content-layout">
+ <details class="article-content-navigation" open><summary>V tomto článku</summary><nav aria-label="Obsah článku"><ol><li><a href="#postup">Jak vytvořit první komiks</a></li><li><a href="#prompt">Zadání ke zkopírování</a></li><li><a href="#ukazka">Ukázka z občanské nauky: Pět cest k Bohu a nirváně</a></li><li><a href="#aktivita">Osm minut v hodině, bez účtu pro žáky</a></li><li><a href="#kam-dal">Kam dál</a></li></ol></nav></details>
+ <article class="workflow-article"><div class="article-content">
+ <p>Když chcete žákům představit nový pojem, někdy lépe funguje krátká scéna než další odstavec definic. V občanské nauce se třeba dvě postavy mohou nad stejným jevem ptát pokaždé jinak: jedna z pohledu náboženské tradice, druhá jako badatelka, která ji chce popsat a porovnat s jinými. K tomu se hodí nová funkce <strong>Komiks</strong> ve Studiu Gemini Notebooku. Google ji představil 8. prosince 2026 a pro ilustrace používá obrazový model <strong>Nano Banana 3</strong>. <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/comic/">Oznámení Googlu</a></p>
+<section aria-labelledby="postup"><h2 id="postup">Jak vytvořit první komiks</h2>
+<ol>
+<li><strong>Začněte cílem a krátkým zdrojem.</strong> V novém sešitu přidejte vlastní výklad, osnovu nebo jiný podklad, který smíte použít. Pro první pokus stačí jedna strana se dvěma či třemi pojmy, které mají žáci po přečtení odlišit. Nepřidávejte jména, fotografie ani jiné osobní údaje žáků.</li>
+<li><strong>Otevřete Studio → Komiks (Comic).</strong> V okně <strong>Customise comic</strong> nastavte vizuální styl, jazyk, formát a délku. Na přiloženém snímku vidíte <strong>výchozí styl (Default), češtinu, formát na šířku (Landscape), střední délku (Medium) a jeden zdroj</strong>. Pro promítání se hodí formát na šířku, pro samostatné čtení v telefonu zkuste formát na výšku. Pro první pokus vyberte co nejkratší dostupnou variantu.</li>
+<li><strong>Zadejte, co má příběh vysvětlit.</strong> Pokud vám okno nabídne pole pro vlastní zadání, napište cíl, pro koho komiks vzniká a co v něm nemá být. Potom zvolte generování hned nebo později podle možností v rozhraní. Pokud pole pro zadání nevidíte, Google popisuje také tvorbu komiksu z chatu v sešitu. Nepožadujte, aby se do jednoho příběhu vešla celá kapitola.</li>
+<li><strong>Komiks přečtěte jako žák a zkontrolujte jako učitel.</strong> Porovnejte výroky s původním zdrojem. Přečtěte i nápisy v kulisách, zkontrolujte pravopis, čitelnost bublin a pořadí panelů. Pokud potřebujete změnit konkrétní stránku, otevřete komiks ve Studiu, zvolte <strong>Revise</strong> a k dané stránce napište, co opravit. Výsledek znovu zkontrolujte. Nápověda popisuje úpravu pokynem, ne přímé přepsání textu v bublině.</li>
+<li><strong>Stáhněte výsledek, nesdílejte kvůli němu celý sešit.</strong> V nabídce se třemi tečkami zvolte <strong>Download</strong> a ověřte, že se stažený soubor dobře čte na zařízení nebo při zvětšení na projektoru. Pokud chcete žákům poslat jen komiks, je praktičtější sdílet zkontrolovaný soubor než zpřístupňovat celý sešit s podklady.</li>
+</ol>
+<p><a href="https://support.google.com/gemininotebook/answer/19048732?co=GENIE.Platform%3DDesktop">Postup pro počítač v nápovědě Googlu</a> · <a href="https://support.google.com/gemininotebook/answer/16337734?hl=cs">Školní účty a dostupnost</a> · <a href="https://support.google.com/gemininotebook/answer/17670842">Limity používání</a></p>
+<p><strong>Pokud kartu Komiks nevidíte:</strong> začněte ve Studiu na počítači a ověřte dostupnost ve svém účtu. Možnosti školního účtu závisejí na licenci a nastavení školy. Žáci nepotřebují vlastní účet, pokud jim učitel promítne nebo předá zkontrolovaný výstup.</p>
+<figure class="article-figure"><img src="images/gemini-notebook-komiks-pro-ucitele-nastaveni.webp" loading="lazy" decoding="async" width="1652" height="1112" alt="Nastavení komiksu: výchozí styl, čeština, šířka, střední délka, jeden zdroj."><figcaption>Okno nastavení funkce Komiks v Gemini Notebooku. <a href="images/gemini-notebook-komiks-pro-ucitele-nastaveni.webp">Otevřít obrázek v plné velikosti</a></figcaption></figure>
+</section>
+<section aria-labelledby="prompt"><h2 id="prompt">Zadání ke zkopírování</h2>
+<div class="article-prompt prompt-card"><button type="button" class="copy-prompt-btn workflow-button" data-copy-prompt="komiks-prompt">Kopírovat prompt</button><p class="prompt-copy-feedback" role="status"></p><p id="komiks-prompt">Vytvoř krátký český výukový komiks pro [ročník a obor]. Po přečtení má žák umět [konkrétní činnost, např. rozlišit teologii a religionistiku a uvést příklad otázky pro každou z nich]. Vycházej pouze z přiložených podkladů. Použij dvě fiktivní postavy a jednu situaci. Každý panel má posunout příběh nebo vysvětlit jeden pojem. Piš krátké, dobře čitelné bubliny. Zachovej českou diakritiku a ověřené názvy; do pozadí nepřidávej dekorativní nápisy. Co zdroj nevysvětluje, nedoplňuj odhadem. Poslední panel uzavři otázkou pro žáky, ale odpověď neprozrazuj.</p></div>
+<p><em>Příklad pokynu k revizi:</em> „Na závěrečné stránce přeformuluj bublinu o představě božství. Napiš: Rituály a texty pomáhají porozumět tomu, co je v dané tradici důležité. Neměň ostatní bubliny ani pořadí panelů.“</p>
+</section>
+<section aria-labelledby="ukazka"><h2 id="ukazka">Ukázka z občanské nauky: Pět cest k Bohu a nirváně</h2>
+<p>Dvanáctistránková ukázka vznikla v Gemini Notebooku při přípravě občanské nauky pro druhý ročník. Příběh představuje judaismus, křesťanství, islám, hinduismus a buddhismus. Na první straně studentka pozoruje město a v knihovně se seznamuje s rozdílem mezi teologií a religionistikou. Později shrnuje, že už různé tradice nevnímá jen jako seznam zákazů a neznámých slov. Komiks tak otevírá prostor pro otázky; sám o sobě ale nenahrazuje zdrojový výklad.</p>
+<p><strong>Co se vyplatí zkontrolovat:</strong> Na závěrečné stránce komiks vysvětluje rituály a texty přes představu božství. Pro všech pět tradic je to příliš široké zobecnění. Při promítání se zeptejte: „Platí tahle věta pro všechny tradice, které komiks ukazuje?“ Pak ji společně přeformulujte podle výukového zdroje. Původní obrázky ponecháváme jako autentický výstup AI. „Pět cest“ je metafora příběhu, ne tvrzení, že všechny tradice mají stejný cíl.</p>
+<figure class="article-figure"><img src="images/gemini-notebook-komiks-pro-ucitele-strana-1.webp" loading="lazy" decoding="async" width="1800" height="1013" alt="Studentka pozoruje projevy náboženství ve městě a v knihovně se seznamuje s rozdílem mezi teologií a religionistikou."><figcaption>Pět cest k Bohu a nirváně · strana 1. <a href="images/gemini-notebook-komiks-pro-ucitele-strana-1.webp">Otevřít obrázek v plné velikosti</a></figcaption></figure>
+<figure class="article-figure"><img src="images/gemini-notebook-komiks-pro-ucitele-strana-12.webp" loading="lazy" decoding="async" width="1800" height="1013" alt="Studentka s průvodcem přirovnává náboženské tradice k různým mapám. Závěrečný dialog dává podnět k otázce, zda představa božství patří ke všem tradicím stejně."><figcaption>Pět cest k Bohu a nirváně · strana 12. <a href="images/gemini-notebook-komiks-pro-ucitele-strana-12.webp">Otevřít obrázek v plné velikosti</a></figcaption></figure>
+<p><a class="workflow-inline-link" href="downloads/gemini-notebook-komiks/pet-cest-k-bohu-a-nirvane.pdf"><strong>Prohlédnout celý komiks (PDF, 12 stran, 13,4 MB)</strong></a></p>
+<p>Kompletní výstup z Gemini Notebooku ve zmenšeném souboru. Pořadí stran, ilustrace i text v bublinách zůstaly zachované.</p>
+</section>
+<section aria-labelledby="aktivita"><h2 id="aktivita">Osm minut v hodině, bez účtu pro žáky</h2>
+<ul>
+<li><strong>2 minuty:</strong> Promítněte úvodní scénu s knihou. Žáci sami napíšou jednu otázku, kterou podle nich obrázek otevírá.</li>
+<li><strong>4 minuty:</strong> Ve dvojicích dostanou dvě krátké definice z učitelova zdroje. Přiřadí k nim otázky „Jak lidé v různých tradicích dodržují půst?“ a „Jaký smysl má půst podle učení konkrétní tradice?“ a podtrhnou slova, podle kterých se rozhodli.</li>
+<li><strong>2 minuty:</strong> Bez obrázku a definic každý napíše vlastní otázku z jednoho pohledu a označí, který zvolil. Učitel sleduje, zda odpověď odpovídá zvolenému pohledu, ne jen to, zda si žák pamatuje název.</li>
+</ul>
+<p><em>Vodítko pro učitele:</em> První vzorová otázka je formulována religionisticky (popis a srovnání). Druhá míří k výkladu učení zevnitř tradice. Stejnou tradici lze zkoumat z více hledisek; nerozhoduje jen téma otázky, ale také to, jak je položená. Pro stručné <a href="https://religionistika.phil.muni.cz/pro-uchazece">vymezení obou oborů</a> lze vyjít z Ústavu religionistiky FF MU. Aktivita je návrh, ne ověřený výsledek výuky.</p>
+</section>
+<section aria-labelledby="kam-dal"><h2 id="kam-dal">Kam dál</h2>
+<ul>
+<li><a href="gemini-notebook.html">Gemini Notebook pro učitele</a> · nástrojový rozcestník.</li>
+<li><a href="gemini-notebook-vyukove-karticky.html">Výukové kartičky z vlastních podkladů</a> · na zopakování pojmů po práci s příběhem.</li>
+<li><a href="nano-banana-3-pro-ucitele.html">Nano Banana 3 pro učitele</a> · co obrazový model umí a proč zůstává důležitá učitelova kontrola.</li>
+<li><a href="prompty.html">Knihovna promptů</a> · další kopírovatelná zadání.</li>
+</ul>
+</section>
+ <p><a class="workflow-inline-link" href="#top">Zpět nahoru ↑</a></p>
+ </div></article>
+</main>
+    <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
+    <script src="js/site-footer.js?v=20260927-human-loop"></script>
+    <script src="js/article-content-navigation.js?v=20261110-7q"></script>
+<script src="js/tool-guide.js" defer></script>
+<script src="js/site-navigation.js?v=20261207-menu" defer></script>
+</body>
+
+</html>

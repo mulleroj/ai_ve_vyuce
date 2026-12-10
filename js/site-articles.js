@@ -5,6 +5,33 @@
  */
 window.siteArticles = [
 {
+  "href": "gemini-notebook-komiks-pro-ucitele.html",
+  "homeImage": "images/gemini-notebook-komiks-pro-ucitele-strana-1.webp",
+  "homeImageAlt": "První strana komiksu: studentka si zapisuje poznámky na náměstí a v knihovně mluví s religionistou.",
+  "title": "Komiks z vlastních podkladů: jak na to v Gemini Notebooku",
+  "summary": "Google přidal do Studia tvorbu komiksů. Ukážeme si, jak z krátkého výukového textu vytvořit český komiks, upravit nepovedenou stránku a využít výsledek v občanské nauce.",
+  "category": "Návod",
+  "date": "2026-12-10",
+  "dateLabel": "10. prosince 2026",
+  "icon": "💬",
+  "tags": [
+    "Gemini Notebook",
+    "Komiks",
+    "Občanská nauka"
+  ],
+  "platforms": [
+    "gemini"
+  ],
+  "topics": [
+    "gemini-notebook"
+  ],
+  "directoryOrder": 13,
+  "badgeClass": "badge-green",
+  "image": "images/gemini-notebook-karty-foto/ai-navod-gemini-notebook-priprava.webp",
+  "imageAlt": "Knihy a poznámky na pracovním stole.",
+  "contentType": "guide"
+},
+{
   "href": "ai-workflow-krizovka-nano-banana.html",
   "title": "Křížovky pomocí AI: od obrázku k výukovému materiálu",
   "summary": "Nechte Gemini 4 Neon navrhnout otázky, odpovědi a tajenku. Nano Banana 3 pak použijte na grafiku. V pěti krocích si připravíte křížovku, kterou můžete zkontrolovat a vytisknout.",
