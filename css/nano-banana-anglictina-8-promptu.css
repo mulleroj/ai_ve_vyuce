@@ -1,0 +1,28 @@
+.banana-aj .article-content section{margin-bottom:3.2rem}
+.banana-aj .bj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.8rem;margin:1.1rem 0}
+.banana-aj .bj-demo{padding:1rem;border:1px solid #bed3c9;border-radius:14px;background:#f3f8f5;color:#18362d;margin-block:1rem}
+.banana-aj .bj-demo h3,.banana-aj .bj-demo h4{color:#174a3a;margin:.35rem 0 .65rem}
+.banana-aj .bj-demo p,.banana-aj .bj-demo li{color:#233b33}
+.banana-aj .bj-grid figure,.banana-aj .bj-tile{background:white;border:1px solid #c9dbd2;margin:0;padding:.6rem .8rem;border-radius:10px}
+.banana-aj .bj-grid img{display:block;width:100%;height:auto;border-radius:6px}
+.banana-aj .bj-svg{display:block;width:100%;height:auto;background:#f4efe4;border-radius:10px}
+.banana-aj .bj-demo figcaption{font-size:.92em;color:#27453a}
+.banana-aj .bj-prompt{margin:.65rem 0;border:1px solid #bad2c6;border-radius:11px;padding:.7rem 1rem;background:#fff}
+.banana-aj .bj-prompt summary{font-weight:750;color:#164b3a;cursor:pointer}
+.banana-aj .bj-prompt [data-copy-prompt]{border:1px solid #1b5643;background:#1b5643;color:white;padding:.5rem .85rem;border-radius:9px;font:inherit;cursor:pointer}
+.banana-aj .bj-prompt [data-copy-prompt]:focus-visible{outline:3px solid #111;outline-offset:3px}
+.banana-aj .bj-prompt p{white-space:pre-wrap;overflow-wrap:anywhere}
+.banana-aj .bj-prompt .prompt-copy-feedback:empty{display:none}
+.banana-aj .bj-prompt .prompt-copy-feedback{margin:.45rem 0}
+.banana-aj .bj-table{overflow:auto}
+.banana-aj .bj-table table{min-width:24rem}
+.banana-aj .bj-tag{display:inline-block;background:#dcece3;color:#174a3a;padding:.15rem .46rem;border-radius:5px;font-weight:700}
+.banana-aj .bj-raw{background:#e8e8e8;color:#222;border:1px solid #888;padding:1rem;font-family:serif}
+.banana-aj .bj-raw p{margin:0;line-height:1.45}
+.banana-aj .bj-key summary{cursor:pointer;font-weight:700}
+@media print{.banana-aj .bj-demo{break-inside:avoid;background:white;color:black}.banana-aj .bj-demo *{color:black!important}.banana-aj .bj-prompt,.banana-aj .article-content-navigation{display:none}}
+.banana-aj .bj-authentic{margin:1.35rem 0 0;padding:.75rem;border:1px solid #bed3c9;border-radius:12px;background:#f3f8f5}
+.banana-aj .bj-authentic img{display:block;width:100%;height:auto;object-fit:contain;background:white}
+.banana-aj .bj-authentic a{display:block}
+.banana-aj .bj-authentic a:focus-visible{outline:3px solid #1b5643;outline-offset:3px}
+.banana-aj .bj-authentic figcaption{margin-top:.65rem;color:#233b33}

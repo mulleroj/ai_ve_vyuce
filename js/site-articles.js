@@ -5,6 +5,28 @@
  */
 window.siteArticles = [
 {
+  "href": "nano-banana-anglictina-8-promptu.html",
+  "title": "Nano Banana ve výuce angličtiny: 8 praktických promptů",
+  "summary": "Od slovníku nářadí přes popis obrázku až po komiks. Osm zadání v češtině, výstupy z Gemini a krátké činnosti do hodin angličtiny.",
+  "category": "Návod",
+  "date": "2026-12-10",
+  "dateLabel": "10. prosince 2026",
+  "icon": "🖼️",
+  "tags": [
+    "Gemini",
+    "Nano Banana 3",
+    "Angličtina",
+    "Výukové materiály"
+  ],
+  "platforms": [
+    "gemini"
+  ],
+  "badgeClass": "badge-green",
+  "image": "images/nano-banana-anglictina-8-promptu-hero.webp",
+  "imageAlt": "Učitel si chystá výukové kartičky s nářadím.",
+  "contentType": "guide"
+},
+{
   "href": "gemini-notebook-komiks-pro-ucitele.html",
   "homeImage": "images/gemini-notebook-komiks-pro-ucitele-strana-1.webp",
   "homeImageAlt": "První strana komiksu: studentka si zapisuje poznámky na náměstí a v knihovně mluví s religionistou.",
