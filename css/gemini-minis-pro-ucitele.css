@@ -1,0 +1,25 @@
+body.mini-page .mini-cover{margin:0;min-width:0}
+body.mini-page .mini-cover img{display:block;width:100%;height:auto;box-shadow:0 12px 30px rgba(27,65,41,.16)}
+body.mini-page .mini-cover figcaption,
+body.mini-page .mini-graphic figcaption{font-size:.875rem;line-height:1.55;color:#315746;margin:.55rem .1rem 0}
+body.mini-page .mini-section{margin:0 0 1.4rem;min-width:0;overflow-wrap:anywhere}
+body.mini-page .mini-section h2{scroll-margin-top:calc(var(--site-header-height,72px) + 1.5rem)}
+body.mini-page .mini-date{background:#e8f4eb;color:#213e2e;border-left:4px solid #347151;border-radius:.5rem;padding:.65rem .95rem;margin:0 0 1.2rem}
+body.mini-page .mini-graphic{margin:1.4rem 0 .45rem}
+body.mini-page .mini-graphic img{display:block;width:100%;height:auto}
+body.mini-page .mini-graphic summary{cursor:pointer;color:#245a3e;font-weight:700;padding:.65rem 0}
+body.mini-page .mini-graphic a:focus-visible,
+body.mini-page .mini-graphic summary:focus-visible,
+body.mini-page .mini-table:focus-visible{outline:3px solid #317252;outline-offset:3px}
+body.mini-page .mini-table{width:100%;overflow:auto;margin:1.15rem 0;border:1px solid #c9ded0;border-radius:.65rem}
+body.mini-page .mini-table table{min-width:32rem;width:100%;border-collapse:collapse;line-height:1.55;font-size:.98rem}
+body.mini-page .mini-table th,body.mini-page .mini-table td{text-align:left;padding:.65rem .8rem;border-bottom:1px solid #d5e5db;vertical-align:top}
+body.mini-page .mini-table th{background:#e6f4e9;color:#203e30}
+body.mini-page .mini-table tr:last-child td{border-bottom:0}
+body.mini-page .mini-table tbody tr:nth-child(even){background:#f1f8f3}
+body.mini-page .article-content a:not(.workflow-button){text-decoration:underline;text-underline-offset:.18em}
+
+body.mini-page .mini-emme{margin:1rem 0 1.65rem;min-width:0}
+body.mini-page .mini-emme img{display:block;width:100%;height:auto;border:1px solid #d5e5db}
+body.mini-page .mini-emme figcaption{font-size:.875rem;line-height:1.55;color:#315746;margin:.55rem .1rem 0}
+body.mini-page .mini-summary{scroll-margin-top:6rem;margin-bottom:1.6rem}

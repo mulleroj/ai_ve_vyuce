@@ -5,6 +5,33 @@
  */
 window.siteArticles = [
 {
+  "href": "gemini-minis-pro-ucitele.html",
+  "homeImage": "images/gemini-minis-barevne-hero.webp",
+  "homeImageAlt": "Barevné oblé postavičky kolem nápisu mini.",
+  "title": "Gemini Minis: Když umělá inteligence dostane vlastní pracovní účet",
+  "summary": "Co jsou Gemini Minis, v čem se liší osobní a týmový agent a co musí česká škola před případným nasazením ověřit.",
+  "category": "AI agenti",
+  "date": "2026-12-10",
+  "dateLabel": "10. prosince 2026",
+  "icon": "🤖",
+  "tags": [
+    "Gemini Minis",
+    "AI agenti",
+    "Oprávnění"
+  ],
+  "platforms": [
+    "gemini"
+  ],
+  "topics": [
+    "ai-agents"
+  ],
+  "directoryGroup": "Praxe",
+  "directoryOrder": 99,
+  "badgeClass": "badge-green",
+  "image": "images/ai-agenti-karty-foto/gemini-minis-pro-ucitele.webp",
+  "imageAlt": "Učitelka u notebooku s přehledem digitálních pomocníků na pracovním stole ve škole."
+},
+{
   "href": "nano-banana-anglictina-8-promptu.html",
   "title": "Nano Banana ve výuce angličtiny: 8 praktických promptů",
   "summary": "Od slovníku nářadí přes popis obrázku až po komiks. Osm zadání v češtině, výstupy z Gemini a krátké činnosti do hodin angličtiny.",
