@@ -426,9 +426,9 @@ if (latestArticlesMount && Array.isArray(window.siteArticles)) {
             imageLink.href = article.href;
             imageLink.setAttribute('aria-label', `Otevřít článek: ${article.title}`);
             const image = document.createElement('img');
-            const metadataImage = article.image;
+            const metadataImage = article.homeImage || article.image;
             image.className = 'latest-card-image';
-            image.alt = article.imageAlt || article.title;
+            image.alt = (article.homeImage ? article.homeImageAlt || article.title : article.imageAlt || article.title);
             image.width = 640;
             image.height = 360;
             image.loading = 'lazy';
