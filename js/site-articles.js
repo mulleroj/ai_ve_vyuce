@@ -5,6 +5,31 @@
  */
 window.siteArticles = [
 {
+  "href": "meta-muse-pro-ucitele.html",
+  "requirePhoto": true,
+  "homeImage": "images/meta-muse-hero.webp",
+  "homeImageAlt": "Krémová plyšová postavička ve stylu avatara Muse sedí u notebooku a ukazuje na plánovač.",
+  "title": "Meta Muse – osobní AI agent, který za vás pracuje",
+  "summary": "Osobní AI agent Mety s pamětí a virtuálním počítačem. Jak v Česku bezpečně zadat první úkol, zkontrolovat oprávnění a začít bez školních dat.",
+  "category": "AI agenti",
+  "date": "2026-12-11",
+  "dateLabel": "11. prosince 2026",
+  "icon": "🤖",
+  "tags": [
+    "Meta Muse",
+    "AI agenti",
+    "Oprávnění"
+  ],
+  "topics": [
+    "ai-agents"
+  ],
+  "directoryGroup": "Praxe",
+  "directoryOrder": 100,
+  "badgeClass": "badge-green",
+  "image": "images/ai-agenti-karty-foto/meta-muse-pro-ucitele.webp",
+  "imageAlt": "Notebook a týdenní plánovač na pracovním stole učitele."
+},
+{
   "href": "gemini-minis-pro-ucitele.html",
   "homeImage": "images/gemini-minis-barevne-hero.webp",
   "homeImageAlt": "Barevné oblé postavičky kolem nápisu mini.",
