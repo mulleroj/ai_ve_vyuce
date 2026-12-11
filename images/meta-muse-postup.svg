@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 560" role="img" aria-labelledby="title desc"><title id="title">Od cíle k výsledku</title><desc id="desc">Cíl. Učitel vymezí výsledek. Plán. Agent rozdělí práci na kroky. Virtuální počítač. Agent pracuje ve vlastním prostředí. Povolené nástroje. Použije pouze svěřené nástroje. Kontrola před akcí. Učitel krok schválí, nebo zastaví. Výsledek. Učitel posoudí hotový návrh.</desc>
+<rect width="380" height="560" rx="16" fill="#f3f7f3"/>
+<g font-family="DM Sans, Arial, sans-serif" fill="#193d34"><text x="18" y="42" font-size="28" font-weight="700">Od cíle k výsledku</text>
+<rect x="10" y="62" width="360" height="69" rx="11" fill="white" stroke="#aec8b9"/>
+<circle cx="33" cy="85" r="13" fill="#215b49"/><text x="33" y="90" text-anchor="middle" font-size="14" fill="white">1</text>
+<text x="56" y="90" font-size="20" font-weight="700">Cíl</text><text x="22" y="116" font-size="17">Učitel vymezí výsledek.</text>
+<path d="M190 131v10m-4 -4 4 4 4 -4" stroke="#215b49" fill="none"/>
+<rect x="10" y="143" width="360" height="69" rx="11" fill="white" stroke="#aec8b9"/>
+<circle cx="33" cy="166" r="13" fill="#215b49"/><text x="33" y="171" text-anchor="middle" font-size="14" fill="white">2</text>
+<text x="56" y="171" font-size="20" font-weight="700">Plán</text><text x="22" y="197" font-size="17">Agent rozdělí práci na kroky.</text>
+<path d="M190 212v10m-4 -4 4 4 4 -4" stroke="#215b49" fill="none"/>
+<rect x="10" y="224" width="360" height="69" rx="11" fill="white" stroke="#aec8b9"/>
+<circle cx="33" cy="247" r="13" fill="#215b49"/><text x="33" y="252" text-anchor="middle" font-size="14" fill="white">3</text>
+<text x="56" y="252" font-size="20" font-weight="700">Virtuální počítač</text><text x="22" y="278" font-size="17">Agent pracuje ve vlastním prostředí.</text>
+<path d="M190 293v10m-4 -4 4 4 4 -4" stroke="#215b49" fill="none"/>
+<rect x="10" y="305" width="360" height="69" rx="11" fill="white" stroke="#aec8b9"/>
+<circle cx="33" cy="328" r="13" fill="#215b49"/><text x="33" y="333" text-anchor="middle" font-size="14" fill="white">4</text>
+<text x="56" y="333" font-size="20" font-weight="700">Povolené nástroje</text><text x="22" y="359" font-size="17">Použije pouze svěřené nástroje.</text>
+<path d="M190 374v10m-4 -4 4 4 4 -4" stroke="#215b49" fill="none"/>
+<rect x="10" y="386" width="360" height="69" rx="11" fill="white" stroke="#aec8b9"/>
+<circle cx="33" cy="409" r="13" fill="#215b49"/><text x="33" y="414" text-anchor="middle" font-size="14" fill="white">5</text>
+<text x="56" y="414" font-size="20" font-weight="700">Kontrola před akcí</text><text x="22" y="440" font-size="17">Učitel krok schválí, nebo zastaví.</text>
+<path d="M190 455v10m-4 -4 4 4 4 -4" stroke="#215b49" fill="none"/>
+<rect x="10" y="467" width="360" height="69" rx="11" fill="white" stroke="#aec8b9"/>
+<circle cx="33" cy="490" r="13" fill="#215b49"/><text x="33" y="495" text-anchor="middle" font-size="14" fill="white">6</text>
+<text x="56" y="495" font-size="20" font-weight="700">Výsledek</text><text x="22" y="521" font-size="17">Učitel posoudí hotový návrh.</text>
+</g></svg>
