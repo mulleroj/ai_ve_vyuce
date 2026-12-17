@@ -13,6 +13,12 @@ const before=Object.fromEntries(pages.map(p=>[p,digest(read(p))]));
 const context={window:{}};
 vm.runInNewContext(fs.readFileSync(path.join(root,'js/site-articles.js'),'utf8'),context);
 const original=context.window.siteArticles;
+const newsOutput=read('ai-novinky.html').toString('utf8');
+const listed=Array.from(newsOutput.matchAll(/data-card data-href="([^"]+)"/g),match=>match[1]);
+const expected=[...original].sort((left,right)=>right.date.localeCompare(left.date)).map(article=>article.href);
+if(JSON.stringify(listed)!==JSON.stringify(expected)) {
+ throw new Error('Novinky must include every catalog article exactly once, newest first');
+}
 const agent=original.find(x=>x.topics?.includes('ai-agents'));
 if(!Array.isArray(original)||!agent)throw new Error('Expected production catalog and AI-agent entry');
 const cases=[
