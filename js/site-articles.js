@@ -174,8 +174,9 @@ window.siteArticles = [
 },
 {
   "href": "chatgpt-dot-pro-ucitele.html",
-  "image": "images/ai-agenti-karty-foto/chatgpt-dot-pro-ucitele.webp",
-  "imageAlt": "Učitelka třídí výukové podklady u notebooku.",
+  "imageCredit": "Ilustrace AI ve výuce",
+  "image": "images/chatgpt-dot-redakcni-ilustrace.webp",
+  "imageAlt": "Krémová pletená postavička s brýlemi nad otevřeným plánovačem.",
   "title": "ChatGPT Dot: první malý úkol pro učitele",
   "summary": "ChatGPT Dot může převzít část přípravy. Vyzkoušejte ho nejdřív na fiktivních podkladech a nechte si vrátit návrh, o kterém rozhodnete vy.",
   "category": "Návod",
@@ -197,8 +198,9 @@ window.siteArticles = [
 },
 {
   "href": "grok-bot-pro-ucitele.html",
-  "image": "images/ai-agenti-karty-foto/grok-bot-pro-ucitele.webp",
-  "imageAlt": "Seznam úkolů s odškrtnutými položkami vedle stolního kalendáře.",
+  "imageCredit": "Ilustrace AI ve výuce",
+  "image": "images/grok-bot-redakcni-ilustrace.webp",
+  "imageAlt": "Modrý zvonek se sluchátky, oranžová lucerna a tyrkysová figurka na tmavém pozadí.",
   "title": "Grok Bot: od jednorázového pokusu k rutině",
   "summary": "Seznamte se s Grok Botem na jednom ručně spuštěném úkolu. Teprve podle výsledku se rozhodněte, zda má smysl postup opakovat.",
   "category": "Návod",

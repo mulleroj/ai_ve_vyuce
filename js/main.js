@@ -447,6 +447,12 @@ if (latestArticlesMount && Array.isArray(window.siteArticles)) {
                 ? `${article.series} · #${article.seriesNumber}`
                 : (article.category || 'Článek');
             tag.textContent = `${article.icon || '📰'} ${articleLabel}`;
+            if (article.imageCredit) {
+                const credit = document.createElement('span');
+                credit.className = 'card-image-credit';
+                credit.textContent = article.imageCredit;
+                tag.appendChild(credit);
+            }
 
             const title = document.createElement('a');
             title.className = 'latest-card-title';

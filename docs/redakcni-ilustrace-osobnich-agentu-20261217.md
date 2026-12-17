@@ -1,0 +1,2 @@
+# Dvě redakční ilustrace pro přehled AI ve výuce
+Obě grafiky vznikly 17. 12. 2026 pomocí generátoru obrázků ChatGPT z původních textových popisů. Nejsou záběry z rozhraní ani oficiální maskoti dodavatelů, nepřebírají cizí obrázky. Jako důkaz vzhledu produktu nepoužívat. Karty nesou označení „Ilustrace AI ve výuce“. Předchozí produktové ilustrace ani dodaný snímek Grok Botu do této varianty nepatří. Původní používané fotografie zůstávají v historii a živá verze se bez přejímky nemění.

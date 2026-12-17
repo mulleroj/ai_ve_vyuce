@@ -96,3 +96,5 @@ body.home-redesign{--home-ink:#102d2b;--home-muted:#394b50;--home-teal:#07584f;-
 
 /* Portrait focal point on the Gemini vintage guide card. */
 img[src$="/gemini-reusable-styles-vyukove-infografiky/nahled/tesla.webp"]{object-position:center 19%}
+
+.card-image-credit{display:block;color:#38584f;font-size:.74rem;line-height:1.35;margin:.35rem 0}
