@@ -93,3 +93,6 @@ body.home-redesign{--home-ink:#102d2b;--home-muted:#394b50;--home-teal:#07584f;-
 .home-redesign .philosophy p{max-width:34ch;margin:0 0 13px;color:#f7f5ed;font-size:14px;line-height:1.45}
 .home-redesign .philosophy .button{min-height:39px;padding-inline:15px;font-size:13px}
 @media(max-width:540px){.home-redesign .philosophy{min-height:0;display:flex;flex-direction:column;border-radius:14px}.home-redesign .philosophy::after{display:none}.home-redesign .philosophy>img{position:relative;inset:auto;order:1;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:center}.home-redesign .philosophy-copy{position:relative;inset:auto;order:0;width:100%;padding:18px 17px 16px;background:linear-gradient(125deg,#092e2b,#164a40)}.home-redesign .philosophy h2{font-size:27px}.home-redesign .philosophy p{max-width:38ch;margin-bottom:11px;font-size:13px}}
+
+/* Portrait focal point on the Gemini vintage guide card. */
+img[src$="/gemini-reusable-styles-vyukove-infografiky/nahled/tesla.webp"]{object-position:center 19%}

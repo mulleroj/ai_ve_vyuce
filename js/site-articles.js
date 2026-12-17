@@ -5,6 +5,29 @@
  */
 window.siteArticles = [
 {
+  "href": "gemini-reusable-styles-vyukove-infografiky.html",
+  "title": "Vlastní styl v Gemini: jak vytvořit sérii výukových infografik",
+  "summary": "Uložte si v Gemini vlastní vintage styl a vyvolejte ho přes @ i v novém chatu. Návod krok za krokem, čtyři ukázky a kontrola před výukou.",
+  "category": "Návod",
+  "date": "2026-12-17",
+  "dateLabel": "17. prosince 2026",
+  "icon": "🎨",
+  "tags": [
+    "Gemini",
+    "Nano Banana 3",
+    "Výukové materiály"
+  ],
+  "platforms": [
+    "gemini"
+  ],
+  "badgeClass": "badge-green",
+  "image": "images/gemini-reusable-styles-vyukove-infografiky/nahled/tesla.webp",
+  "imageAlt": "Ilustrovaný vintage plakát s portrétem Nikoly Tesly.",
+  "homeImage": "images/gemini-reusable-styles-vyukove-infografiky/nahled/tesla.webp",
+  "homeImageAlt": "Ilustrovaný vintage plakát s portrétem Nikoly Tesly.",
+  "contentType": "guide"
+},
+{
   "href": "meta-muse-pro-ucitele.html",
   "requirePhoto": true,
   "homeImage": "images/meta-muse-hero.webp",
@@ -151,6 +174,8 @@ window.siteArticles = [
 },
 {
   "href": "chatgpt-dot-pro-ucitele.html",
+  "image": "images/ai-agenti-karty-foto/chatgpt-dot-pro-ucitele.webp",
+  "imageAlt": "Učitelka třídí výukové podklady u notebooku.",
   "title": "ChatGPT Dot: první malý úkol pro učitele",
   "summary": "ChatGPT Dot může převzít část přípravy. Vyzkoušejte ho nejdřív na fiktivních podkladech a nechte si vrátit návrh, o kterém rozhodnete vy.",
   "category": "Návod",
@@ -172,6 +197,8 @@ window.siteArticles = [
 },
 {
   "href": "grok-bot-pro-ucitele.html",
+  "image": "images/ai-agenti-karty-foto/grok-bot-pro-ucitele.webp",
+  "imageAlt": "Seznam úkolů s odškrtnutými položkami vedle stolního kalendáře.",
   "title": "Grok Bot: od jednorázového pokusu k rutině",
   "summary": "Seznamte se s Grok Botem na jednom ručně spuštěném úkolu. Teprve podle výsledku se rozhodněte, zda má smysl postup opakovat.",
   "category": "Návod",
