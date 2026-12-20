@@ -1,0 +1,49 @@
+<p><a href="https://www.youtube.com/watch?v=suIHOhNhgao">Podívejte se, jak Skydive pracuje v oficiální ukázce OpenAI.</a></p>
+<p>„Paní učitelko, já tam to tlačítko nemám.“ Kdo někdy vysvětloval práci v počítačové učebně, nejspíš tu větu zná. Přijdete k žákovi a zjistíte, že má otevřenou jinou kartu, užší okno nebo trochu jinou verzi programu. Stačí ukázat prstem. Jenže na druhém konci učebny už se hlásí další tři.</p>
+
+<p><strong>Skydive jsme zatím sami nevyzkoušeli. V době přípravy článku ho na našem účtu nemáme zpřístupněný.</strong> Vycházíme z dokumentace a ukázek OpenAI. Příklad z hodiny je návrh k ověření, nikoli zpráva o tom, co už ve třídě fungovalo.</p>
+
+<h2>Když se návod podívá na vaši obrazovku</h2>
+<p>OpenAI představila Skydive 14. prosince 2026 pro Mac. Dne 18. prosince oznámila dostupnost také pro Windows. Funkce je součástí desktopové aplikace ChatGPT. S příslušnými oprávněními vidí vaši obrazovku a může na ní označit ovládací prvek. Dokáže také klikat a psát v aplikacích. Pokyny lze psát nebo říkat nahlas. <a href="https://openai.com/index/meet-skydive/">Oznámení OpenAI</a>.</p>
+<p>Při přípravě hodiny může učiteli pomoci pokyn „Přesuň legendu pod graf“. Když se ale žák učí s grafem pracovat, dává větší smysl požádat o nápovědu: „Ukaž mi, kde změním umístění legendy. Kliknu sám.“ Nehodnotíme totiž to, jak rychle nástroj graf upraví, ale co příště zvládne žák.</p>
+
+<h2>Jeden pokus do hodiny s elektrikáři</h2>
+<p>Na učitelském počítači bychom v Excelu otevřeli cvičnou tabulku se smyšlenými dvojicemi hodnot napětí a proudu. Úkolem je vytvořit <strong>bodový graf závislosti proudu na napětí</strong>. Než kdokoli sáhne na myš, žáci rozhodnou, která veličina patří na vodorovnou osu, a vysvětlí proč. Teprve když se zaseknou v nabídce programu, ukázali bychom jim jednu nápovědu na učitelském počítači.</p>
+<section class="prompt-card" aria-label="Ukázkový pokyn">
+  <div class="prompt-card-header"><span class="tool-guide-callout-label">NÁVRH K OVĚŘENÍ</span><button class="prompt-copy-button" type="button" data-copy-label="Kopírovat pokyn" data-copy-prompt="skydive-ukaz-kam" aria-describedby="skydive-copy-feedback">Kopírovat pokyn</button></div>
+  <pre class="prompt-body" id="skydive-ukaz-kam" tabindex="0">Pouze mi napovídej. Nikam neklikej a nic v souboru neměň. Ukaž mi na obrazovce, kde najdu nabídku bodových grafů. Pak počkej.</pre>
+  <span class="prompt-copy-feedback" id="skydive-copy-feedback" aria-live="polite"></span>
+</section>
+<p>Na učitelském počítači bychom ověřili dvě věci: zda Skydive správně najde bodové grafy v českém Excelu a zda opravdu nepřevezme ovládání. Pokyn sám o sobě nezaručuje ani jedno.</p>
+<p>Potom bychom Skydive ukončili a žákům dali <strong>druhou tabulku s prohozenými sloupci</strong>. Každý samostatně, bez AI, vytvoří graf a ukáže, podle čeho poznal, že Excel přiřadil napětí na osu x a proud na osu y. Učitel zkontroluje nejen popisky os, ale i přiřazení zdrojových hodnot v datové řadě. Právě druhý graf řekne o porozumění víc než rychlost, s jakou vznikl první.</p>
+
+<h2>Kdo si může Skydive v Česku vyzkoušet?</h2>
+<p>Rozhoduje konkrétní účet nebo pracovní prostor. Na Macu OpenAI uvádí macOS 26 a novější; na Windows použijte aktuální desktopovou aplikaci ChatGPT. Možnosti ověřené v dokumentaci neznamenají, že už se tlačítko Skydive objeví v každém způsobilém účtu.</p>
+<div class="workflow-page"><div class="article-table-wrap" role="region" aria-label="Dostupnost Skydive podle licence" tabindex="0">
+<table class="article-table">
+<caption>Dostupnost v Česku podle OpenAI, kontrola 20. prosince 2026</caption>
+<thead><tr><th scope="col">Tarif nebo licence</th><th scope="col">Stav v Česku</th></tr></thead>
+<tbody>
+<tr><th scope="row">ChatGPT Plus</th><td>Česko není zahrnuto do vánoční nabídky pro Plus.</td></tr>
+<tr><th scope="row">ChatGPT Pro</th><td>Česko spadá do aktuální výjimky pro Evropský hospodářský prostor.</td></tr>
+<tr><th scope="row">Business Standard</th><td>Způsobilí uživatelé mají dočasný přístup v rámci postupně zaváděné vánoční nabídky.</td></tr>
+<tr><th scope="row">Business Premium</th><td>Skydive je součástí licence i v Česku. Využití se započítává do společného limitu s ChatGPT Work a Codexem.</td></tr>
+</tbody>
+</table>
+</div></div>
+<p class="article-prompt"><strong>Vánoční nabídka pro Business Standard.</strong> Až 60 minut týdně při výchozí rychlosti, odděleně od běžného limitu Codexu. První týden začíná prvním použitím a obnovuje se po sedmi dnech, pokud ještě běží akce. Ta končí <time datetime="2027-01-02T19:00:00+01:00"><strong>2. ledna 2027 v 19.00 českého času</strong></time>, i kdyby vám zbývaly minuty. <a href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo">Podmínky nabídky</a>.</p>
+<p>Běžný provoz Business Premium je jiný: OpenAI uvádí orientačně až pět hodin týdně při výchozí rychlosti, pokud byste na Skydive vynaložili celou sdílenou týdenní kapacitu. Není to dalších pět hodin vedle Work a Codexu. Do využití se počítá i naslouchání na pozadí. Podle nastavení pracovního prostoru může po vyčerpání pokračovat čerpání dostupných kreditů. <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">Nápověda k běžným limitům</a>.</p>
+<p>Jestli volbu nevidíte, zkontrolujte účet a licenci, aktualizujte aplikaci a úplně ji ukončete a znovu spusťte. Skydive hledejte dole vedle profilu. Ve škole si dostupnost a nastavení ověřte před hodinou.</p>
+
+<h2>Co bychom před první ukázkou zavřeli</h2>
+<p>Bakaláře, školní e-mail i rozpracované hodnocení žáků. Vypnuli bychom také oznámení, aby se uprostřed ukázky neobjevila zpráva se jménem žáka. Pro první pokus stačí kopie souboru se smyšlenými daty, vypnutý mikrofon a pokyn napsaný do pole. Ověřte školní pravidla pro sdílení obrazovky.</p>
+<p>Pokyn „nikam neklikej“ není technické omezení oprávnění. Ukázku proto sledujte. Tlačítko <strong>Zastavit</strong> ukončí aktuální úlohu, zatímco zásah vlastní myší může práci jen přerušit. Než žáci dostanou druhou tabulku, relaci ukončete, nestačí ji schovat. <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">Nápověda k ovládání Skydive</a>.</p>
+<p>Až se k vlastnímu testu dostaneme, začneme tou nejkratší částí pokynu. <strong>„Pak počkej.“</strong> Právě v té chvíli má totiž dostat prostor žák.</p>
+
+<h2>Zdroje a ukázka</h2>
+<ul>
+<li><a href="https://openai.com/index/meet-skydive/">OpenAI: představení Skydive z 14. prosince 2026 a aktualizace pro Windows z 18. prosince</a>.</li>
+<li><a href="https://www.youtube.com/watch?v=suIHOhNhgao">Oficiální video OpenAI s praktickými ukázkami</a>. Nejde o náš test.</li>
+<li><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">OpenAI Help Center: ovládání, dostupnost a limity na Macu a ve Windows</a>.</li>
+<li><a href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo">OpenAI Help Center: podmínky vánoční nabídky</a>.</li>
+</ul>

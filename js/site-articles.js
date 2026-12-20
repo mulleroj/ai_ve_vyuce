@@ -5,6 +5,30 @@
  */
 window.siteArticles = [
 {
+  "href": "skydive-chatgpt-ve-vyuce.html",
+  "title": "Skydive v ChatGPT. Kdy má AI přestat klikat?",
+  "summary": "Žák ví, jaký graf potřebuje, ale nemůže najít správné tlačítko. Skydive mu ho může ukázat. Na příkladu z hodiny s elektrikáři navrhujeme, jak ověřit, co pak zvládne sám.",
+  "category": "Novinka",
+  "date": "2026-12-20",
+  "dateLabel": "20. prosince 2026",
+  "icon": "🖱️",
+  "tags": [
+    "ChatGPT",
+    "Skydive",
+    "Práce s grafem"
+  ],
+  "platforms": [
+    "chatgpt"
+  ],
+  "badgeClass": "badge-green",
+  "image": "images/skydive-chatgpt-ve-vyuce-hero-v3.webp",
+  "imageAlt": "Na monitoru je hlasový pokyn k vytvoření bodového grafu, dva vybrané sloupce dat a kurzor u volby grafu.",
+  "homeImage": "images/skydive-chatgpt-ve-vyuce-hero-v3.webp",
+  "homeImageAlt": "Na monitoru je hlasový pokyn k vytvoření bodového grafu, dva vybrané sloupce dat a kurzor u volby grafu.",
+  "imageCredit": "Ilustrace vytvořená pomocí AI",
+  "contentType": "magazine"
+},
+{
   "href": "chatgpt-hlasem-s-kamerou.html",
   "title": "ChatGPT hlasem s kamerou: ukážete a zeptáte se",
   "summary": "Jak v mobilním ChatGPT ukázat pracovní list, model nebo graf a zeptat se nahlas. Tři krátké zkoušky pro učitele a pravidla bezpečného použití.",

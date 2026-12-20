@@ -19,7 +19,7 @@ function generate(file, html) {
   if (matches.length > 1) throw Error(`${file}: multiple footers; manual review required`);
   let result = matches.length ? html.replace(matches[0], footer(file)) : html.replace(/<script\b[^>]*src="[^"]*js\/site-footer\.js[^>]*>/i, footer(file) + eol + '$&');
   if (!result.includes(footer(file))) throw Error(`${file}: footer insertion failed`);
-  const link = '<link rel="stylesheet" href="' + (prefix(file) === '.' ? '' : prefix(file) + '/') + 'css/site-footer.css?v=20261120-8q7a">';
+  const link = '<link rel="stylesheet" href="' + (prefix(file) === '.' ? '' : prefix(file) + '/') + 'css/site-footer.css?v=20261220-social">';
   const oldLink = /<link\b[^>]*href="[^"]*css\/site-footer\.css[^>]*>/gi;
   if (oldLink.test(result)) return result.replace(oldLink, link);
   return result.replace(/<\/head>/i, '  ' + link + eol + '</head>');

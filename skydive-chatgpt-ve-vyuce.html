@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skydive v ChatGPT. Kdy má AI přestat klikat? | AI ve výuce | AI ve Výuce</title>
+  <meta name="description" content="Žák ví, jaký graf potřebuje, ale nemůže najít správné tlačítko. Skydive mu ho může ukázat. Na příkladu z hodiny s elektrikáři navrhujeme, jak ověřit, co pak zvládne sám." />
+  <meta property="article:published_time" content="2026-12-20" />
+  <link rel="canonical" href="https://ai-ve-vyuce.netlify.app/skydive-chatgpt-ve-vyuce" />
+  <meta property="og:title" content="Skydive v ChatGPT. Kdy má AI přestat klikat? | AI ve výuce | AI ve Výuce" />
+  <meta property="og:description" content="Žák ví, jaký graf potřebuje, ale nemůže najít správné tlačítko. Skydive mu ho může ukázat. Na příkladu z hodiny s elektrikáři navrhujeme, jak ověřit, co pak zvládne sám." />
+  <meta property="og:url" content="https://ai-ve-vyuce.netlify.app/skydive-chatgpt-ve-vyuce" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:image" content="https://ai-ve-vyuce.netlify.app/images/skydive-chatgpt-ve-vyuce-hero-v3.webp" />
+  <meta property="og:image:alt" content="Na monitoru je hlasový pokyn k vytvoření bodového grafu, dva vybrané sloupce dat a kurzor u volby grafu." />
+  <link rel="stylesheet" href="css/magazine-article.css?v=20261114-magazine-shared-v2" />
+  <link rel="stylesheet" href="css/article-content-navigation.css" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64x64.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=robot-20261103" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png?v=robot-20261103" />
+  <link rel="shortcut icon" href="/favicon.ico?v=robot-20261103" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=robot-20261103" />
+<link rel="stylesheet" href="css/site-navigation.css?v=20261207-menu">
+  <link rel="stylesheet" href="css/site-footer.css?v=20261220-social">
+</head>
+<body class="magazine-article-page site-navigation-enabled">
+  <a class="skip-link" href="#main-content">Přeskočit na obsah</a>
+  <header class="site-header" data-site-header id="top">
+  <nav class="global-nav" aria-label="Hlavní navigace">
+    <a class="global-brand" href="index.html" aria-label="AI ve výuce – domů">
+      <img src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="">
+      <span><strong>AI ve výuce</strong><small>INSPIRACE · NÁSTROJE · PRAXE PRO UČITELE</small></span>
+    </a>
+    <button class="global-menu-toggle" type="button" aria-expanded="false" aria-controls="global-menu" aria-label="Otevřít navigaci">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="global-menu" id="global-menu" data-site-navigation>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Začít bezpečně</summary>
+        <div class="global-area-panel">
+          <a href="bezpecny-zacatek-s-ai.html">První kroky s AI</a>
+          <a href="ai-novinka-pravidla-ve-skole.html">Pravidla AI ve škole</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Připravit hodinu</summary>
+        <div class="global-area-panel">
+          <a href="ai-navody.html#rychle-podle-vysledku">Rychle podle výsledku</a>
+          <a href="ai.html#workflow">Pracovní postupy (workflow)</a>
+          <a href="ai-navody.html#navody-k-nastrojum">Návody k nástrojům</a>
+          <a href="prompty.html">Hotové prompty</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Aktivity a předměty</summary>
+        <div class="global-area-panel">
+          <a href="aktivity.html">Výukové aktivity</a>
+          <a href="anglictina.html">Angličtina</a>
+          <a href="cestina.html">Čeština</a>
+          <a href="dejepis.html">Dějepis</a>
+          <a href="matematika.html">Matematika</a>
+          <a href="prirodoveda.html">Přírodní vědy</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Nástroje pro učitele</summary>
+        <div class="global-area-panel">
+          <a href="asistenti.html#vyber-nastroje">Vybrat nástroj podle názvu či úkolu</a>
+          <a href="katalog-asistenti.html">Hotoví pomocníci a skilly</a>
+          <a href="gemini-notebook.html">Gemini Notebook: práce se zdroji</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Tvorba webů a agenti</summary>
+        <div class="global-area-panel">
+          <a href="vibe-coding.html">Weby a aplikace s AI</a>
+          <a href="ai-agenti.html">AI agenti a automatizace</a>
+        </div>
+      </details>
+      <details class="global-area" name="site-navigation-area">
+        <summary>Články a novinky</summary>
+        <div class="global-area-panel">
+          <a href="ai.html">Všechny články</a>
+          <a href="ai-novinky.html">Novinky</a>
+          <a href="filozofovani-s-ai.html">Filozofování s AI</a>
+        </div>
+      </details>
+    </div>
+    <details class="global-search">
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        <span>Hledat články</span>
+      </summary>
+      <form class="global-search-form" role="search" action="ai.html" method="get">
+        <label class="global-visually-hidden" for="global-search-query">Hledat články</label>
+        <input id="global-search-query" name="q" type="search" placeholder="Hledat články…" required>
+        <button type="submit">Hledat</button>
+      </form>
+    </details>
+  </nav>
+</header>
+  <header class="magazine-article-hero">
+  <div class="magazine-hero-inner">
+    <nav class="magazine-breadcrumb" aria-label="Drobečková navigace"><a href="index.html">Domů</a><span aria-hidden="true">/</span><a href="ai-novinky.html">Články a novinky</a><span aria-hidden="true">/</span><span aria-current="page">Skydive v ChatGPT</span></nav>
+    <div class="workflow-hero magazine-hero">
+      <div class="magazine-hero-copy">
+        <div class="workflow-eyebrow magazine-category">AI ve vzdělávání · Novinka</div>
+        <h1>Skydive v ChatGPT. Kdy má AI přestat klikat?</h1>
+        <p class="workflow-hero-lead">Žák ví, jaký graf potřebuje, ale nemůže najít správné tlačítko. Skydive mu ho může ukázat. Na příkladu z hodiny s elektrikáři navrhujeme, jak ověřit, co pak zvládne sám.</p>
+        <div class="workflow-meta"><span><time datetime="2026-12-20">20. prosince 2026</time></span><span>ChatGPT</span><span>macOS a Windows</span></div>
+
+      </div>
+      <figure class="philosophy-hero-cover"><a href="images/skydive-chatgpt-ve-vyuce-hero-v3.webp" aria-label="Otevřít úvodní ilustraci v plné velikosti"><img class="philosophy-cover-image" src="images/skydive-chatgpt-ve-vyuce-hero-v3.webp" width="1672" height="941" alt="Na monitoru je hlasový pokyn k vytvoření bodového grafu, dva vybrané sloupce dat a kurzor u volby grafu." fetchpriority="high" decoding="async" /></a><figcaption>Ilustrační vizualizace vytvořená pomocí AI. Ukazuje výběr bodového grafu po hlasovém pokynu, nikoli skutečné rozhraní Skydive ani náš test.</figcaption></figure>
+    </div>
+  </div>
+</header>
+
+  <main id="main-content" class="magazine-main">
+    <div class="magazine-reading-grid article-content-layout">
+      <details class="article-content-navigation" open>
+  <summary>V tomto článku</summary>
+  <nav aria-label="Obsah článku">
+    <ol><li><a href="#kdyz-se-navod-podiva-na-vasi-obrazovku">Když se návod podívá na vaši obrazovku</a></li><li><a href="#jeden-pokus-do-hodiny-s-elektrikari">Jeden pokus do hodiny s elektrikáři</a></li><li><a href="#kdo-si-muze-skydive-v-cesku-vyzkouset">Kdo si může Skydive v Česku vyzkoušet?</a></li><li><a href="#co-bychom-pred-prvni-ukazkou-zavreli">Co bychom před první ukázkou zavřeli</a></li><li><a href="#zdroje-a-ukazka">Zdroje a ukázka</a></li></ol>
+  </nav>
+</details>
+
+      <article class="workflow-article" id="skydive-chatgpt-ve-vyuce">
+
+        <div class="article-content"><p><a href="https://www.youtube.com/watch?v=suIHOhNhgao">Podívejte se, jak Skydive pracuje v oficiální ukázce OpenAI.</a></p>
+<p>„Paní učitelko, já tam to tlačítko nemám.“ Kdo někdy vysvětloval práci v počítačové učebně, nejspíš tu větu zná. Přijdete k žákovi a zjistíte, že má otevřenou jinou kartu, užší okno nebo trochu jinou verzi programu. Stačí ukázat prstem. Jenže na druhém konci učebny už se hlásí další tři.</p>
+
+<p><strong>Skydive jsme zatím sami nevyzkoušeli. V době přípravy článku ho na našem účtu nemáme zpřístupněný.</strong> Vycházíme z dokumentace a ukázek OpenAI. Příklad z hodiny je návrh k ověření, nikoli zpráva o tom, co už ve třídě fungovalo.</p>
+
+<h2 id="kdyz-se-navod-podiva-na-vasi-obrazovku" tabindex="-1">Když se návod podívá na vaši obrazovku</h2>
+<p>OpenAI představila Skydive 14. prosince 2026 pro Mac. Dne 18. prosince oznámila dostupnost také pro Windows. Funkce je součástí desktopové aplikace ChatGPT. S příslušnými oprávněními vidí vaši obrazovku a může na ní označit ovládací prvek. Dokáže také klikat a psát v aplikacích. Pokyny lze psát nebo říkat nahlas. <a href="https://openai.com/index/meet-skydive/">Oznámení OpenAI</a>.</p>
+<p>Při přípravě hodiny může učiteli pomoci pokyn „Přesuň legendu pod graf“. Když se ale žák učí s grafem pracovat, dává větší smysl požádat o nápovědu: „Ukaž mi, kde změním umístění legendy. Kliknu sám.“ Nehodnotíme totiž to, jak rychle nástroj graf upraví, ale co příště zvládne žák.</p>
+
+<h2 id="jeden-pokus-do-hodiny-s-elektrikari" tabindex="-1">Jeden pokus do hodiny s elektrikáři</h2>
+<p>Na učitelském počítači bychom v Excelu otevřeli cvičnou tabulku se smyšlenými dvojicemi hodnot napětí a proudu. Úkolem je vytvořit <strong>bodový graf závislosti proudu na napětí</strong>. Než kdokoli sáhne na myš, žáci rozhodnou, která veličina patří na vodorovnou osu, a vysvětlí proč. Teprve když se zaseknou v nabídce programu, ukázali bychom jim jednu nápovědu na učitelském počítači.</p>
+<section class="prompt-card" aria-label="Ukázkový pokyn">
+  <div class="prompt-card-header"><span class="tool-guide-callout-label">NÁVRH K OVĚŘENÍ</span><button class="prompt-copy-button" type="button" data-copy-label="Kopírovat pokyn" data-copy-prompt="skydive-ukaz-kam" aria-describedby="skydive-copy-feedback">Kopírovat pokyn</button></div>
+  <pre class="prompt-body" id="skydive-ukaz-kam" tabindex="0">Pouze mi napovídej. Nikam neklikej a nic v souboru neměň. Ukaž mi na obrazovce, kde najdu nabídku bodových grafů. Pak počkej.</pre>
+  <span class="prompt-copy-feedback" id="skydive-copy-feedback" aria-live="polite"></span>
+</section>
+<p>Na učitelském počítači bychom ověřili dvě věci: zda Skydive správně najde bodové grafy v českém Excelu a zda opravdu nepřevezme ovládání. Pokyn sám o sobě nezaručuje ani jedno.</p>
+<p>Potom bychom Skydive ukončili a žákům dali <strong>druhou tabulku s prohozenými sloupci</strong>. Každý samostatně, bez AI, vytvoří graf a ukáže, podle čeho poznal, že Excel přiřadil napětí na osu x a proud na osu y. Učitel zkontroluje nejen popisky os, ale i přiřazení zdrojových hodnot v datové řadě. Právě druhý graf řekne o porozumění víc než rychlost, s jakou vznikl první.</p>
+
+<h2 id="kdo-si-muze-skydive-v-cesku-vyzkouset" tabindex="-1">Kdo si může Skydive v Česku vyzkoušet?</h2>
+<p>Rozhoduje konkrétní účet nebo pracovní prostor. Na Macu OpenAI uvádí macOS 26 a novější; na Windows použijte aktuální desktopovou aplikaci ChatGPT. Možnosti ověřené v dokumentaci neznamenají, že už se tlačítko Skydive objeví v každém způsobilém účtu.</p>
+<div class="workflow-page"><div class="article-table-wrap" role="region" aria-label="Dostupnost Skydive podle licence" tabindex="0">
+<table class="article-table">
+<caption>Dostupnost v Česku podle OpenAI, kontrola 20. prosince 2026</caption>
+<thead><tr><th scope="col">Tarif nebo licence</th><th scope="col">Stav v Česku</th></tr></thead>
+<tbody>
+<tr><th scope="row">ChatGPT Plus</th><td>Česko není zahrnuto do vánoční nabídky pro Plus.</td></tr>
+<tr><th scope="row">ChatGPT Pro</th><td>Česko spadá do aktuální výjimky pro Evropský hospodářský prostor.</td></tr>
+<tr><th scope="row">Business Standard</th><td>Způsobilí uživatelé mají dočasný přístup v rámci postupně zaváděné vánoční nabídky.</td></tr>
+<tr><th scope="row">Business Premium</th><td>Skydive je součástí licence i v Česku. Využití se započítává do společného limitu s ChatGPT Work a Codexem.</td></tr>
+</tbody>
+</table>
+</div></div>
+<p class="article-prompt"><strong>Vánoční nabídka pro Business Standard.</strong> Až 60 minut týdně při výchozí rychlosti, odděleně od běžného limitu Codexu. První týden začíná prvním použitím a obnovuje se po sedmi dnech, pokud ještě běží akce. Ta končí <time datetime="2027-01-02T19:00:00+01:00"><strong>2. ledna 2027 v 19.00 českého času</strong></time>, i kdyby vám zbývaly minuty. <a href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo">Podmínky nabídky</a>.</p>
+<p>Běžný provoz Business Premium je jiný: OpenAI uvádí orientačně až pět hodin týdně při výchozí rychlosti, pokud byste na Skydive vynaložili celou sdílenou týdenní kapacitu. Není to dalších pět hodin vedle Work a Codexu. Do využití se počítá i naslouchání na pozadí. Podle nastavení pracovního prostoru může po vyčerpání pokračovat čerpání dostupných kreditů. <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">Nápověda k běžným limitům</a>.</p>
+<p>Jestli volbu nevidíte, zkontrolujte účet a licenci, aktualizujte aplikaci a úplně ji ukončete a znovu spusťte. Skydive hledejte dole vedle profilu. Ve škole si dostupnost a nastavení ověřte před hodinou.</p>
+
+<h2 id="co-bychom-pred-prvni-ukazkou-zavreli" tabindex="-1">Co bychom před první ukázkou zavřeli</h2>
+<p>Bakaláře, školní e-mail i rozpracované hodnocení žáků. Vypnuli bychom také oznámení, aby se uprostřed ukázky neobjevila zpráva se jménem žáka. Pro první pokus stačí kopie souboru se smyšlenými daty, vypnutý mikrofon a pokyn napsaný do pole. Ověřte školní pravidla pro sdílení obrazovky.</p>
+<p>Pokyn „nikam neklikej“ není technické omezení oprávnění. Ukázku proto sledujte. Tlačítko <strong>Zastavit</strong> ukončí aktuální úlohu, zatímco zásah vlastní myší může práci jen přerušit. Než žáci dostanou druhou tabulku, relaci ukončete, nestačí ji schovat. <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">Nápověda k ovládání Skydive</a>.</p>
+<p>Až se k vlastnímu testu dostaneme, začneme tou nejkratší částí pokynu. <strong>„Pak počkej.“</strong> Právě v té chvíli má totiž dostat prostor žák.</p>
+
+<h2 id="zdroje-a-ukazka" tabindex="-1">Zdroje a ukázka</h2>
+<ul>
+<li><a href="https://openai.com/index/meet-skydive/">OpenAI: představení Skydive z 14. prosince 2026 a aktualizace pro Windows z 18. prosince</a>.</li>
+<li><a href="https://www.youtube.com/watch?v=suIHOhNhgao">Oficiální video OpenAI s praktickými ukázkami</a>. Nejde o náš test.</li>
+<li><a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">OpenAI Help Center: ovládání, dostupnost a limity na Macu a ve Windows</a>.</li>
+<li><a href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo">OpenAI Help Center: podmínky vánoční nabídky</a>.</li>
+</ul>
+</div>
+        <div class="magazine-back-to-top-wrap">
+  <a class="magazine-back-to-top" href="#top">↑ Zpět nahoru</a>
+</div>
+
+      </article>
+    </div>
+    <section class="workflow-related" aria-labelledby="skydive-chatgpt-ve-vyuce-related">
+  <div class="workflow-related-heading">
+    <div><span class="workflow-article-kicker">SOUVISÍ</span><h2 id="skydive-chatgpt-ve-vyuce-related">Související články a rozcestníky</h2></div>
+    <p></p>
+  </div>
+  <div class="workflow-related-grid"><a class="workflow-related-card" href="ai-agenti.html"><span class="workflow-card-number">→</span><h3>AI agenti a automatizace</h3><p>Co odlišuje nápovědu od práce svěřené agentovi.</p></a>
+<a class="workflow-related-card" href="chatgpt-pro-ucitele.html"><span class="workflow-card-number">→</span><h3>ChatGPT pro učitele</h3><p>Návody a novinky ke konkrétním funkcím.</p></a>
+<a class="workflow-related-card" href="co-zak-zvladne-bez-ai.html"><span class="workflow-card-number">→</span><h3>Co žák zvládne bez AI?</h3><p>Tři krátké kontroly učení na příkladu ze SOŠ.</p></a></div>
+</section>
+
+  </main>
+  <footer class="site-footer-unified" data-site-footer="v1"><div class="footer-inner"><a class="brand" href="index.html"><img class="brand-symbol" src="images/ai-assistant-book-logo.png?v=robot-20261103" width="512" height="491" alt="" /><span class="brand-copy"><strong>AI ve výuce</strong><small>Inspirace · nástroje · praxe pro učitele</small></span></a><p>Moderní průvodce světem AI pro české učitele.</p><div class="footer-link-group"><div class="footer-links"><a href="ai-navody.html">Návody</a><a href="prompty.html">Prompty</a><a href="aktivity.html">Aktivity</a><a href="asistenti.html">AI nástroje</a></div><div class="footer-links footer-social"><span>Sledujte nás:</span> <a href="https://www.facebook.com/aivevyuce">Facebook</a> <span aria-hidden="true">·</span> <a href="https://www.instagram.com/aivevyuce/">Instagram</a></div></div><small>© 2026 AI ve výuce</small></div><span class="site-footer-mark" data-site-footer-mark role="note">AI + 👤 | HUMAN IN THE LOOP</span></footer>
+
+  <script src="js/main.js?v=20261102-magazine-shared-v1" defer></script>
+  <script src="js/site-footer.js?v=20260927-human-loop" defer></script>
+  <script src="js/article-content-navigation.js?v=20261114-shared-content-v1" defer></script>
+  <script src="js/tool-guide.js" defer></script>
+<script src="js/site-navigation.js?v=20261207-menu" defer></script>
+</body>
+</html>
