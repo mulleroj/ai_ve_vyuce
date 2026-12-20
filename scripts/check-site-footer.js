@@ -19,6 +19,7 @@ assert.ok(publicFiles.has(verificationFile), 'Google verification file missing f
 
 const readPage = (file) => fs.readFileSync(path.join(root, source[file] ?? file), 'utf8');
 const readAttribute = (tag, name) => tag.match(new RegExp('\\s' + name + '\\s*=\\s*(["\'])(.*?)\\1', 'i'))?.[2];
+const socialLinks = ['https://www.facebook.com/aivevyuce', 'https://www.instagram.com/aivevyuce/'];
 const URLPath = (url) => url.split(/[?#]/, 1)[0];
 
 for (const asset of ['css/site-footer.css', 'js/site-footer.js']) {
@@ -61,7 +62,10 @@ for (const file of pages) {
         assert.deepEqual(scripts, [footerScript], file + ': expected one shared footer script');
     }
 
+    const externalLinks = [...activeFooter.matchAll(/\shref="(https:[^"]+)"/g)].map(([, url]) => url);
+    assert.deepEqual(externalLinks, socialLinks, file + ': expected exactly the two direct social links');
     for (const [, url] of activeFooter.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
+        if (socialLinks.includes(url)) continue;
         const target = path.posix.normalize(path.posix.join(directory, URLPath(url)));
         assert.ok(publicFiles.has(target) && fs.statSync(path.join(root, source[target] ?? target)).isFile(),
             file + ': missing public footer target ' + target);

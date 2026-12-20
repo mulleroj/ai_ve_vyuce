@@ -1,5 +1,69 @@
 [
   {
+    "file": "skydive-chatgpt-ve-vyuce.html",
+    "bodySource": "content/magazine/skydive-chatgpt-ve-vyuce.body",
+    "articleId": "skydive-chatgpt-ve-vyuce",
+    "canonical": "https://ai-ve-vyuce.netlify.app/skydive-chatgpt-ve-vyuce",
+    "seo": {
+      "title": "Skydive v ChatGPT. Kdy má AI přestat klikat? | AI ve výuce",
+      "description": "Žák ví, jaký graf potřebuje, ale nemůže najít správné tlačítko. Skydive mu ho může ukázat. Na příkladu z hodiny s elektrikáři navrhujeme, jak ověřit, co pak zvládne sám.",
+      "ogImage": "https://ai-ve-vyuce.netlify.app/images/skydive-chatgpt-ve-vyuce-hero-v3.webp",
+      "ogImageAlt": "Na monitoru je hlasový pokyn k vytvoření bodového grafu, dva vybrané sloupce dat a kurzor u volby grafu."
+    },
+    "breadcrumbs": [
+      {
+        "label": "Domů",
+        "href": "index.html"
+      },
+      {
+        "label": "Články a novinky",
+        "href": "ai-novinky.html"
+      },
+      {
+        "label": "Skydive v ChatGPT",
+        "current": true
+      }
+    ],
+    "eyebrow": "AI ve vzdělávání · Novinka",
+    "heroTitleHtml": "<h1>Skydive v ChatGPT. Kdy má AI přestat klikat?</h1>",
+    "heroLead": "Žák ví, jaký graf potřebuje, ale nemůže najít správné tlačítko. Skydive mu ho může ukázat. Na příkladu z hodiny s elektrikáři navrhujeme, jak ověřit, co pak zvládne sám.",
+    "showIntro": false,
+    "metaLabels": [
+      "ChatGPT",
+      "macOS a Windows"
+    ],
+    "heroImage": {
+      "href": "images/skydive-chatgpt-ve-vyuce-hero-v3.webp",
+      "src": "images/skydive-chatgpt-ve-vyuce-hero-v3.webp",
+      "alt": "Na monitoru je hlasový pokyn k vytvoření bodového grafu, dva vybrané sloupce dat a kurzor u volby grafu.",
+      "caption": "Ilustrační vizualizace vytvořená pomocí AI. Ukazuje výběr bodového grafu po hlasovém pokynu, nikoli skutečné rozhraní Skydive ani náš test.",
+      "width": 1672,
+      "height": 941,
+      "label": "Otevřít úvodní ilustraci v plné velikosti"
+    },
+    "relatedHeading": "Související články a rozcestníky",
+    "related": [
+      {
+        "href": "ai-agenti.html",
+        "title": "AI agenti a automatizace",
+        "summary": "Co odlišuje nápovědu od práce svěřené agentovi."
+      },
+      {
+        "href": "chatgpt-pro-ucitele.html",
+        "title": "ChatGPT pro učitele",
+        "summary": "Návody a novinky ke konkrétním funkcím."
+      },
+      {
+        "href": "co-zak-zvladne-bez-ai.html",
+        "title": "Co žák zvládne bez AI?",
+        "summary": "Tři krátké kontroly učení na příkladu ze SOŠ."
+      }
+    ],
+    "articleScripts": [
+      "js/tool-guide.js"
+    ]
+  },
+  {
     "file": "chatgpt-hlasem-s-kamerou.html",
     "bodySource": "content/magazine/chatgpt-hlasem-s-kamerou.body",
     "articleId": "chatgpt-hlasem-s-kamerou",
