@@ -1,0 +1,42 @@
+<p>Na stole leží pracovní list s grafem. Místo popisování os a hodnot namíříte telefon na list a zeptáte se nahlas: „Co ten graf ukazuje?“ Pak si odpověď porovnáte s originálem. Právě střídání otázek a pohledů na různé části podkladu je na hlasu s kamerou pro učitele zajímavé.</p>
+
+<h2>Co se změnilo 18. prosince</h2>
+<p>ChatGPT už dříve uměl sdílet kameru při hlasovém rozhovoru. Novinkou ohlášenou 18. prosince 2026 je model <strong>GPT‑Live‑1.2</strong>, který dokáže průběžně zpracovávat zvuk i obraz také během vlastní odpovědi. Může tak reagovat i na změnu záběru. Při sdílení obrazovky místo kamery reaguje na to, co ukazujete na displeji. Samotné sdílení v tomto návodu neznamená, že ChatGPT ovládá telefon.</p>
+<p>Podle aktuální nápovědy OpenAI se kamera a sdílení obrazovky postupně zpřístupňují v aplikaci ChatGPT pro iPhone a Android. Plus a Pro tyto možnosti zahrnují; Free a Go nabízejí hlas bez živého videa. V Business a dalších způsobilých pracovních prostorech záleží také na oprávněních. Placený nebo školní účet tedy sám o sobě nezaručuje dostupnost. U některých uživatelů může při sdílení zatím běžet starší Advanced Voice. Dostupnost v konkrétním českém školním účtu jsme neověřovali.</p>
+
+<h2>Jak zapnout kameru</h2>
+<ol>
+  <li>Aktualizujte aplikaci ChatGPT v telefonu a otevřete hlasový rozhovor. Při prvním použití může aplikace požádat o přístup k mikrofonu.</li>
+  <li>Klepněte na ovládání kamery, případně na <strong>+ → Živé video</strong> podle verze aplikace. Je-li třeba, povolte přístup ke kameře. Namiřte ji pouze na vlastní nebo fiktivní podklad bez osobních údajů.</li>
+  <li>Chcete-li ukázat obrazovku, nejdřív zavřete vše, co nechcete sdílet. V hlasovém rozhovoru zvolte <strong>+ → Sdílet obrazovku</strong> a potvrďte volbu podle pokynů telefonu. Po práci sdílení vypněte.</li>
+</ol>
+<p>Pokud volbu nevidíte, zkontrolujte verzi aplikace, typ účtu a oprávnění pracovního prostoru. Hlas bez kamery je dostupný i jinde, ale tento postup pro sdílení kamery a obrazovky se týká mobilní aplikace.</p>
+
+<h2>Tři testy, které stojí za vyzkoušení</h2>
+<figure class="article-figure article-figure-infographic">
+  <img src="images/chatgpt-hlas-kamera-tri-ukazky.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Tři typy podkladů pro zkoušku: pracovní list, model nebo pokus, graf nebo schéma. Kamera na materiál, ne na žáky.">
+  <figcaption>Ilustrace AI ve výuce vytvořená pomocí AI. <a href="images/chatgpt-hlas-kamera-tri-ukazky.webp">Otevřít grafiku v plné velikosti</a></figcaption>
+</figure>
+<h3>1. Pracovní list zblízka</h3>
+<p>Ukažte jeden úkol a řekněte: „Přečti přesně zadání. Pak se mě zeptej na první krok, ale neprozrazuj řešení.“ Porovnejte přečtené zadání s originálem. Zkontrolujte hlavně čísla, indexy a drobné písmo a sledujte, jestli první otázka opravdu neprozrazuje řešení.</p>
+<h3>2. Model nebo pokus</h3>
+<p>Ukažte jednoduchý neelektrický model, třeba pružinu mezi dvěma deskami. Řekněte: „Popiš, co skutečně vidíš. Pokud si něčím nejsi jistý, řekni to. Pak se mě zeptej, co zkusím pozorovat dál.“ Ověřte, že model nepřidal předmět nebo změnu, které v záběru nejsou. Odpověď není kontrola bezpečnosti pokusu ani zapojení.</p>
+<h3>3. Mapa, graf nebo schéma</h3>
+<p>Řekněte: „Vysvětli mi, co graf ukazuje, a polož mi dvě kontrolní otázky pro středoškoláky.“ Porovnejte odpověď s osami, jednotkami a hodnotami v grafu. Zkuste stejný dotaz nad ostrou fotkou a porovnejte, který postup je u vašeho podkladu praktičtější a přesnější.</p>
+
+<h2>Hranice pro třídu</h2>
+<ul>
+  <li><strong>Kamera na materiál, ne na žáky.</strong> Nezabírejte obličeje, jména, známky ani vyplněné žákovské práce s osobními údaji. Obraz při sdílení aplikace zpracovává; před školním použitím zkontrolujte pravidla školy a podmínky účtu.</li>
+  <li>Držte telefon klidně a blízko. Pokud model přehlédne detail nebo popíše něco, co nevidíte, zkuste ostrou fotografii nebo přepište důležitou hodnotu jako text.</li>
+  <li>Berte odpověď jako podnět k vlastní kontrole, nikoli jako potvrzení správnosti učiva nebo bezpečnosti práce.</li>
+</ul>
+
+<h2>Kdy má živý obraz smysl</h2>
+<p>Zkuste ho mimo třídu ve chvíli, kdy se potřebujete ptát za pochodu: například při otáčení modelu nebo procházení různých částí schématu. U drobného písma a přesných čísel mějte po ruce originál nebo ostrou fotku. Tři uvedené zkoušky jsou doporučení pro první pokus učitele, ne doložené výsledky ze třídy.</p>
+
+<h2>Zdroje a ověření</h2>
+<p>Oficiální dokumentaci jsme zkontrolovali <time datetime="2026-12-20">20. prosince 2026</time>. Funkci jsme pro tento článek nezkoušeli ve výuce ani na konkrétním školním účtu.</p>
+<ul>
+  <li><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI: představení GPT‑Live‑1.2 (18. prosince 2026)</a>.</li>
+  <li><a href="https://help.openai.com/en/articles/20001274-chatgpt-voice">OpenAI Help Center: ChatGPT Voice (plány, mobilní ovládání a omezení)</a>.</li>
+</ul>
