@@ -1,5 +1,66 @@
 [
   {
+    "file": "chatgpt-hlasem-s-kamerou.html",
+    "bodySource": "content/magazine/chatgpt-hlasem-s-kamerou.body",
+    "articleId": "chatgpt-hlasem-s-kamerou",
+    "canonical": "https://ai-ve-vyuce.netlify.app/chatgpt-hlasem-s-kamerou",
+    "seo": {
+      "title": "ChatGPT hlasem s kamerou: ukážete a zeptáte se | AI ve výuce",
+      "description": "Jak v mobilním ChatGPT ukázat pracovní list, model nebo graf a zeptat se nahlas. Tři krátké zkoušky pro učitele a pravidla bezpečného použití.",
+      "ogImage": "https://ai-ve-vyuce.netlify.app/images/chatgpt-hlas-kamera-hero-a-karty.webp",
+      "ogImageAlt": "Ruce učitele drží telefon nad pracovním listem se zeleným sloupcovým grafem v prázdné třídě."
+    },
+    "breadcrumbs": [
+      {
+        "label": "Domů",
+        "href": "index.html"
+      },
+      {
+        "label": "Články a novinky",
+        "href": "ai-novinky.html"
+      },
+      {
+        "label": "ChatGPT hlasem s kamerou",
+        "current": true
+      }
+    ],
+    "eyebrow": "AI ve vzdělávání · Novinka",
+    "heroTitleHtml": "<h1>ChatGPT hlasem s kamerou: ukážete a zeptáte se</h1>",
+    "heroLead": "Jak v mobilním ChatGPT ukázat pracovní list, model nebo graf a zeptat se nahlas. Tři krátké zkoušky pro učitele a pravidla bezpečného použití.",
+    "showIntro": false,
+    "metaLabels": [
+      "ChatGPT",
+      "iOS a Android"
+    ],
+    "heroImage": {
+      "href": "images/chatgpt-hlas-kamera-hero-a-karty.webp",
+      "src": "images/chatgpt-hlas-kamera-hero-a-karty.webp",
+      "alt": "Ruce učitele drží telefon nad pracovním listem se zeleným sloupcovým grafem v prázdné třídě.",
+      "caption": "Ilustrace AI ve výuce vytvořená pomocí AI; nejde o dokumentární fotografii ani snímek aplikace.",
+      "width": 1672,
+      "height": 941,
+      "label": "Otevřít úvodní ilustraci v plné velikosti"
+    },
+    "relatedHeading": "Související články a návody",
+    "related": [
+      {
+        "href": "chatgpt-pro-ucitele.html",
+        "title": "ChatGPT pro učitele",
+        "summary": "Návody a novinky ke konkrétním funkcím."
+      },
+      {
+        "href": "ai-ziva-hlasova-ai-ve-vyuce.html",
+        "title": "Živá hlasová AI ve výuce",
+        "summary": "Starší přehled práce s hlasem a konkrétní činnosti do hodin."
+      },
+      {
+        "href": "ai-navod-chatgpt-zacatek-bezpecne.html",
+        "title": "Jak bezpečně začít s ChatGPT",
+        "summary": "První použití a ochrana školních údajů."
+      }
+    ]
+  },
+  {
     "file": "nano-banana-3-pro-ucitele.html",
     "bodySource": "content/magazine/nano-banana-3-pro-ucitele.body",
     "articleId": "nano-banana-3-pro-ucitele",

@@ -5,6 +5,30 @@
  */
 window.siteArticles = [
 {
+  "href": "chatgpt-hlasem-s-kamerou.html",
+  "title": "ChatGPT hlasem s kamerou: ukážete a zeptáte se",
+  "summary": "Jak v mobilním ChatGPT ukázat pracovní list, model nebo graf a zeptat se nahlas. Tři krátké zkoušky pro učitele a pravidla bezpečného použití.",
+  "category": "Novinka",
+  "date": "2026-12-20",
+  "dateLabel": "20. prosince 2026",
+  "icon": "📷",
+  "tags": [
+    "ChatGPT",
+    "Hlasová AI",
+    "Živé video"
+  ],
+  "platforms": [
+    "chatgpt"
+  ],
+  "badgeClass": "badge-green",
+  "image": "images/chatgpt-hlas-kamera-hero-a-karty.webp",
+  "imageAlt": "Ruce učitele drží telefon nad pracovním listem se zeleným sloupcovým grafem v prázdné třídě.",
+  "homeImage": "images/chatgpt-hlas-kamera-hero-a-karty.webp",
+  "homeImageAlt": "Ruce učitele drží telefon nad pracovním listem se zeleným sloupcovým grafem v prázdné třídě.",
+  "imageCredit": "Ilustrace AI ve výuce",
+  "contentType": "magazine"
+},
+{
   "href": "gemini-reusable-styles-vyukove-infografiky.html",
   "title": "Vlastní styl v Gemini: jak vytvořit sérii výukových infografik",
   "summary": "Uložte si v Gemini vlastní vintage styl a vyvolejte ho přes @ i v novém chatu. Návod krok za krokem, čtyři ukázky a kontrola před výukou.",
