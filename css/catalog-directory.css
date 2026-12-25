@@ -74,3 +74,14 @@
 img[src$="/gemini-reusable-styles-vyukove-infografiky/nahled/tesla.webp"]{object-position:center 19%}
 
 .card-image-credit{display:block;color:#38584f;font-size:.74rem;line-height:1.35;margin:.35rem 0}
+
+/* Compact spacing only for the Safe start landing page. */
+.catalog-hero-safe-start{padding-block:30px 16px;gap:clamp(20px,3vw,42px)}
+.catalog-hero-safe-start + .guide-content > .starter-notes{margin-top:0;padding-top:22px}
+@media(max-width:900px){
+  .catalog-hero-safe-start{padding-block:26px 12px;gap:12px}
+}
+@media(max-width:620px){
+  .catalog-hero-safe-start{padding-block:23px 10px;gap:8px}
+  .catalog-hero-safe-start + .guide-content > .starter-notes{padding-top:18px}
+}
