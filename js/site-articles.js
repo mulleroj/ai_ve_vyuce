@@ -5,6 +5,34 @@
  */
 window.siteArticles = [
 {
+  "href": "gemini-notebook-immersive-audio.html",
+  "title": "Gemini Notebook: z učiva udělejte vlastní rozhlasový pořad",
+  "summary": "Immersive Audio přináší do zvukových přehledů více hlasů, hudbu, zvukové efekty a možnost zadat vlastní režii. S českým generátorem promptů pro učitele můžete přizpůsobit nahrávku předmětu, úrovni žáků i tomu, co se mají při poslechu naučit.",
+  "category": "Návod",
+  "date": "2026-12-25",
+  "dateLabel": "25. prosince 2026",
+  "icon": "🎧",
+  "tags": [
+    "Gemini Notebook",
+    "Immersive Audio",
+    "Poslech"
+  ],
+  "platforms": [
+    "gemini"
+  ],
+  "topics": [
+    "gemini-notebook"
+  ],
+  "directoryOrder": 14,
+  "badgeClass": "badge-green",
+  "contentType": "guide",
+  "image": "images/gemini-notebook-immersive-audio-hero.webp",
+  "imageAlt": "Učitelka ve třídě sedí u notebooku, mikrofonu, sluchátek a poznámek k výukovému pořadu.",
+  "homeImage": "images/gemini-notebook-immersive-audio-hero.webp",
+  "homeImageAlt": "Učitelka ve třídě sedí u notebooku, mikrofonu, sluchátek a poznámek k výukovému pořadu.",
+  "imageCredit": "Ilustrace AI ve výuce"
+},
+{
   "href": "skydive-chatgpt-ve-vyuce.html",
   "title": "Skydive v ChatGPT. Kdy má AI přestat klikat?",
   "summary": "Žák ví, jaký graf potřebuje, ale nemůže najít správné tlačítko. Skydive mu ho může ukázat. Na příkladu z hodiny s elektrikáři navrhujeme, jak ověřit, co pak zvládne sám.",
