@@ -85,3 +85,11 @@ img[src$="/gemini-reusable-styles-vyukove-infografiky/nahled/tesla.webp"]{object
   .catalog-hero-safe-start{padding-block:23px 10px;gap:8px}
   .catalog-hero-safe-start + .guide-content > .starter-notes{padding-top:18px}
 }
+
+/* Fit the portrait mascot only on the All articles landing page. */
+.catalog-hero-articles{padding-block:30px 20px}
+@media(min-width:901px){.catalog-hero-articles .catalog-hero-art img{width:100%;max-height:350px;object-fit:contain}}
+@media(max-width:900px){.catalog-hero-articles{padding-block:26px 14px}}
+@media(max-width:620px){.catalog-hero-articles{padding-block:23px 10px}}
+
+.catalog-hero-articles + .catalog-jump{margin-top:0}
