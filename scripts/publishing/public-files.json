@@ -74,6 +74,7 @@
     "asistenti/math-cermat.html",
     "asistenti/metodicky-asistent-gemini.html",
     "asistenti/od-chyby-k-dalsimu-ukolu.html",
+    "audio/gemini-notebook-immersive-audio-pilire-ceske-statnosti.mp3",
     "bezpecny-zacatek-s-ai.html",
     "cestina.html",
     "chatgpt-dot-pro-ucitele.html",
@@ -461,5 +462,11 @@
   ],
   "source": {
     "skills/english-teaching-materials/skill.md": "release-public/skills/english-teaching-materials/skill.md"
+  },
+  "joined": {
+    "audio/gemini-notebook-immersive-audio-pilire-ceske-statnosti.mp3": {
+      "parts": ["content/audio/immersive-pilire-ceske-statnosti.part01.bin", "content/audio/immersive-pilire-ceske-statnosti.part02.bin"],
+      "sha256": "b52f1d27c4901a57c380db6f4918ecb92e9e713d75b6bd5a96c9782b1d145207"
+    }
   }
 }

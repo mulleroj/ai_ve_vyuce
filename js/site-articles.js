@@ -11,6 +11,7 @@ window.siteArticles = [
   "category": "Návod",
   "date": "2026-12-25",
   "dateLabel": "25. prosince 2026",
+  "updated": "2026-12-26",
   "icon": "🎧",
   "tags": [
     "Gemini Notebook",
