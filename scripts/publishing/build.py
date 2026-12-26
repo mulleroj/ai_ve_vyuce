@@ -49,7 +49,19 @@ def release_policy():
         relative_path(location)
         if location != "release-public/" + name:
             fail(f"Neplatný původ veřejného souboru: {name}")
-    return files, crlf, source
+    joined = policy.get("joined", {})
+    if not set(joined).issubset(files) or set(joined) & set(source):
+        fail("Neplatná pravidla spojovaných souborů.")
+    for name, spec in joined.items():
+        relative_path(name)
+        parts = spec["parts"]
+        if len(parts) < 2 or len(set(parts)) != len(parts) or not re.fullmatch(r"[a-f0-9]{64}", spec["sha256"]):
+            fail(f"Neplatná specifikace spojovaného souboru: {name}")
+        for part in parts:
+            path = relative_path(part)
+            if path.parts[:2] != ("content", "audio") or not part.endswith(".bin"):
+                fail(f"Neplatná cesta části audia: {part}")
+    return files, crlf, source, joined
 
 
 def inventory(folder):
@@ -94,16 +106,25 @@ def validate_site(folder, files):
     return len(routes), len(redirects)
 
 
-def build(output, files, crlf, mapped_sources, expected):
+def build(output, files, crlf, mapped_sources, joined, expected):
     if output.exists() and (not output.is_dir() or any(output.iterdir())):
         fail(f"Výstupní adresář musí být prázdný: {output}")
     publish = output / "publish"
     publish.mkdir(parents=True)
     for name in files:
-        source = ROOT / mapped_sources.get(name, name)
-        if not source.is_file() or source.resolve() != source:
-            fail(f"Neplatný veřejný zdroj: {source}")
-        data = source.read_bytes()
+        if name in joined:
+            spec = joined[name]
+            parts = [ROOT / part for part in spec["parts"]]
+            if any(not part.is_file() or part.resolve() != part for part in parts):
+                fail(f"Chybí část spojovaného souboru: {name}")
+            data = b"".join(part.read_bytes() for part in parts)
+            if checksum(data) != spec["sha256"]:
+                fail(f"Neshoda SHA-256 spojovaného souboru: {name}")
+        else:
+            source = ROOT / mapped_sources.get(name, name)
+            if not source.is_file() or source.resolve() != source:
+                fail(f"Neplatný veřejný zdroj: {source}")
+            data = source.read_bytes()
         if name in crlf:
             data = data.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
         target = publish / name
@@ -126,7 +147,7 @@ def main():
     parser.add_argument("--expect", type=Path, help="Referenční manifest pro kontrolu cest, velikostí a SHA-256.")
     parser.add_argument("--verify", action="store_true", help="Znovu ověří existující výstup bez sestavení.")
     args = parser.parse_args()
-    files, crlf, source = release_policy()
+    files, crlf, source, joined = release_policy()
     output = args.output.resolve()
     expected = read_manifest(args.expect) if args.expect else None
     if args.verify:
@@ -138,7 +159,7 @@ def main():
             verify(actual, expected)
         pages, redirects = validate_site(output / "publish", actual)
     else:
-        pages, redirects = build(output, files, crlf, source, expected)
+        pages, redirects = build(output, files, crlf, source, joined, expected)
     print(f"PASS: {len(files)} položek, {len(files) - 1} doručovaných souborů, {pages} veřejných adres, {redirects} přesměrování.")
 
 

@@ -28,7 +28,7 @@
     <meta property="og:type" content="article">
     <meta property="og:image" content="https://ai-ve-vyuce.netlify.app/images/gemini-notebook-immersive-audio-hero.webp">
     <meta property="og:image:alt" content="Učitelka ve třídě sedí u notebooku, mikrofonu, sluchátek a poznámek k výukovému pořadu.">
-    <meta property="article:modified_time" content="2026-12-25">
+    <meta property="article:modified_time" content="2026-12-26">
     <style>
       .workflow-page .workflow-news-panel .workflow-inline-link { color: #07584f; font-weight: 800; text-underline-offset: 3px; }
       .workflow-page .immersive-hero-image { margin: 0 0 15px; }
@@ -42,6 +42,12 @@
       .workflow-page .article-table-scroll-note { display: none; }
       .workflow-page .article-figure.immersive-infographic { max-width: 700px; margin-inline: auto; }
       .workflow-page .immersive-infographic img { display: block; width: 100%; height: auto; }
+      .workflow-page .immersive-audio-sample { background: #f0f8f4; border: 1px solid #c8e0d4; border-radius: 16px; padding: clamp(16px, 3vw, 26px); margin: 28px 0; min-width: 0; }
+      .workflow-page .immersive-audio-sample h2 { margin-top: 0; }
+      .workflow-page .immersive-audio-sample .sample-title { font-weight: 750; color: #164c3c; margin: 0 0 4px; }
+      .workflow-page .immersive-audio-sample .sample-duration { font-size: .9rem; color: #425d54; margin: 0 0 12px; }
+      .workflow-page .immersive-audio-sample audio { display: block; width: 100%; max-width: 100%; margin: 12px 0 14px; }
+      .workflow-page .immersive-audio-sample .sample-beta { border-left: 4px solid #9a6a22; padding: 10px 12px; background: #fff8e9; border-radius: 4px 8px 8px 4px; color: #5e4519; margin: 12px 0 0; font-size: .94rem; }
       @media (max-width: 760px) { .workflow-page .article-table-scroll-note { display: block; font-size: .82rem; } }
     </style>
 </head>
@@ -133,7 +139,7 @@
  </div>
 </header>
 <main id="obsah" class="workflow-main article-content-layout">
-<details class="article-content-navigation" open><summary>V tomto článku</summary><nav aria-label="Obsah článku"><ol><li><a href="#co-se-zmenilo">Co se v Gemini Notebooku změnilo</a></li><li><a href="#generator">Vlastní generátor: učitel v roli režiséra</a></li><li><a href="#postup">Jak postupovat krok za krokem</a></li><li><a href="#priklady">Čtyři příklady využití ve výuce</a></li><li><a href="#aktivita">Vyzkoušejte: patnáct minut s dělbou státní moci</a></li><li><a href="#dostupnost">Dostupnost, limity a bezpečné použití</a></li><li><a href="#od-poslechu-k-uceni">Od poslechu k učení</a></li><li><a href="#zdroje">Zdroje a další čtení</a></li></ol></nav></details>
+<details class="article-content-navigation" open><summary>V tomto článku</summary><nav aria-label="Obsah článku"><ol><li><a href="#co-se-zmenilo">Co se v Gemini Notebooku změnilo</a></li><li><a href="#ukazka-audia">Poslechněte si ukázku</a></li><li><a href="#generator">Vlastní generátor: učitel v roli režiséra</a></li><li><a href="#postup">Jak postupovat krok za krokem</a></li><li><a href="#priklady">Čtyři příklady využití ve výuce</a></li><li><a href="#aktivita">Vyzkoušejte: patnáct minut s dělbou státní moci</a></li><li><a href="#dostupnost">Dostupnost, limity a bezpečné použití</a></li><li><a href="#od-poslechu-k-uceni">Od poslechu k učení</a></li><li><a href="#zdroje">Zdroje a další čtení</a></li></ol></nav></details>
 <article class="workflow-article"><div class="article-content">
 <p>Máte v Gemini Notebooku učební text, prezentaci nebo vlastní metodické poznámky. Dosud jste z nich mohli vytvořit zvukový přehled, který připomínal podcast. Co kdyby se ale téma dalo zpracovat jako reportáž, rozhovor s odborníkem, historický dokument nebo kvízová soutěž?</p>
 <p>Právě tuto možnost otevírá <strong>Immersive Audio Overviews</strong>, nový experimentální formát, který Google představil 16. prosince 2026. Učitel už nemusí rozhodovat jen o obsahu nahrávky. Může ovlivnit i způsob, jakým bude učivo posluchačům představeno.</p>
@@ -144,6 +150,13 @@
 <div class="article-table-wrap" role="region" aria-label="Srovnání formátů" tabindex="0"><table class="article-table"><thead><tr><th scope="col">Formát</th><th scope="col">Kdy ho využít</th></tr></thead><tbody><tr><th scope="row"><strong>Deep Dive</strong></th><td>Podrobnější rozhovor dvou moderátorů nad souvislostmi ve zdrojích.</td></tr><tr><th scope="row"><strong>Brief</strong></th><td>Rychlé shrnutí hlavních myšlenek jedním hlasem, kratší než dvě minuty.</td></tr><tr><th scope="row"><strong>Immersive (beta)</strong></th><td>Zvukový pořad s vlastní koncepcí, obsazením, atmosférou a možností přidat hudbu či zvukové efekty.</td></tr></tbody></table></div>
 <p>Google umožňuje popsat požadovaný tón, přízvuk i charakter pořadu, případně vycházet z nabídky formátů odvozených z vašich zdrojů. Tím se otevírá prostor pro kreativní práci s výukovým obsahem, nejen pro jeho shrnutí. <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/">Oficiální oznámení Googlu</a></p>
 <p>Immersive však není živý rozhovor s AI. Funkce Join (vstup do probíhajícího rozhovoru) je podle dokumentace zatím vyhrazena anglickému formátu Deep Dive. U Immersive pracujete s vytvořenou nahrávkou, jejíž přehrávání můžete při výuce zastavovat.</p>
+</section>
+<section class="immersive-audio-sample" aria-labelledby="ukazka-audia"><h2 id="ukazka-audia">Poslechněte si ukázku</h2>
+<p class="sample-title">Pilíře české státnosti: Kotvy v čase</p>
+<p class="sample-duration">Ukázkový pořad z Gemini Notebooku · 21 min 21 s</p>
+<audio controls preload="none" aria-label="Přehrát ukázku Pilíře české státnosti: Kotvy v čase"><source src="audio/gemini-notebook-immersive-audio-pilire-ceske-statnosti.mp3" type="audio/mpeg">Váš prohlížeč nepodporuje přehrávání zvuku. <a href="audio/gemini-notebook-immersive-audio-pilire-ceske-statnosti.mp3">Otevřít nahrávku přímo</a>.</audio>
+<p>Ukázka vznikla v Gemini Notebooku z jediného zdroje, s vlastním promptem sestaveným pomocí <a href="https://gntb-immersive.netlify.app/">našeho generátoru</a> a se štítky (Try out) ručně upravenými podle jeho doporučení. Poslechněte si, jak může takto připravený pořad znít.</p>
+<p class="sample-beta"><strong>Funkce je stále v betaverzi.</strong> Immersive Audio je experimentální režim; výsledky, dostupnost i dodržení zadání se mohou lišit. Před využitím ve výuce ověřte obsah celé nahrávky.</p>
 </section>
 <section aria-labelledby="generator"><h2 id="generator">Vlastní generátor: učitel v roli režiséra</h2>
 <p>Napsat kvalitní zadání do pole <strong>Custom prompt</strong> (vlastní prompt) znamená promyslet nejen téma, ale také posluchače, role mluvčích, tempo, strukturu a způsob ověřování porozumění.</p>
@@ -205,7 +218,7 @@
 <li>Google Help: <a href="https://support.google.com/gemininotebook/answer/17670842?hl=en">Limity využití Gemini Notebooku</a>.</li>
 <li>AI ve výuce: <a href="gemini-notebook.html">Gemini Notebook – rozcestník</a> a <a href="notebooklm-hlasovy-rozhovor-nad-zdroji.html">Hlasový rozhovor nad zdroji</a>.</li>
 </ul>
-<p><em>Poslední odborná kontrola dokumentace: 25. 12. 2026. Funkčnost sestavení promptu v generátoru zkontrolována; samotné generování Immersive Audio a výukové scénáře nebyly v rámci přípravy článku testovány.</em></p>
+<p><em>Poslední odborná kontrola dokumentace: 25. 12. 2026. Aktualizováno 26. 12. 2026: doplněna autorská ukázka nahrávky. Funkčnost sestavení promptu v generátoru byla zkontrolována; pedagogická účinnost ukázky ani jednotlivých výukových scénářů ve třídě nebyla nezávisle ověřena.</em></p>
 </section>
 <p><a class="workflow-inline-link" href="#top">Zpět nahoru ↑</a></p>
 </div></article>
