@@ -16,6 +16,6 @@ window.siteNavigationAreas = [
     ['Weby a aplikace s AI', 'vibe-coding.html'], ['AI agenti a automatizace', 'ai-agenti.html']
   ] },
   { id: 'discover', label: 'Články a novinky', href: 'ai.html', links: [
-    ['Všechny články', 'ai.html'], ['Novinky', 'ai-novinky.html'], ['Filozofování s AI', 'filozofovani-s-ai.html']
+    ['Všechny články', 'ai.html'], ['Novinky', 'ai-novinky.html'], ['Filozofování s AI', 'filozofovani-s-ai.html'], ['Co týden v AI dal… a vzal', 'co-tyden-v-ai-dal-a-vzal.html']
   ] }
 ];
