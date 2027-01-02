@@ -1,0 +1,664 @@
+{
+  "ai-agenti-10-ukolu.html": {
+    "image": "images/ai-agenti-karty-foto/10-ukolu.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "a14d6548ecd89cf5c282acae63bd06af5680eb8da6a805e13919b705c92b5687"
+  },
+  "ai-agenti-agentni-smycka.html": {
+    "image": "images/ai-agenti-karty-foto/agentni-smycka.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "556b44a0d0ab6cae3377ef09701d8294baa41d9acb50307af10b7372a25e676c"
+  },
+  "ai-agenti-chatbot-automatizace-workflow.html": {
+    "image": "images/ai-agenti-karty-foto/chatbot-automatizace-workflow.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "71b17ccf6a09e2a5b53900519215fc798bbc55d71ca87db32a8722b47f568a63"
+  },
+  "ai-agenti-co-je-ai-agent.html": {
+    "image": "images/ai-agenti-karty-foto/co-je-ai-agent.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "26f4810842da23b73f62da11df0bb02710458cf04f3d8bef6f73191e6db6fa75"
+  },
+  "ai-agenti-coding-agenti.html": {
+    "image": "images/ai-agenti-karty-foto/coding-agenti.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "1ba307da7253f677b58288ead2dc6b827872d6dc62ddf82b9260cc61e82a9ab3"
+  },
+  "ai-agenti-kdy-nepouzivat.html": {
+    "image": "images/ai-agenti-karty-foto/kdy-nepouzivat.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "67239aaf23c7b6dfb217c5f4f9822a8c9746e4c8e98af3f5c9a346362db1d05b"
+  },
+  "ai-agenti-llm-tools-rag-memory-skills-workflow-mcp.html": {
+    "image": "images/ai-agenti-karty-foto/llm-tools-rag-memory-skills-workflow-mcp.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "f32e8a6708d2be2008c1ccc3e0a894c3c6c267c361551554239c8168e9e779f0"
+  },
+  "ai-agenti-mcp.html": {
+    "image": "images/ai-agenti-karty-foto/mcp.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "2d7df95eb3f745b7cac251429d5896075af6f16159a0dc6c8c62ae6946395f19"
+  },
+  "ai-agenti-multi-agentni.html": {
+    "image": "images/ai-agenti-karty-foto/multi-agentni.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "a0048b6e16554ad59b80a79cdea8a40d08fbed3be492f9ef3a3d4ff5a5542b56"
+  },
+  "ai-agenti-nastroje-function-calling.html": {
+    "image": "images/ai-agenti-karty-foto/nastroje-function-calling.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "ae1031e5999eee7cc897071c5e5fadb7844453b4fa91ffcba89baec1f755cfdd"
+  },
+  "ai-agenti-pamet.html": {
+    "image": "images/ai-agenti-karty-foto/pamet.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "f5465bbac4b91eda570bbba7263c9fa458c619944a4888b16344b80e6029e863"
+  },
+  "ai-agenti-prvni-agent.html": {
+    "image": "images/ai-agenti-karty-foto/prvni-agent.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "a973238d5760cc2de8299583fa91b676282dbc8da4871bf4e0a8410174b3c4d8"
+  },
+  "ai-agenti-rag.html": {
+    "image": "images/ai-agenti-karty-foto/rag.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "6070aafc1140025c994b9e6deeb3ef49e57e8b63e5a4bcdf52d5a2a09c24fdeb"
+  },
+  "ai-agenti-skills.html": {
+    "image": "images/ai-agenti-karty-foto/skills.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "6a1b0192a6d319297643528420589bb1c93f32f4f88ec96798160c5c9189ff36"
+  },
+  "ai-agenti-ve-skole.html": {
+    "image": "images/ai-agenti-karty-foto/ve-skole.webp",
+    "note": "Totožný již schválený a publikovaný lokální náhled ke stejnému článku. Původní evidence mapy webu; jednotlivý autor z nynějšího zdroje nedoložen, nový externí snímek se nepřebírá.",
+    "origin": "existing-approved-editorial-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-agenti#ai-agenti-katalog",
+    "sha256": "e9e15064e9a2d3d915e5d29becbe54640e316ebe22426abf18a1ef244a393402"
+  },
+  "ai-navod-7-univerzalnich-promptu.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-7-univerzalnich-promptu.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "352e480e7dc6b92f810762ad1776240c0e74db269a3a9818dd481521341484c3"
+  },
+  "ai-navod-ai-agent-v-prohlizeci.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-ai-agent-v-prohlizeci.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "42054457b66cb3d6c8f93e5810e15bfd9ba3d4541a6469a0266a3a975d9ee445"
+  },
+  "ai-navod-chatgpt-vizualni-materialy.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-chatgpt-vizualni-materialy.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "7dd8a954bd74a1afb145c4ff58333fb1e2e4931b7e8554efc70f155582797bce"
+  },
+  "ai-navod-chatgpt-zacatek-bezpecne.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-chatgpt-zacatek-bezpecne.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "92bdfc8361643566bc61d537ea820297c0c6c749c2bc6971ef1e5843273fe1f2"
+  },
+  "ai-navod-commands-chatgpt.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-commands-chatgpt.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "4036979ce823e697b9997ca65816aee1c2408c240c6e943deb09e2e57c7006e3"
+  },
+  "ai-navod-edit-kontrola.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-edit-kontrola.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "6b615a2daa36119d0d798c55b0f937fbfba6c184149f6d72e2f50f21b262c15e"
+  },
+  "ai-navod-gemini-notebook-infografiky.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-gemini-notebook-infografiky.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "5016496a3b1943dd3dca0f96b318d8e7046e3ee935d22cbf65a30a96bd227b5a"
+  },
+  "ai-navod-gemini-notebook-prezentace.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-gemini-notebook-prezentace.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "b77b98282d583c95c49ec2350c49d6394016611af3a5774237be758d543aed0e"
+  },
+  "ai-navod-gemini-notebook-priprava.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-gemini-notebook-priprava.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "e2f790b64d51e6825c1900d922d7b59c8ade4fb5af3a7a5906ddaf77fd19baad"
+  },
+  "ai-navod-gemini-notebook-vyuka.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-gemini-notebook-vyuka.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "d58e3c3c2c2f9d02c337189d60868658802c363e2cb92656c6a84170bf3e228a"
+  },
+  "ai-navod-lepsi-prompty-10-zasad.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-lepsi-prompty-10-zasad.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "d57f3dc3c7735f0348d5dcc6cec622835d25e9c9eb02d22f8fd6085fe45fbce9"
+  },
+  "ai-navod-prep-prompty.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-navod-prep-prompty.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "17d0df6125c1acf03b832d855607e7a429f69d31dfc1adfed93a4e4bbf5c9e99"
+  },
+  "ai-novinka-agenti-onenote-pruvodce-ucenim.html": {
+    "altDescription": "Tablet s otevřeným textem, sešit a pero na stole.",
+    "author": "Hasan Gulec",
+    "editorialReason": "Digitální poznámky a studijní průvodce.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-agenti-onenote-pruvodce-ucenim.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "48fabaff13efac80aac5957c529f754fdc7e5c5772b0e82f18b7f349824c48f4",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-a-tablet-beside-a-notebook-and-a-pen-10819621/",
+    "sourceSha256": "34ef1090f2fc51931e1a71a6f1f40aedded065b4d2bed9e3ba5e1af9f877155f",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-ai-ve-vzdelavani-srpen-2026.html": {
+    "altDescription": "Učitelka u notebooku v učebně, kde žáci pracují na úkolech.",
+    "author": "Pavel Danilyuk",
+    "editorialReason": "Využití AI v učitelské práci a studiu.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-ai-ve-vzdelavani-srpen-2026.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "1aabd09b094431ee3b58ba44f6f740701b1059e513c06ddbdb7e3b50b5407ca7",
+    "source": "https://www.pexels.com/photo/a-teacher-on-her-laptop-while-her-students-are-busy-8423092/",
+    "sourceSha256": "575f1ef1571bc88ffe44089770f67393fb9cdadcf2572802b08d0fd56597a07b",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-ai-ve-vzdelavani-zari-2026.html": {
+    "altDescription": "Pracovní místo s monitorem pro úpravu fotografií a fotoaparátem.",
+    "author": "Jakub Zerdzicki",
+    "editorialReason": "Přesnější úpravy vizuálních materiálů.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-ai-ve-vzdelavani-zari-2026.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "048d36a27f23cc5d11b78892a26f1977eb097adec13ab21d3091e3940d85de81",
+    "source": "https://www.pexels.com/photo/digital-photo-editing-workspace-with-computer-setup-34168280/",
+    "sourceSha256": "d792edeb5d0237f9248292b88ebe45d261b04f9ae50b2ac3ae7d71abc4b7377a",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-chatgpt-interaktivni-kvizy.html": {
+    "altDescription": "Ruka pracuje s tabletem u psacího stolu.",
+    "author": "Ksenia Chernaya",
+    "editorialReason": "Interaktivní procvičování a zpětná vazba.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-chatgpt-interaktivni-kvizy.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "3599f04eb22f54a3b4e0c96707d498c54e307bd877194d790ea8c02e21fe13e3",
+    "source": "https://www.pexels.com/photo/a-person-using-digital-table-on-the-table-7695205/",
+    "sourceSha256": "73f1f87e748ec7479811a5973fc80397b34920ac4494da045b7142d9ad1b4416",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-datovi-agenti-lidske-schvaleni.html": {
+    "altDescription": "Ruka vyplňuje seznam úkolů stylusem na tabletu vedle notebooku.",
+    "author": "Jakub Zerdzicki",
+    "editorialReason": "Řízené zadání a kontrolní body v automatizaci.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-datovi-agenti-lidske-schvaleni.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "ff32c35f6eac8d89ff98dd0d812b9e4561f45f444b4313e8e62b8020e4d999e3",
+    "source": "https://www.pexels.com/photo/graphic-tablet-checklist-performing-project-tasks-27745609/",
+    "sourceSha256": "344860135b2469083d23b02ce6dc9c4e587ed18c506e51e77de5df6a4471adf1",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-filozofovani-s-ai-chybejici-role.html": {
+    "altDescription": "Ruce třídí listy s grafy vedle otevřeného notebooku.",
+    "author": "Kindel Media",
+    "editorialReason": "Viditelná organizační práce a podpůrné role.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-filozofovani-s-ai-chybejici-role.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "45d3d43de8c86ad7a524740a2e95cb2c9d9f206b19e349e8e29e8cd968dde976",
+    "source": "https://www.pexels.com/photo/woman-with-documents-and-laptop-in-an-office-7688110/",
+    "sourceSha256": "96e0fb30d1a193d5d7e0713499b5eaec232ff0812f5590a010a80860e8fd6151",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-filozofovani-s-ai-kriticke-mysleni.html": {
+    "altDescription": "Dva lidé společně procházejí podklady u notebooku.",
+    "author": "Sarah Chai",
+    "editorialReason": "Kritická kontrola a dialog člověka nad výstupy.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-filozofovani-s-ai-kriticke-mysleni.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "d76f9741af15d8774eed33b850a50e9079ac706f32ec2c4f58ef688436d33c3a",
+    "source": "https://www.pexels.com/photo/crop-unrecognizable-coworkers-reading-reports-at-table-with-netbook-7267061/",
+    "sourceSha256": "67611e4016cab71043777849f0226ee9077159c0ce58bc1823de82127de2610d",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-gemini-classroom.html": {
+    "altDescription": "Žáci při práci na počítačích v učebně.",
+    "author": "Ron Lach",
+    "editorialReason": "Digitální gramotnost a školní přístup k nástrojům.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-gemini-classroom.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "774283ebb9b42428d94e5f489bdd54fcb5094836995d65ffcbae6ee8f6f89d40",
+    "source": "https://www.pexels.com/photo/students-using-computers-10638082/",
+    "sourceSha256": "5cc9fa5a30f3fd2ad1470c8daa37d7066c70653cbb5438e768368c46d385359d",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-gemini-desktop-chatgpt-word-agenti.html": {
+    "altDescription": "Moderní notebook a externí monitor na prosluněném pracovním stole.",
+    "author": "Jakub Zerdzicki",
+    "editorialReason": "AI funkce přicházejí do více pracovních prostředí.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-gemini-desktop-chatgpt-word-agenti.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "4c34d307fee780b07021097e57e5086205c2941b0141c515da4eca7ca34e98c1",
+    "source": "https://www.pexels.com/photo/modern-office-desk-with-sunlit-laptop-and-monitor-34109327/",
+    "sourceSha256": "a0b3946b870208b8001a2974f0bd45d00bc627568b7c4e2881d3fa826be66902",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-gemini-notebook-sablona.html": {
+    "author": "PNW Production",
+    "image": "images/gemini-notebook-karty-foto/ai-novinka-gemini-notebook-sablona.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "existing-approved-pexels-photo",
+    "originPage": "https://ai-ve-vyuce.netlify.app/gemini-notebook",
+    "sha256": "0a29b8f8cdfd4ebdf249132edaf4b24e91057623baba647acc1f51f2b397ba49",
+    "source": "https://www.pexels.com/photo/photo-of-blank-pages-of-paper-near-a-brown-binder-8250940/",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-google-ai-vzdelavani-zari-2026.html": {
+    "altDescription": "Bezpečnostní USB klíč vedle notebooku.",
+    "author": "cottonbro studio",
+    "editorialReason": "Řízení oprávnění a bezpečnost práce s daty.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-google-ai-vzdelavani-zari-2026.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "4000ac87e721d160e1e96c6e8ceb120b7ff7bf5a27d29a69a4e6d4356d034d1a",
+    "source": "https://www.pexels.com/photo/close-up-shot-of-a-laptop-5474301/",
+    "sourceSha256": "f8fbc6c3f30770a6ed0964bc737424430d64dafd23f13e54d04337a9b367fa88",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-microsoft-ai-workflow.html": {
+    "altDescription": "Učitelka ve třídě pracuje u stolu s notebookem a knihami.",
+    "author": "Eduard Perez",
+    "editorialReason": "Učitel propojuje přípravu hodiny a digitální pracovní postupy.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-microsoft-ai-workflow.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "19ed23b622217c92ecbb3208d5ad53ac2a43419eedb1d6ba15771f7e641ea606",
+    "source": "https://www.pexels.com/photo/female-teacher-at-desk-in-classroom-setting-37795361/",
+    "sourceSha256": "90d0bf7e6bff059f78bca5517edcd358981e1cb88a142608d6538b8f9994884c",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-microsoft-gemini.html": {
+    "altDescription": "Notebooky, dokumenty a další digitální zařízení na společném pracovním stole.",
+    "author": "Mikhail Nilov",
+    "editorialReason": "Propojené digitální pracovní prostředí.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-microsoft-gemini.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "8b85af846e89ef6b138267d9e6136a687867ab53ee4cd3d9c85c489237b70538",
+    "source": "https://www.pexels.com/photo/laptops-and-documents-on-desk-7989234/",
+    "sourceSha256": "4fdb37e0b2a9ec904cd1a5fe3fc15abceb4d795480966f4bb5da79463501da62",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-pravidla-ve-skole.html": {
+    "altDescription": "Ruce procházejí písemné dokumenty s perem.",
+    "author": "Mikhail Nilov",
+    "editorialReason": "Společně stanovená a kontrolovaná pravidla.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-pravidla-ve-skole.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "43f76049669dc9dcc6c5831c5c445764c5d5eb44cec0fef7b328bec19e4cda87",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-document-files-8654752/",
+    "sourceSha256": "e87eae25848b6628a330e2dada2b22b03401a4ddcc2d7afefe5706d4ec9dd345",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-sdilene-zdroje-propojene-aplikace-2026.html": {
+    "altDescription": "Tým sdílí dokumenty, notebooky a tablet při společné práci.",
+    "author": "Yan Krukau",
+    "editorialReason": "Sdílení zdrojů napříč lidmi a aplikacemi.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-sdilene-zdroje-propojene-aplikace-2026.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "c52e1da799896ba924786be3cfe2b9ce90742a8b4262be19630f9fe429e388e5",
+    "source": "https://www.pexels.com/photo/people-working-together-7793184/",
+    "sourceSha256": "7196ea2dfb8e99d2a73fb70e8241110231d5d2590fda314fbaf7136c3643393c",
+    "verified": "2027-01-02"
+  },
+  "ai-novinka-vykonnejsi-ai.html": {
+    "altDescription": "Ulička moderního datového centra se serverovými rozvaděči.",
+    "author": "Brett Sayles",
+    "editorialReason": "Výpočetní infrastruktura výkonných systémů AI.",
+    "image": "images/ai-clanky-karty-foto/ai-novinka-vykonnejsi-ai.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "c98f6a8fffed04eb957e9a5715cc47ec4532a146cffd603862ea50dc6454f6d2",
+    "source": "https://www.pexels.com/photo/server-racks-on-data-center-4508751/",
+    "sourceSha256": "6cf9cc3118a6df93b26e900ede4b9133ac04f5f8be512e8a683cbf1aabfe14fa",
+    "verified": "2027-01-02"
+  },
+  "ai-workflow-10-promptu-gemini.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-10-promptu-gemini.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "3288e404a6991b1937aea7d2e08bb213421ae6416fcbf56d91b80391c7545e5f"
+  },
+  "ai-workflow-18-promptu.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-18-promptu.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "cacde0cef4080de8ba9ff9a95dcbcaaa064ef27ad8be61455c9e602fb030fd9d"
+  },
+  "ai-workflow-7-kroku-gemini-notebook.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-7-kroku-gemini-notebook.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "47916611b810faec7d4d230961dfe901db562bbf8e568f2b0659f187296d3edf"
+  },
+  "ai-workflow-8-otazek.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-8-otazek.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "c20e763131494e8bf4ff97d3d24e9ba809bb7211f0172c17b11ec56b32a1d3a3"
+  },
+  "ai-workflow-chatgpt-images-2-5.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-chatgpt-images-2-5.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "2c325c6a8e055f47b197777601cb9e6d08d364aeca5a5b701b8c373201bae121"
+  },
+  "ai-workflow-css-grid-vibe-coding.html": {
+    "altDescription": "Náčrty rozložení obrazovek v sešitě vedle telefonu.",
+    "author": "picjumbo.com",
+    "editorialReason": "Rozvržení prvků do řádků a sloupců.",
+    "image": "images/ai-clanky-karty-foto/ai-workflow-css-grid-vibe-coding.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "9e141d23c14a938b05bfc63b50071931dbaa73895ea95da561c438d29518cfc4",
+    "source": "https://www.pexels.com/photo/notebook-beside-the-iphone-on-table-196644/",
+    "sourceSha256": "d422daa219a6976bfc9af0ec01e6d2c2460ceee1bf0c679129da0f94a54dcaf6",
+    "verified": "2027-01-02"
+  },
+  "ai-workflow-fotografie-ucebnice.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-fotografie-ucebnice.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "905507e539acec02467318fbbc1333a3ee1fde4ea20699c812d12f78b8a52390"
+  },
+  "ai-workflow-gemini-notebook-ai-agent.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-gemini-notebook-ai-agent.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "266019856cd5e0d4124a5dc3f61815a8d9ef909ea9a3d7310044856be4146941"
+  },
+  "ai-workflow-prep-edit.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-prep-edit.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "ad4c5024fac71505d9a1a8b0723b2d463d5226cf2cc4ce1726b7efb99f058988"
+  },
+  "ai-workflow-prezentace-webova-stranka.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-prezentace-webova-stranka.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "6bf41a7487d09dc1b224f9987b98bee33e3edcd2eb82e0b7c5fa3389edf27550"
+  },
+  "ai-workflow-udl-ai.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-udl-ai.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "51f82b5f2ca1f523ef611f3d980663567c909da737031c28a22b025b57719364"
+  },
+  "ai-workflow-usetri-praci.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-usetri-praci.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "c82b9756c26b8c0b7daaecc072880a98810e4bfe5d0b220a7ad63214a5f67942"
+  },
+  "ai-workflow-vibe-coding.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow-vibe-coding.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "058d0e38f77f607b7be6c63060cdf5fb3a249fb620915b17570c4311160b41a6"
+  },
+  "ai-workflow.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/ai-workflow.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "d29a31f0cf78ed19405f4cee841ac6e5856e615399467cf15f87ce71eeb80570"
+  },
+  "ai-ziva-hlasova-ai-ve-vyuce.html": {
+    "altDescription": "Mikrofon a sluchátka u notebooku.",
+    "author": "Samer Daboul",
+    "editorialReason": "Mluvení a poslech při hlasové komunikaci.",
+    "image": "images/ai-clanky-karty-foto/ai-ziva-hlasova-ai-ve-vyuce.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "f163b6da6a8218309760e0a8de843a01742f7eb5ff06485378c4cf0f51546e9a",
+    "source": "https://www.pexels.com/photo/microphone-on-laptop-1212829/",
+    "sourceSha256": "f9cf68dafcf4b3a74547b30871e3a317d064054ed4da774d036df0612634f316",
+    "verified": "2027-01-02"
+  },
+  "gemini-desktop-navod-pro-ucitele.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/gemini-desktop-navod-pro-ucitele.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "12f7450cc1d57c85b381db074f06b030f62c9cda56406d468b63c5a66cb86803"
+  },
+  "gemini-notebook-navod-pro-ucitele.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/gemini-notebook-navod-pro-ucitele.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "6878bf51fda85c615b2c1d8f94a81f7dadd4a50f466314b86bf306fb1fa96fc5"
+  },
+  "gemini-notebook-prompty.html": {
+    "altDescription": "Otevřený sešit s perem vedle notebooku na pracovním stole.",
+    "author": "Nataliya Vaitkevich",
+    "editorialReason": "Práce se zadáními a vlastními podklady.",
+    "image": "images/ai-clanky-karty-foto/gemini-notebook-prompty.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "178b87cad35c82ecdd453801c9498cd5e5ae78d01299ea430f38ea9da2cad5d2",
+    "source": "https://www.pexels.com/photo/white-notebook-with-page-marker-and-pen-beside-a-laptop-5554650/",
+    "sourceSha256": "ca1a7ef9af113614260a945b67e95d9732be00d02536a5ca719e41b18931b4a1",
+    "verified": "2027-01-02"
+  },
+  "gemini-skills-pro-ucitele.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/gemini-skills-pro-ucitele.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "e7ea8f8292089224d5ccc9ec4c8096137ed02ed630d60414c1cf8ebdc515ff9e"
+  },
+  "gemini-storybook-navod-pro-ucitele.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/gemini-storybook-navod-pro-ucitele.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "054bbb2ff8c0fba74096e9bdde090beb65ff378cf77d43cd729571a64e5d5876"
+  },
+  "google-ai-studio-2026-vibe-coding.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/google-ai-studio-2026-vibe-coding.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "4e04e2f01ef1ae531910b23afbc33849f2e5ef76db92cb3c0da70e4e3717238c"
+  },
+  "kdyz-ai-jedna-odpovednost-ai-agenta.html": {
+    "altDescription": "Ruce dvou lidí společně kontrolují dokumenty u notebooku.",
+    "author": "Alexander Suhorucov",
+    "editorialReason": "Lidská kontrola rozhodnutí a odpovědnost.",
+    "image": "images/ai-clanky-karty-foto/kdyz-ai-jedna-odpovednost-ai-agenta.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "ef97964f035c930509eb317aa9cf5ebad0818d76f7244d090beb91d5d416ae9b",
+    "source": "https://www.pexels.com/photo/unrecognizable-coworkers-working-on-laptop-6457476/",
+    "sourceSha256": "f7acb60448e7c3e91211bd516983eeebf265ac44d2e9aab98c72ee11577f17e9",
+    "verified": "2027-01-02"
+  },
+  "neplytvej-inteligenci-ai-modely.html": {
+    "altDescription": "Detail desky plošných spojů s mikroprocesory a elektronickými součástkami.",
+    "author": "Jakub Pabis",
+    "editorialReason": "Výpočetní zdroje a hospodárné využívání modelů.",
+    "image": "images/ai-clanky-karty-foto/neplytvej-inteligenci-ai-modely.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "945ee90fe102e870500c4922e73b7263c2d57431dadec0c586712592ff84dfd2",
+    "source": "https://www.pexels.com/photo/close-up-of-computer-circuit-board-components-36169770/",
+    "sourceSha256": "d124cde065507e6e2b11781e1e34b1e897d9358e2092c14c7c62ec57142326c3",
+    "verified": "2027-01-02"
+  },
+  "notebooklm-hlasovy-rozhovor-nad-zdroji.html": {
+    "approvalEvidence": "https://github.com/mulleroj/ai_ve_vyuce/pull/95",
+    "image": "images/ai-navody-karty-foto/notebooklm-hlasovy-rozhovor-nad-zdroji.webp",
+    "note": "Vlastní redakční fotorealistická ilustrace již používaná pro stejný článek; bez změny souboru.",
+    "origin": "existing-approved-photorealistic-editorial-illustration",
+    "originPage": "https://ai-ve-vyuce.netlify.app/ai-navody#katalog-navodu",
+    "sha256": "16b0181c017fcd355b2ea77b859b64704eb3864a77b05cd20e401c2209ea1afc"
+  },
+  "uci-se-zak-nebo-za-nej-premysli-ai.html": {
+    "altDescription": "Ruce organizují poznámky, sešity a studijní materiály u notebooku.",
+    "author": "cottonbro studio",
+    "editorialReason": "Samostatné myšlení a aktivní zpracování učiva.",
+    "image": "images/ai-clanky-karty-foto/uci-se-zak-nebo-za-nej-premysli-ai.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "95c8a7d43ec725843a5ab714bf2739938775b8e035c67f9a83a1cfd50ad10a5d",
+    "source": "https://www.pexels.com/photo/person-writing-on-a-notebook-5185082/",
+    "sourceSha256": "4f2c10c4374ebe8985de149af6a7604ecbb7a32c5cdc3c94d49c92fddb1f8d54",
+    "verified": "2027-01-02"
+  },
+  "vibe-coding-pro-ucitele.html": {
+    "altDescription": "Pracovní místo s návrhem na grafickém tabletu a kódem na monitoru.",
+    "author": "Jakub Zerdzicki",
+    "editorialReason": "Od návrhu učební aplikace k implementaci.",
+    "image": "images/ai-clanky-karty-foto/vibe-coding-pro-ucitele.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "2a985a09e44946becf8aefb12ec24f7c84cb29cc72ce2fc5a377edfba764e2a4",
+    "source": "https://www.pexels.com/photo/modern-workspace-with-digital-sketching-and-coding-34212988/",
+    "sourceSha256": "2fe55fa2df531d4beef61960afcc7a3140cdf979f1866a682b8a5f7742df5316",
+    "verified": "2027-01-02"
+  },
+  "vibe-coding-ucitele.html": {
+    "altDescription": "Ruce pracují na klávesnici notebooku.",
+    "author": "Mikhail Nilov",
+    "editorialReason": "První praktické kroky při vývoji aplikace.",
+    "image": "images/ai-clanky-karty-foto/vibe-coding-ucitele.webp",
+    "license": "https://www.pexels.com/license/",
+    "origin": "pexels-photo",
+    "presentation": "Lokální WebP, výřez 16:9; ilustrační fotografie, nikoli ukázka funkce produktu nebo skutečné školní akce.",
+    "sha256": "313985895e1d5fbf6c18e203730a4c1ceab9f6d3fbddd11eb9d27c7d9fba74be",
+    "source": "https://www.pexels.com/photo/hands-typing-on-his-laptop-7988124/",
+    "sourceSha256": "e1bc4f59d11c25313dacc58972c787886589548e4e0836f5b176e53a2e2ae831",
+    "verified": "2027-01-02"
+  }
+}

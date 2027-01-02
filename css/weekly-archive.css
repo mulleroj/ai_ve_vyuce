@@ -1,0 +1,115 @@
+/* AI Weekly Editor: a banner in the site's established editorial series layout.
+   The dark blue/cyan/orange palette is the approved weekly magazine identity. */
+.weekly-banner{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);isolation:isolate;min-height:218px;border:1px solid #163b5d;border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 86% 28%,#164c77 0%,transparent 43%),linear-gradient(112deg,#061e36 0%,#082d4f 74%,#0a385d 100%);background-color:#082c4e;color:#fff}
+.weekly-banner::before{content:"";position:absolute;inset:auto 0 0;height:4px;background:linear-gradient(90deg,transparent 0%,#128ab2 53%,#fea75c 90%,transparent);opacity:.7;z-index:0;pointer-events:none}
+.weekly-banner-copy{position:relative;z-index:1;align-self:center;min-width:0;padding:24px clamp(22px,3vw,42px)}
+.weekly-banner .eyebrow{display:block;color:#9be7ff;letter-spacing:1.35px;font-size:11px;font-weight:800;margin:0 0 8px}
+.weekly-banner h1,.weekly-banner h2{color:#fff;margin:0 0 8px;line-height:1.1;letter-spacing:-.4px;font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,3.2vw,42px);font-weight:700;overflow-wrap:break-word}
+.weekly-banner p{max-width:62ch;color:#e5f1fb;font-size:15px;line-height:1.48;margin:0 0 17px}
+.weekly-banner p:last-child{margin-bottom:0}
+.weekly-banner .button{min-height:44px;padding-inline:16px;font-size:13px;font-weight:750}
+.weekly-banner .button:hover,.weekly-banner .button:focus-visible{background:#e5f7ff;color:#092e4c}
+.weekly-banner a:focus-visible{outline:3px solid #fcb575;outline-offset:3px}
+.weekly-banner-art{position:relative;min-width:0;display:grid;place-items:center;overflow:hidden;min-height:198px}
+.weekly-banner-art::before{content:"";position:absolute;inset:10% 12%;background:radial-gradient(ellipse at center,#2790bb35,transparent 73%);pointer-events:none}
+.weekly-banner-art svg{position:absolute;height:116%;width:100%;inset:-6% 0 auto;display:block;overflow:hidden;filter:drop-shadow(0 8px 18px #01132164)}
+.weekly-home-row{padding:5px 0 18px}
+.weekly-archive-main{padding:18px 0 54px}
+.weekly-archive-hero{min-height:248px}
+.weekly-archive-content{margin-top:30px}
+.weekly-archive-content .section-kicker{margin:0 0 7px}
+.weekly-archive-content .section-heading{align-items:flex-end;margin-bottom:15px}
+.weekly-archive-content .section-heading h2{margin-bottom:3px}
+.weekly-archive-intro{margin:0;color:#52675f;font-size:14px;line-height:1.5}
+.weekly-controls{padding:16px 18px;margin:16px 0 24px;border:1px solid #dfe7df;border-radius:14px;background:#fff;box-shadow:0 4px 16px #163c2910}
+.weekly-controls[hidden],.weekly-archive-main [hidden]{display:none!important}
+.weekly-filter-row{display:grid;grid-template-columns:minmax(190px,.7fr) minmax(0,1.5fr) auto;gap:12px;align-items:end}
+.weekly-filter-row label{display:block;font-size:13px;font-weight:750;color:#25443c;margin-bottom:5px}
+.weekly-filter-row select,.weekly-filter-row input{width:100%;min-height:44px;padding:8px 11px;border:1px solid #aec5ba;background:#fff;border-radius:9px;color:#153a31;font:inherit}
+.weekly-filter-row button{min-height:44px;white-space:nowrap;cursor:pointer}
+.weekly-archive-main :is(a,button,input,select):focus-visible{outline:3px solid #087d6c;outline-offset:3px}
+.weekly-banner a:focus-visible{outline-color:#fcb575}
+.weekly-result{color:#52675f;font-size:13px;margin:10px 0 0}
+.weekly-year{margin:26px 0 32px}
+.weekly-year:first-child{margin-top:0}
+.weekly-year-heading{display:flex;align-items:baseline;gap:10px;justify-content:space-between;margin:0 0 14px;padding-bottom:9px;border-bottom:1px solid #dce5df}
+.weekly-year-heading h3{margin:0;color:#07584f;font-family:'Playfair Display',Georgia,serif;font-size:27px}
+.weekly-year-heading small{color:#52675f;font-weight:600}
+.weekly-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0}
+.weekly-card-grid.weekly-card-grid--single{grid-template-columns:1fr}.weekly-card-grid--single .weekly-card-link{display:grid;grid-template-columns:minmax(0,39%) minmax(0,1fr)}.weekly-card-grid--single .weekly-card-copy{justify-content:center;padding:clamp(16px,2.4vw,27px)}.weekly-card-grid--single .weekly-card-copy .weekly-cta{margin-top:0}.weekly-card-grid--pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.weekly-card{min-width:0;padding:0;border:1px solid #e1e9e3;border-radius:14px;background:#fff;box-shadow:0 3px 14px #16282409;overflow:hidden}
+.weekly-card-link{display:flex;flex-direction:column;height:100%;color:#142d29;text-decoration:none}
+.weekly-card-link:hover h4{text-decoration:underline;text-decoration-color:#087d6c;text-underline-offset:3px}
+.weekly-card-link:focus-visible{outline-offset:-4px}
+.weekly-card-media{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#082c4e}
+.weekly-card-copy{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:15px 16px 17px}
+.weekly-card-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:baseline;margin:0 0 9px;color:#4f685e;font-size:12px}
+.weekly-badge{display:inline-flex;align-items:center;padding:5px 8px;border-radius:6px;background:#dceffc;color:#092f53;font-size:11px;font-weight:800;letter-spacing:.3px}
+.weekly-card h4{color:#15332d;font-family:'Playfair Display',Georgia,serif;font-size:clamp(18px,1.65vw,22px);line-height:1.25;margin:1px 0 8px;overflow-wrap:anywhere}
+.weekly-card-copy p{color:#52675f;font-size:14px;line-height:1.46;margin:0 0 13px}
+.weekly-card-copy .weekly-cta{margin-top:auto;color:#07584f;font-size:13px;font-weight:800}
+.weekly-empty{border:1px solid #dce6df;background:linear-gradient(135deg,#fff,#f4f8f6);border-radius:14px;padding:24px;min-width:0}
+.weekly-empty strong{display:block;color:#12372d;font-size:18px;margin:0 0 5px}
+.weekly-empty p{margin:0 0 13px;color:#52675f;font-size:14px}
+.weekly-archive-main .series-return{margin-top:24px}
+.weekly-navigation{margin:24px 0;padding:17px;border:1px solid #dfe8e1;border-radius:14px;background:#f3f8f4;color:#12372d}
+.weekly-navigation h2{margin:0 0 10px;font-size:19px;color:#12372d}
+.weekly-navigation .weekly-nav-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.weekly-navigation a{display:inline-flex;align-items:center;min-height:42px;padding:8px 13px;background:#fff;border:1px solid #c9ded4;color:#07584f;border-radius:8px;text-decoration:none;font-weight:700}
+.weekly-navigation a:hover{text-decoration:underline}
+@media(max-width:1024px){.weekly-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.weekly-banner{grid-template-columns:minmax(0,1fr) minmax(0,120px);min-height:185px;border-radius:14px}.weekly-banner-copy{padding:20px 14px 20px 18px}.weekly-banner h1,.weekly-banner h2{font-size:clamp(24px,6.3vw,31px)}.weekly-banner p{font-size:12px;margin-bottom:11px}.weekly-banner .eyebrow{font-size:10px;letter-spacing:.6px}.weekly-banner-art{min-height:0}.weekly-banner-art svg{height:auto;aspect-ratio:432/350;width:100%;inset:42% 0 auto;transform:translateY(-42%)}.weekly-home-row{padding-bottom:13px}.weekly-archive-main{padding-top:14px;padding-bottom:35px}.weekly-archive-content{margin-top:22px}.weekly-filter-row{grid-template-columns:1fr}.weekly-filter-row button{justify-self:start}.weekly-card-grid,.weekly-card-grid.weekly-card-grid--pair{grid-template-columns:1fr;gap:12px}.weekly-card-grid--single .weekly-card-link{display:flex;flex-direction:column}.weekly-card-grid--single .weekly-card-copy{padding:14px}.weekly-card-copy{padding:14px}.weekly-empty{padding:19px}.weekly-year-heading h3{font-size:23px}.weekly-year{margin-bottom:25px}}
+@media(max-width:370px){.weekly-banner{grid-template-columns:minmax(0,1fr) 92px}.weekly-banner-copy{padding-left:14px}.weekly-banner .button{padding-inline:11px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.weekly-banner *,.weekly-archive-main *,.weekly-navigation *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Homepage: occupy the space beneath recent articles, alongside the tool panel.
+   The approved robot looks toward the copy from the left; a feathered SVG silhouette removes the surrounding picture background. */
+.home-redesign .article-column{display:flex;flex-direction:column;align-self:stretch;min-width:0}
+.home-redesign .weekly-home-row{display:flex;flex:1 0 auto;padding:0;margin:16px 0 0;min-width:0}
+.home-redesign .weekly-home-row .weekly-banner{width:100%;grid-template-columns:minmax(0,19%) minmax(0,1fr);grid-template-areas:"art copy";min-height:124px;background:radial-gradient(ellipse at 9% 29%,#164c77 0%,transparent 42%),linear-gradient(112deg,#0a385d 0%,#082d4f 38%,#061e36 100%)}
+.home-redesign .weekly-home-row .weekly-banner-art{grid-area:art;min-height:0;overflow:hidden}
+.home-redesign .weekly-home-row .weekly-banner-art::before{display:none}
+.home-redesign .weekly-home-row .weekly-banner-art svg{width:auto;height:108%;aspect-ratio:490/440;max-width:100%;max-height:235px;inset:auto 0 auto 0;margin:auto;top:52%;transform:translateY(-50%);filter:none}
+.home-redesign .weekly-home-row .weekly-banner-copy{grid-area:copy;padding:13px 20px 13px 9px}
+.home-redesign .weekly-home-row .eyebrow{margin-bottom:4px}
+.home-redesign .weekly-home-row h2{font-size:clamp(23px,2.1vw,32px);line-height:1.13;margin-bottom:5px}
+.home-redesign .weekly-home-row p{font-size:13px;line-height:1.38;margin-bottom:9px}
+.home-redesign .weekly-home-row .button{min-height:42px}
+@media(min-width:1200px){
+  .home-redesign .weekly-home-row .weekly-banner-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"label action" "title action" "description action";column-gap:18px;align-items:center;padding-right:24px}
+  .home-redesign .weekly-home-row .eyebrow{grid-area:label}
+  .home-redesign .weekly-home-row h2{grid-area:title}
+  .home-redesign .weekly-home-row p{grid-area:description;margin-bottom:0}
+  .home-redesign .weekly-home-row .button{grid-area:action;justify-self:end;align-self:center;white-space:nowrap}
+}
+@media(max-width:800px){.home-redesign .weekly-home-row{margin-top:13px}.home-redesign .weekly-home-row .weekly-banner{grid-template-columns:minmax(0,24%) minmax(0,1fr)}}
+@media(max-width:540px){
+  .home-redesign .weekly-home-row .weekly-banner{grid-template-columns:minmax(0,29%) minmax(0,1fr);min-height:0}
+  .home-redesign .weekly-home-row .weekly-banner-copy{padding:14px 12px 14px 6px}
+  .home-redesign .weekly-home-row h2{font-size:clamp(21px,5.9vw,27px)}
+  .home-redesign .weekly-home-row p{font-size:12px}
+  .home-redesign .weekly-home-row .button{min-height:44px;padding-inline:12px}
+}
+/* When the latest cards happen to be taller than the tool panel, distribute
+   the small remaining space among the existing tool cards instead of leaving
+   a blank rectangle to the right of the weekly banner. */
+@media(min-width:801px){
+  .home-redesign .editorial:has(.weekly-home-row) .tools-panel{align-self:stretch;height:auto}
+  .home-redesign .editorial:has(.weekly-home-row) .tools-list{flex:1;align-content:stretch;grid-auto-rows:minmax(43px,1fr)}
+  .home-redesign .editorial:has(.weekly-home-row) .tools-generators{flex:1;align-content:stretch}
+}
+
+/* Match the approved home strip on the archive page as well: the robot faces
+   the copy from the left, its original surroundings hidden by a feathered mask. */
+.weekly-archive-page .weekly-archive-hero{grid-template-columns:minmax(0,23%) minmax(0,1fr);grid-template-areas:"art copy";min-height:208px;background:radial-gradient(ellipse at 9% 29%,#164c77 0%,transparent 42%),linear-gradient(112deg,#0a385d 0%,#082d4f 38%,#061e36 100%)}
+.weekly-archive-page .weekly-archive-hero .weekly-banner-art{grid-area:art;min-height:0;overflow:hidden}
+.weekly-archive-page .weekly-archive-hero .weekly-banner-art::before{display:none}
+.weekly-archive-page .weekly-archive-hero .weekly-banner-art svg{width:auto;height:108%;aspect-ratio:490/440;max-width:100%;max-height:270px;inset:auto 0 auto 0;margin:auto;top:52%;transform:translateY(-50%);filter:none;mask-image:linear-gradient(to right,transparent 0%,#000 8%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 8%)}
+.weekly-archive-page .weekly-archive-hero .weekly-banner-copy{grid-area:copy;padding:18px 26px 18px 10px}
+.weekly-archive-page .weekly-archive-hero p{max-width:75ch;margin-bottom:12px}
+@media(max-width:650px){
+  .weekly-archive-page .weekly-archive-hero{grid-template-columns:minmax(0,29%) minmax(0,1fr);min-height:0}
+  .weekly-archive-page .weekly-archive-hero .weekly-banner-copy{padding:16px 14px 16px 6px}
+  .weekly-archive-page .weekly-archive-hero h1{font-size:clamp(23px,6.1vw,30px)}
+  .weekly-archive-page .weekly-archive-hero p{font-size:12px}
+}

@@ -53,7 +53,7 @@ function inspectSurfaces() {
   const first = (selectors) => selectors.map(selector => document.querySelector(selector)).find(Boolean);
   const main = first(['main', '[role=main]', '.workflow-main']);
   const hero = first(['.workflow-shell', '.catalog-hero', '.magazine-hero', '.ga-hero', '.guide-hero', '.page-hero',
-    '.hero', '.philosophy-series-hero', '.subject-hero']);
+    '.hero', '.philosophy-series-hero', '.weekly-archive-hero', '.subject-hero']);
   const captionRule = 'body.ai-agent-light-page.light-background-pilot.workflow-page .workflow-article .article-figure figcaption';
   return {
     body: detail(document.body), html: detail(document.documentElement), main: detail(main),

@@ -5,6 +5,12 @@
       "selector": ".philosophy-series-hero",
       "color": "rgb(16, 53, 47)",
       "reason": "Ilustrovaný zelený banner autorské série. Výjimku schválila uživatelka v etapě V2."
+    },
+    "/co-tyden-v-ai-dal-a-vzal": {
+      "region": "hero",
+      "selector": ".weekly-archive-hero",
+      "color": "rgb(8, 44, 78)",
+      "reason": "Týdeník: tmavě modrý banner v barvách schválené vizuální identity. Návrh pro autorskou přejímku."
     }
   },
   "debt": {}
